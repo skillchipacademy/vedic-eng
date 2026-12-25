@@ -9,7 +9,7 @@ interface LegalPageProps {
   children: ReactNode
 }
 
-/** Shared layout for the Privacy Notice and Beta Terms pages: same header,
+/** Shared layout for the Privacy Notice and Terms pages: same header,
  * footer and readable single-column measure as the rest of the site, sized
  * for both mobile and desktop. */
 export default function LegalPage({ title, intro, children }: LegalPageProps) {

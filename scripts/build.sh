@@ -8,6 +8,10 @@ if [[ "${BUILD_PYSWEPH:-0}" == 1 ]]; then
     "$python" -m pip install ./vendor/pysweph-2.10.3.6
 fi
 "$python" -m pip install -c backend/constraints.txt -r backend/requirements.txt
+if [[ -d .git || -f .git ]] && [[ -z "${VITE_SOURCE_REVISION:-}" ]]; then
+  VITE_SOURCE_REVISION=$(git rev-parse --verify HEAD)
+  export VITE_SOURCE_REVISION
+fi
 cd frontend
 npm ci
 npm run build

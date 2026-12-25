@@ -4,21 +4,18 @@ import { describe, expect, it } from 'vitest'
 import TermsPage from './TermsPage.tsx'
 
 describe('TermsPage', () => {
-  it('renders the heading and states the service is experimental and may change', () => {
+  it('explains public access and provides a working email link', () => {
     render(<TermsPage />)
 
-    expect(screen.getByRole('heading', { level: 1, name: 'Beta Terms of Use' })).toBeInTheDocument()
-    expect(screen.getByText(/experimental, pre-release service/i)).toBeInTheDocument()
-    expect(screen.getByText(/at any time, including without advance notice/i)).toBeInTheDocument()
-    expect(screen.getByText(/no guarantee of uptime/i)).toBeInTheDocument()
-  })
-
-  it('states interpretations are preliminary and may contain errors, without overclaiming verified content', () => {
-    render(<TermsPage />)
-
-    expect(screen.getByText(/preliminary and may contain errors/i)).toBeInTheDocument()
-    expect(screen.getByText(/have not yet been independently checked/i)).toBeInTheDocument()
-    expect(screen.getByText(/disputed or rejected interpretations are never shown/i)).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 1, name: 'Terms of Use' })).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'anandh.zephyr@gmail.com' })).toHaveAttribute(
+      'href',
+      'mailto:anandh.zephyr@gmail.com',
+    )
+    expect(screen.queryByText(/beta|invited/i)).not.toBeInTheDocument()
+    expect(screen.getByText(/free to use without an account/i)).toBeInTheDocument()
+    expect(screen.getByText(/Unverified interpretations are disabled/i)).toBeInTheDocument()
+    expect(screen.getByText(/software license rights/i)).toBeInTheDocument()
   })
 
   it('clarifies the content is not professional medical, legal or financial advice', () => {
@@ -40,15 +37,10 @@ describe('TermsPage', () => {
     expect(screen.getByText(/make no guarantee about the accuracy/i)).toBeInTheDocument()
   })
 
-  it('shows a contact placeholder for the operator email', () => {
-    render(<TermsPage />)
-
-    expect(screen.getAllByText('[operator contact email — to be provided]').length).toBeGreaterThan(0)
-  })
-
   it('links back to the Privacy Notice', () => {
     render(<TermsPage />)
 
-    expect(screen.getByRole('link', { name: 'Privacy Notice' })).toHaveAttribute('href', '#/privacy')
+    const links = screen.getAllByRole('link', { name: 'Privacy Notice' })
+    for (const link of links) expect(link).toHaveAttribute('href', '#/privacy')
   })
 })

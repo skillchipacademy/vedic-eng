@@ -3,7 +3,7 @@ import type { ReactNode } from 'react'
 import LegalPage from '../components/LegalPage.tsx'
 import { appConfig } from '../config.ts'
 
-const LAST_UPDATED = '23 October 2026'
+const LAST_UPDATED = '25 December 2026'
 
 function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
@@ -17,43 +17,27 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
 export default function TermsPage() {
   return (
     <LegalPage
-      title="Beta Terms of Use"
-      intro={
-        <p>
-          Last updated: {LAST_UPDATED}. These terms apply while {appConfig.name} is offered as an
-          experimental, pre-release beta. By using the service you agree to the points below; if a future
-          general-availability release replaces the beta, separate terms will apply instead.
-        </p>
-      }
+      title="Terms of Use"
+      intro={<p>Last updated: {LAST_UPDATED}. These terms cover use of {appConfig.name}.</p>}
     >
-      <Section title="This is an experimental, pre-release service">
+      <Section title="Free public access">
         <p>
-          {appConfig.name} is under active development and is offered on a beta, invitation-limited basis.
-          Features, calculations, interpretation content and this page may change, be added, be removed, or
-          be taken offline at any time, including without advance notice, as the service is refined.
+          The website and API are free to use without an account, login or payment. We limit requests
+          to keep the service available. Availability and features may change. Please respect these
+          limits and avoid disrupting other users.
         </p>
         <p>
-          The service is provided on an &ldquo;as is&rdquo; and &ldquo;as available&rdquo; basis, with no
-          guarantee of uptime, response time, or that any particular feature will remain available or be
-          completed. We do not guarantee the beta will be free of defects.
+          Only enter someone else’s birth details with their consent or, for a minor, the consent
+          of a parent or guardian. See the <a className="underline" href="#/privacy">Privacy Notice</a>
+          for details about processing and logs.
         </p>
       </Section>
 
-      <Section title="Astrological interpretations are preliminary and may contain errors">
+      <Section title="Traditional interpretations">
         <p>
-          Traditional-interpretation text on this site is drawn from classical Jyotish sources and is
-          tagged with a verification status. Only interpretations that a qualified human reviewer has
-          checked against a cited source, in a complete category, are shown outside an authorized beta
-          preview. Where an authorized beta preview is enabled for invited testers, additional
-          interpretations marked &ldquo;unverified&rdquo; may also be shown, clearly labelled as a
-          preliminary beta preview; these have not yet been independently checked against their cited
-          source and may be incomplete, mistranscribed, or otherwise inaccurate. Disputed or rejected
-          interpretations are never shown, in beta or otherwise.
-        </p>
-        <p>
-          Some source citations rely on AI-assisted transcription of a 19th-century printed English
-          translation, which has not had independent human review beyond the verification process described
-          above. Headings and wording may differ slightly from the original printed edition.
+          Only complete categories of source-checked interpretations are eligible for display.
+          Unverified interpretations are disabled. A chart may have no interpretation text.
+          Checking a passage against a traditional source does not establish scientific accuracy.
         </p>
       </Section>
 
@@ -81,15 +65,12 @@ export default function TermsPage() {
         </p>
       </Section>
 
-      <Section title="Beta access, if invited">
+      <Section title="Software license">
         <p>
-          If you are given a personal sign-in to an authorized beta preview, it is for your individual use
-          only, must not be shared, and may be suspended or revoked at any time, including without cause.
-          You are responsible for keeping your credentials confidential. If you enter another person&rsquo;s
-          birth details, you confirm you have their consent (or a parent or guardian&rsquo;s consent for a
-          minor) to do so; see the Privacy Notice for how that information is handled.
+          The software is available under the GNU Affero General Public License version 3 only.
+          The <a className="underline" href={appConfig.sourceUrl}>corresponding source</a> includes
+          the license and third-party notices. These service terms do not limit your software license rights.
         </p>
-        <p>We recommend this service only be used by, or on behalf of, someone 18 years of age or older.</p>
       </Section>
 
       <Section title="No guarantees; limitation of liability">
@@ -101,19 +82,10 @@ export default function TermsPage() {
         </p>
       </Section>
 
-      <Section title="Changes to the service and these terms">
+      <Section title="Changes and support">
         <p>
-          Because this is a beta, these terms, the feature set, and interpretation availability may change
-          as development continues. Material changes will be reflected on this page with an updated date
-          above. Continued use of the service after a change takes effect means you accept the updated
-          terms.
-        </p>
-      </Section>
-
-      <Section title="Contact">
-        <p>
-          Questions about these terms, or about participating in the beta, can be sent to{' '}
-          <span className="font-medium text-gold-300">{appConfig.supportEmail}</span>.
+          We will update the date above when these terms change. For help, email{' '}
+          <a className="text-gold-300 underline" href={`mailto:${appConfig.supportEmail}`}>{appConfig.supportEmail}</a>.
         </p>
       </Section>
     </LegalPage>

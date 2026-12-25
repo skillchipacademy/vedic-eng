@@ -43,7 +43,11 @@ and run `bash scripts/check.sh`.
 ## Serving the application
 
 Set APP_ENV=production and a unique random SECRET_KEY of at least 32
-characters in the server environment. Set VITE_SUPPORT_EMAIL before building.
+characters in the server environment. The public build uses the support address in frontend/src/config.ts.
+Set VITE_SOURCE_REVISION to the full release commit before building from
+a source archive. A Git checkout supplies it automatically. The fallback
+for this snapshot is v0.1.0. Leave INTERPRETATION_PREVIEW and
+INTERPRETATION_PREVIEW_PROXY_SECRET unset.
 From backend run `.venv/bin/gunicorn -c ../deploy/gunicorn.conf.py wsgi:app`.
 Serve frontend/dist over HTTPS and proxy /api/ to the loopback Gunicorn
 listener (default port 5051). Keep request bodies and query strings out
