@@ -1,0 +1,1600 @@
+[
+  {
+    "id": "NAKSHATRA.N01",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 1
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Ashwini (printed 'Aswini' in 1885)",
+        "text": "In classical Jyotish, a birth Moon in Ashwini (printed as 'Aswini' in the 1885 edition) is traditionally associated with a love of ornaments and fine things, an attractive presence, popularity, skill in one's work, and intelligence.",
+        "themes": [
+          "adornment",
+          "popularity",
+          "skill",
+          "intelligence"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 1",
+        "chapter": "XVI",
+        "stanza": "1",
+        "page": "157",
+        "scan_url": "https://archive.org/details/b2488442x/page/n198/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "NAKSHATRA.N02",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 2
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Bharani",
+        "text": "In classical Jyotish, a birth Moon in Bharani is traditionally associated with success through one's own work, truthfulness, capability, and emotional steadiness (traditionally phrased as being 'free from grief'). The verse also associates this placement with sound health, though this is treated here as a traditional association rather than a prediction about any individual's health.",
+        "themes": [
+          "diligence",
+          "truthfulness",
+          "steadiness"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 1 (second asterism; no separate stanza number)",
+        "chapter": "XVI",
+        "stanza": "1 (second asterism; no separate stanza number)",
+        "page": "158",
+        "scan_url": "https://archive.org/details/b2488442x/page/n199/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Reframed the verse's claim of being 'free from diseases' as a traditional association rather than a health prediction, consistent with this project's policy of not presenting specific health outcomes as established facts."
+    ]
+  },
+  {
+    "id": "NAKSHATRA.N03",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 3
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Krittika",
+        "text": "In classical Jyotish, a birth Moon in Krittika is traditionally associated with a hearty appetite, a bright and striking appearance, and wide-spread reputation or fame.",
+        "themes": [
+          "vitality",
+          "appearance",
+          "reputation"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 2",
+        "chapter": "XVI",
+        "stanza": "2",
+        "page": "158",
+        "scan_url": "https://archive.org/details/b2488442x/page/n199/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Omitted the verse's statement about being 'fond of the wives of other men', as a discriminatory/sensitive statement unsuitable for a general-audience summary."
+    ]
+  },
+  {
+    "id": "NAKSHATRA.N04",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 4
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Rohini",
+        "text": "In classical Jyotish, a birth Moon in Rohini is traditionally associated with truthfulness, respect for others' property, clean and orderly habits, sweet and gentle speech, firmness of view, and an attractive presence.",
+        "themes": [
+          "truthfulness",
+          "integrity",
+          "gentleness"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 2 (second asterism; no separate stanza number)",
+        "chapter": "XVI",
+        "stanza": "2 (second asterism; no separate stanza number)",
+        "page": "158",
+        "scan_url": "https://archive.org/details/b2488442x/page/n199/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "NAKSHATRA.N05",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 5
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Mrigashira (printed 'Mrigasirsha' in 1885)",
+        "text": "In classical Jyotish, a birth Moon in Mrigashira (printed as 'Mrigasirsha' in the 1885 edition) is traditionally associated with capability, a somewhat timid or cautious disposition, pleasant speech, active habits, and material prosperity. The verse also describes this placement as having unsettled or changeable personal views.",
+        "themes": [
+          "capability",
+          "caution",
+          "activity",
+          "changeability"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 3",
+        "chapter": "XVI",
+        "stanza": "3",
+        "page": "158",
+        "scan_url": "https://archive.org/details/b2488442x/page/n199/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Omitted the verse's statement about indulgence in 'sexual pleasures', as not suitable for a general-audience summary."
+    ]
+  },
+  {
+    "id": "NAKSHATRA.N06",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 6
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Ardra",
+        "text": "In classical Jyotish, a birth Moon in Ardra is sometimes associated with a quick temper and, according to the verse, a tendency toward insincerity, restlessness or ingratitude. Classical authors present such tendencies as challenges to be mindful of, not as fixed traits.",
+        "themes": [
+          "temper",
+          "restlessness",
+          "challenge"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 3 (second asterism; no separate stanza number)",
+        "chapter": "XVI",
+        "stanza": "3 (second asterism; no separate stanza number)",
+        "page": "158",
+        "scan_url": "https://archive.org/details/b2488442x/page/n199/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Omitted the verse's strongest moral condemnation ('addicted to wicked deeds') as unnecessarily harsh/frightening language for a general-audience summary, while preserving a cautious, softened account of the underlying temperament the verse describes."
+    ]
+  },
+  {
+    "id": "NAKSHATRA.N07",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 7
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Punarvasu",
+        "text": "In classical Jyotish, a birth Moon in Punarvasu is traditionally associated with devoutness, patience, comfortable circumstances, good nature, a quiet disposition, and contentment with small things. The verse also describes somewhat unconventional personal views.",
+        "themes": [
+          "devotion",
+          "patience",
+          "contentment"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 4",
+        "chapter": "XVI",
+        "stanza": "4",
+        "page": "158",
+        "scan_url": "https://archive.org/details/b2488442x/page/n199/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Omitted the verse's prediction of poor health ('sickly'), as this project avoids presenting specific disease predictions; softened 'of wrong views' to 'somewhat unconventional personal views'."
+    ]
+  },
+  {
+    "id": "NAKSHATRA.N08",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 8
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Pushya",
+        "text": "In classical Jyotish, a birth Moon in Pushya is traditionally associated with self-control over one's desires, being well-liked, learning in the sacred texts, prosperity, and a generous, charitable disposition.",
+        "themes": [
+          "self-control",
+          "generosity",
+          "learning"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 5",
+        "chapter": "XVI",
+        "stanza": "5",
+        "page": "158",
+        "scan_url": "https://archive.org/details/b2488442x/page/n199/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "NAKSHATRA.N09",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 9
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Ashlesha (printed 'Aslesha' in 1885)",
+        "text": "In classical Jyotish, a birth Moon in Ashlesha (printed as 'Aslesha' in the 1885 edition) carries a traditionally mixed reputation; the verse associates it with a degree of self-interest and a lesser attentiveness to the concerns of others.",
+        "themes": [
+          "self-interest",
+          "independence"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 5 (second asterism; no separate stanza number)",
+        "chapter": "XVI",
+        "stanza": "5 (second asterism; no separate stanza number)",
+        "page": "158",
+        "scan_url": "https://archive.org/details/b2488442x/page/n199/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Omitted the verse's statements describing the native as a 'promiscuous eater', 'sinful', 'ungrateful' and 'skilled in cheating other men', as unnecessarily harsh moral condemnation unsuitable for a general-audience summary; retained only a softened, general sense of the underlying trait."
+    ]
+  },
+  {
+    "id": "NAKSHATRA.N10",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 10
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Magha",
+        "text": "In classical Jyotish, a birth Moon in Magha is traditionally associated with having many people in one's service or circle, devotion to ancestral and divine worship, and engagement in significant, important undertakings.",
+        "themes": [
+          "leadership",
+          "devotion",
+          "purpose"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 6",
+        "chapter": "XVI",
+        "stanza": "6",
+        "page": "158",
+        "scan_url": "https://archive.org/details/b2488442x/page/n199/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "NAKSHATRA.N11",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 11
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Purva Phalguni (printed 'P. Phalguni' in 1885)",
+        "text": "In classical Jyotish, a birth Moon in Purva Phalguni (printed as 'P. Phalguni' in the 1885 edition) is traditionally associated with sweet speech, generosity, a fondness for travel, and association with royal or high-status service.",
+        "themes": [
+          "generosity",
+          "eloquence",
+          "travel"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 6 (second asterism; no separate stanza number)",
+        "chapter": "XVI",
+        "stanza": "6 (second asterism; no separate stanza number)",
+        "page": "159",
+        "scan_url": "https://archive.org/details/b2488442x/page/n200/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "NAKSHATRA.N12",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 12
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Uttara Phalguni (printed 'U. Phalguni' in 1885)",
+        "text": "In classical Jyotish, a birth Moon in Uttara Phalguni (printed as 'U. Phalguni' in the 1885 edition) is traditionally associated with being well-liked, earning through one's learning, and living in comfortable circumstances.",
+        "themes": [
+          "popularity",
+          "learning",
+          "comfort"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 7",
+        "chapter": "XVI",
+        "stanza": "7",
+        "page": "159",
+        "scan_url": "https://archive.org/details/b2488442x/page/n200/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "NAKSHATRA.N13",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 13
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Hasta",
+        "text": "In classical Jyotish, a birth Moon in Hasta is traditionally associated with active habits and resourcefulness.",
+        "themes": [
+          "activity",
+          "resourcefulness"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 7 (second asterism; no separate stanza number)",
+        "chapter": "XVI",
+        "stanza": "7 (second asterism; no separate stanza number)",
+        "page": "159",
+        "scan_url": "https://archive.org/details/b2488442x/page/n200/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Omitted the verse's strongly negative moral/criminal statements (describing the native as 'shameless', 'merciless', 'a thief and a drunkard'), as unsuitable for a general-audience summary; retained only the verse's neutral description of active, resourceful habits."
+    ]
+  },
+  {
+    "id": "NAKSHATRA.N14",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 14
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Chitra (printed 'Chittra' in 1885)",
+        "text": "In classical Jyotish, a birth Moon in Chitra (printed as 'Chittra' in the 1885 edition) is traditionally associated with an appreciation for color and adornment — wearing cloths and flowers of various colors — and a notably attractive appearance.",
+        "themes": [
+          "aesthetics",
+          "appearance"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 8",
+        "chapter": "XVI",
+        "stanza": "8",
+        "page": "159",
+        "scan_url": "https://archive.org/details/b2488442x/page/n200/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "NAKSHATRA.N15",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 15
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Swati",
+        "text": "In classical Jyotish, a birth Moon in Swati is traditionally associated with a mild and quiet nature, self-restraint, skill in trade, a merciful disposition, sweet speech, and a charitable, giving nature. The verse also notes a sensitivity to thirst or deprivation.",
+        "themes": [
+          "calmness",
+          "compassion",
+          "trade"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 8 (second asterism; no separate stanza number)",
+        "chapter": "XVI",
+        "stanza": "8 (second asterism; no separate stanza number)",
+        "page": "159",
+        "scan_url": "https://archive.org/details/b2488442x/page/n200/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "NAKSHATRA.N16",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 16
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Vishakha (printed 'Visakha' in 1885)",
+        "text": "In classical Jyotish, a birth Moon in Vishakha (printed as 'Visakha' in the 1885 edition) is traditionally associated with a bright appearance, clear and distinct speech, and skill in earning money. The verse also cautions that this placement can be prone to jealousy of others' prosperity, stinginess, and stirring up conflict among others — qualities classical authors present as tendencies to be mindful of, not fixed traits.",
+        "themes": [
+          "ambition",
+          "candor",
+          "caution"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 9",
+        "chapter": "XVI",
+        "stanza": "9",
+        "page": "159",
+        "scan_url": "https://archive.org/details/b2488442x/page/n200/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "NAKSHATRA.N17",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 17
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Anuradha",
+        "text": "In classical Jyotish, a birth Moon in Anuradha is traditionally associated with prosperity, a tendency to live away from one's native land, and a restless, wandering disposition. The verse also notes a sensitivity to hunger.",
+        "themes": [
+          "prosperity",
+          "restlessness",
+          "travel"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 9 (second asterism; no separate stanza number)",
+        "chapter": "XVI",
+        "stanza": "9 (second asterism; no separate stanza number)",
+        "page": "159",
+        "scan_url": "https://archive.org/details/b2488442x/page/n200/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "NAKSHATRA.N18",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 18
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Jyeshtha (printed 'Jyeshta' in 1885)",
+        "text": "In classical Jyotish, a birth Moon in Jyeshtha is traditionally associated with having relatively few but presumably close friendships, a generally cheerful and virtuous disposition, and a quick temper.",
+        "themes": [
+          "selectivity",
+          "virtue",
+          "temper"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 10",
+        "chapter": "XVI",
+        "stanza": "10",
+        "page": "159",
+        "scan_url": "https://archive.org/details/b2488442x/page/n200/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "NAKSHATRA.N19",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 19
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Mula (printed 'Moola' in 1885)",
+        "text": "In classical Jyotish, a birth Moon in Mula (printed as 'Moola' in the 1885 edition) is traditionally associated with a proud bearing, prosperity, general happiness, a disinclination to harm others, firmness of view, and a comfortable, even luxurious, standard of living.",
+        "themes": [
+          "prosperity",
+          "pride",
+          "firmness"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 10 (second asterism; no separate stanza number)",
+        "chapter": "XVI",
+        "stanza": "10 (second asterism; no separate stanza number)",
+        "page": "159",
+        "scan_url": "https://archive.org/details/b2488442x/page/n200/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "NAKSHATRA.N20",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 20
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Purva Ashadha (printed 'P. Ashadha' in 1885)",
+        "text": "In classical Jyotish, a birth Moon in Purva Ashadha (printed as 'P. Ashadha' in the 1885 edition) is traditionally associated with a harmonious domestic life, pride, and loyalty to one's friends.",
+        "themes": [
+          "harmony",
+          "loyalty",
+          "pride"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 11",
+        "chapter": "XVI",
+        "stanza": "11",
+        "page": "160",
+        "scan_url": "https://archive.org/details/b2488442x/page/n201/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Reworded the verse's statement that the native 'will have an agreeable wife' as a gender-neutral reference to a harmonious domestic/partnership life, since the 1885 translation assumes a male native throughout."
+    ]
+  },
+  {
+    "id": "NAKSHATRA.N21",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 21
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Uttara Ashadha (printed 'U. Ashadha' in 1885)",
+        "text": "In classical Jyotish, a birth Moon in Uttara Ashadha (printed as 'U. Ashadha' in the 1885 edition) is traditionally associated with an obedient and principled nature, learning in matters of virtue and duty, many friendships, gratitude, and reciprocating the kindness of others — all contributing to being well-liked.",
+        "themes": [
+          "integrity",
+          "gratitude",
+          "friendship"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 11 (second asterism; no separate stanza number)",
+        "chapter": "XVI",
+        "stanza": "11 (second asterism; no separate stanza number)",
+        "page": "160",
+        "scan_url": "https://archive.org/details/b2488442x/page/n201/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "NAKSHATRA.N22",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 22
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Shravana (printed 'Sravana' in 1885)",
+        "text": "In classical Jyotish, a birth Moon in Shravana (printed as 'Sravana' in the 1885 edition) is traditionally associated with prosperity, learning, a supportive and open-minded domestic partnership, wealth, and wide-spread reputation.",
+        "themes": [
+          "prosperity",
+          "learning",
+          "partnership"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 12",
+        "chapter": "XVI",
+        "stanza": "12",
+        "page": "160",
+        "scan_url": "https://archive.org/details/b2488442x/page/n201/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Reworded the verse's statement that the native 'will have a liberal-minded wife' as a gender-neutral reference to a supportive domestic partnership."
+    ]
+  },
+  {
+    "id": "NAKSHATRA.N23",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 23
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Dhanishta",
+        "text": "In classical Jyotish, a birth Moon in Dhanishta is traditionally associated with prosperity, courage, and a love of music. The verse itself is notably inconsistent on generosity: in the same stanza it describes the native as both 'liberal in gifts' and 'a niggard' (stingy).",
+        "themes": [
+          "prosperity",
+          "courage",
+          "music"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 12 (second asterism; no separate stanza number)",
+        "chapter": "XVI",
+        "stanza": "12 (second asterism; no separate stanza number)",
+        "page": "160",
+        "scan_url": "https://archive.org/details/b2488442x/page/n201/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "NAKSHATRA.N24",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 24
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Shatabhisha (printed 'Satabhishak' in 1885)",
+        "text": "In classical Jyotish, a birth Moon in Shatabhisha (printed as 'Satabhishak' in the 1885 edition) is traditionally associated with blunt or forthright speech, truthfulness, resilience through periods of grief or hardship, success over rivals, energetic if sometimes hasty action, and an independent way of life.",
+        "themes": [
+          "forthrightness",
+          "resilience",
+          "independence"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 13",
+        "chapter": "XVI",
+        "stanza": "13",
+        "page": "160",
+        "scan_url": "https://archive.org/details/b2488442x/page/n201/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "NAKSHATRA.N25",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 25
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Purva Bhadrapada (printed 'P. Bhadrapada' in 1885)",
+        "text": "In classical Jyotish, a birth Moon in Purva Bhadrapada (printed as 'P. Bhadrapada' in the 1885 edition) is traditionally associated with periods of grief or hardship, a generous approach to shared finances within one's partnership, clear and distinct speech, and skill in earning money. The verse also describes a contrasting tendency toward stinginess.",
+        "themes": [
+          "resilience",
+          "generosity",
+          "frugality"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 13 (second asterism; no separate stanza number)",
+        "chapter": "XVI",
+        "stanza": "13 (second asterism; no separate stanza number)",
+        "page": "160",
+        "scan_url": "https://archive.org/details/b2488442x/page/n201/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Reworded the verse's statement that the native 'will place his wealth at the disposal of his wife' as a gender-neutral reference to shared finances within a partnership."
+    ]
+  },
+  {
+    "id": "NAKSHATRA.N26",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 26
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Uttara Bhadrapada (printed 'U. Bhadrapada' in 1885)",
+        "text": "In classical Jyotish, a birth Moon in Uttara Bhadrapada (printed as 'U. Bhadrapada' in the 1885 edition) is traditionally associated with being an able and persuasive speaker, general happiness, success over rivals, virtuous conduct, and — in traditional terms — a sense of continuity and connection across generations of family.",
+        "themes": [
+          "eloquence",
+          "virtue",
+          "continuity"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 14",
+        "chapter": "XVI",
+        "stanza": "14",
+        "page": "160",
+        "scan_url": "https://archive.org/details/b2488442x/page/n201/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Softened the verse's direct statement that the native 'will possess children and grand-children' to a general traditional association with family continuity across generations, rather than presenting it as a specific prediction about having children, consistent with this project's policy on predictive claims."
+    ]
+  },
+  {
+    "id": "NAKSHATRA.N27",
+    "version": 1,
+    "category": "nakshatra",
+    "conditions": {
+      "nakshatra": 27
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Birth Nakshatra: Revati",
+        "text": "In classical Jyotish, a birth Moon in Revati is traditionally associated with a graceful, well-formed appearance, being liked by others, deep learning, scrupulous respect for others' property, and prosperity.",
+        "themes": [
+          "grace",
+          "learning",
+          "integrity"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, stanza 14 (second asterism; no separate stanza number)",
+        "chapter": "XVI",
+        "stanza": "14 (second asterism; no separate stanza number)",
+        "page": "160",
+        "scan_url": "https://archive.org/details/b2488442x/page/n201/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation; no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVI, note after stanza 14",
+        "chapter": "XVI",
+        "stanza": "note after stanza 14",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twenty-seven Nakshatra readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The translator's note after Chapter XVI, stanza 14 says these effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength."
+    ],
+    "editorial_notes": []
+  }
+]

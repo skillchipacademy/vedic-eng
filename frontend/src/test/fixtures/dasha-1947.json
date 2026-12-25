@@ -1,0 +1,2786 @@
+{
+ "system": "vimshottari",
+ "birth_details": {
+  "timezone": "Asia/Kolkata",
+  "utc_datetime": "1947-08-14T18:30:00Z",
+  "local_datetime": "1947-08-15T00:00:00+05:30",
+  "utc_offset": "+05:30"
+ },
+ "calculation": {
+  "year_convention": "julian_365_25",
+  "year_length_days": 365.25,
+  "total_years": 120,
+  "sequence": [
+   {
+    "lord": "ketu",
+    "years": 7
+   },
+   {
+    "lord": "venus",
+    "years": 20
+   },
+   {
+    "lord": "sun",
+    "years": 6
+   },
+   {
+    "lord": "moon",
+    "years": 10
+   },
+   {
+    "lord": "mars",
+    "years": 7
+   },
+   {
+    "lord": "rahu",
+    "years": 18
+   },
+   {
+    "lord": "jupiter",
+    "years": 16
+   },
+   {
+    "lord": "saturn",
+    "years": 19
+   },
+   {
+    "lord": "mercury",
+    "years": 17
+   }
+  ],
+  "moon_reference": "sidereal_moon_longitude",
+  "ayanamsa": "lahiri",
+  "node_type": "mean",
+  "time_unit": "microsecond",
+  "rounding": "Instants are integer microseconds (UTC). The birth balance is rounded once to the nearest microsecond (half to even); all other boundaries are exact.",
+  "intervals": "start inclusive, end exclusive",
+  "ephemeris": "moshier",
+  "library": "Swiss Ephemeris 2.10.03",
+  "engine_version": "3.0.0",
+  "kundli_engine_version": "2.0.0"
+ },
+ "moon": {
+  "longitude": 93.983537992,
+  "nakshatra": {
+   "number": 8,
+   "name": "Pushya",
+   "hindi": "पुष्य"
+  },
+  "pada": 1,
+  "nakshatra_lord": "saturn",
+  "fraction_elapsed": 0.048765349381,
+  "fraction_remaining": 0.951234650619
+ },
+ "balance": {
+  "lord": "saturn",
+  "lord_name": "Saturn",
+  "years": 18.073458362,
+  "days": 6601.330667,
+  "traditional": {
+   "years": 18,
+   "months": 0,
+   "days": 26
+  },
+  "elapsed_before_birth_years": 0.926541638,
+  "end_utc": "1965-09-10T02:26:09.597035Z",
+  "end_local": "1965-09-10T07:56:09.597035+05:30"
+ },
+ "evaluation": {
+  "datetime_utc": "2026-10-20T06:30:00Z",
+  "datetime_local": "2026-10-20T12:00:00+05:30",
+  "status": "active",
+  "mahadasha": {
+   "level": "mahadasha",
+   "index": 6,
+   "path": [
+    6
+   ],
+   "lord": "mars",
+   "lord_name": "Mars",
+   "lord_sanskrit": "Mangala",
+   "abbreviation": "Ma",
+   "start_utc": "2025-09-10T02:26:09.597035Z",
+   "end_utc": "2032-09-09T20:26:09.597035Z",
+   "start_local": "2025-09-10T07:56:09.597035+05:30",
+   "end_local": "2032-09-10T01:56:09.597035+05:30",
+   "duration_years": 7.0,
+   "duration_days": 2556.75,
+   "traditional_duration": {
+    "years": 7,
+    "months": 0,
+    "days": 0
+   },
+   "starts_before_birth": false,
+   "ends_before_birth": false
+  },
+  "antardasha": {
+   "level": "antardasha",
+   "index": 1,
+   "path": [
+    6,
+    1
+   ],
+   "lord": "rahu",
+   "lord_name": "Rahu",
+   "lord_sanskrit": "Rahu",
+   "abbreviation": "Ra",
+   "start_utc": "2026-02-06T05:53:09.597035Z",
+   "end_utc": "2027-02-24T18:11:09.597035Z",
+   "start_local": "2026-02-06T11:23:09.597035+05:30",
+   "end_local": "2027-02-24T23:41:09.597035+05:30",
+   "duration_years": 1.05,
+   "duration_days": 383.5125,
+   "traditional_duration": {
+    "years": 1,
+    "months": 0,
+    "days": 18
+   },
+   "starts_before_birth": false,
+   "ends_before_birth": false
+  },
+  "pratyantardasha": {
+   "level": "pratyantardasha",
+   "index": 5,
+   "path": [
+    6,
+    1,
+    5
+   ],
+   "lord": "venus",
+   "lord_name": "Venus",
+   "lord_sanskrit": "Shukra",
+   "abbreviation": "Ve",
+   "start_utc": "2026-10-10T07:58:42.597035Z",
+   "end_utc": "2026-12-13T06:01:42.597035Z",
+   "start_local": "2026-10-10T13:28:42.597035+05:30",
+   "end_local": "2026-12-13T11:31:42.597035+05:30",
+   "duration_years": 0.175,
+   "duration_days": 63.91875,
+   "traditional_duration": {
+    "years": 0,
+    "months": 2,
+    "days": 3
+   },
+   "starts_before_birth": false,
+   "ends_before_birth": false
+  }
+ },
+ "coverage": {
+  "start_utc": "1946-09-10T08:26:09.597035Z",
+  "end_utc": "2085-09-10T02:26:09.597035Z",
+  "years_after_birth": 138.073458362
+ },
+ "mahadashas": [
+  {
+   "level": "mahadasha",
+   "index": 0,
+   "path": [
+    0
+   ],
+   "lord": "saturn",
+   "lord_name": "Saturn",
+   "lord_sanskrit": "Shani",
+   "abbreviation": "Sa",
+   "start_utc": "1946-09-10T08:26:09.597035Z",
+   "end_utc": "1965-09-10T02:26:09.597035Z",
+   "start_local": "1946-09-10T13:56:09.597035+05:30",
+   "end_local": "1965-09-10T07:56:09.597035+05:30",
+   "duration_years": 19.0,
+   "duration_days": 6939.75,
+   "traditional_duration": {
+    "years": 19,
+    "months": 0,
+    "days": 0
+   },
+   "starts_before_birth": true,
+   "ends_before_birth": false,
+   "is_birth_mahadasha": true,
+   "antardashas": [
+    {
+     "level": "antardasha",
+     "index": 0,
+     "path": [
+      0,
+      0
+     ],
+     "lord": "saturn",
+     "lord_name": "Saturn",
+     "lord_sanskrit": "Shani",
+     "abbreviation": "Sa",
+     "start_utc": "1946-09-10T08:26:09.597035Z",
+     "end_utc": "1949-09-13T03:29:09.597035Z",
+     "start_local": "1946-09-10T13:56:09.597035+05:30",
+     "end_local": "1949-09-13T08:59:09.597035+05:30",
+     "duration_years": 3.008333333,
+     "duration_days": 1098.79375,
+     "traditional_duration": {
+      "years": 3,
+      "months": 0,
+      "days": 3
+     },
+     "starts_before_birth": true,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 1,
+     "path": [
+      0,
+      1
+     ],
+     "lord": "mercury",
+     "lord_name": "Mercury",
+     "lord_sanskrit": "Budha",
+     "abbreviation": "Me",
+     "start_utc": "1949-09-13T03:29:09.597035Z",
+     "end_utc": "1952-05-23T06:38:09.597035Z",
+     "start_local": "1949-09-13T08:59:09.597035+05:30",
+     "end_local": "1952-05-23T12:08:09.597035+05:30",
+     "duration_years": 2.691666667,
+     "duration_days": 983.13125,
+     "traditional_duration": {
+      "years": 2,
+      "months": 8,
+      "days": 9
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 2,
+     "path": [
+      0,
+      2
+     ],
+     "lord": "ketu",
+     "lord_name": "Ketu",
+     "lord_sanskrit": "Ketu",
+     "abbreviation": "Ke",
+     "start_utc": "1952-05-23T06:38:09.597035Z",
+     "end_utc": "1953-07-02T02:17:09.597035Z",
+     "start_local": "1952-05-23T12:08:09.597035+05:30",
+     "end_local": "1953-07-02T07:47:09.597035+05:30",
+     "duration_years": 1.108333333,
+     "duration_days": 404.81875,
+     "traditional_duration": {
+      "years": 1,
+      "months": 1,
+      "days": 9
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 3,
+     "path": [
+      0,
+      3
+     ],
+     "lord": "venus",
+     "lord_name": "Venus",
+     "lord_sanskrit": "Shukra",
+     "abbreviation": "Ve",
+     "start_utc": "1953-07-02T02:17:09.597035Z",
+     "end_utc": "1956-08-31T17:17:09.597035Z",
+     "start_local": "1953-07-02T07:47:09.597035+05:30",
+     "end_local": "1956-08-31T22:47:09.597035+05:30",
+     "duration_years": 3.166666667,
+     "duration_days": 1156.625,
+     "traditional_duration": {
+      "years": 3,
+      "months": 2,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 4,
+     "path": [
+      0,
+      4
+     ],
+     "lord": "sun",
+     "lord_name": "Sun",
+     "lord_sanskrit": "Surya",
+     "abbreviation": "Su",
+     "start_utc": "1956-08-31T17:17:09.597035Z",
+     "end_utc": "1957-08-13T16:59:09.597035Z",
+     "start_local": "1956-08-31T22:47:09.597035+05:30",
+     "end_local": "1957-08-13T22:29:09.597035+05:30",
+     "duration_years": 0.95,
+     "duration_days": 346.9875,
+     "traditional_duration": {
+      "years": 0,
+      "months": 11,
+      "days": 12
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 5,
+     "path": [
+      0,
+      5
+     ],
+     "lord": "moon",
+     "lord_name": "Moon",
+     "lord_sanskrit": "Chandra",
+     "abbreviation": "Mo",
+     "start_utc": "1957-08-13T16:59:09.597035Z",
+     "end_utc": "1959-03-15T00:29:09.597035Z",
+     "start_local": "1957-08-13T22:29:09.597035+05:30",
+     "end_local": "1959-03-15T05:59:09.597035+05:30",
+     "duration_years": 1.583333333,
+     "duration_days": 578.3125,
+     "traditional_duration": {
+      "years": 1,
+      "months": 7,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 6,
+     "path": [
+      0,
+      6
+     ],
+     "lord": "mars",
+     "lord_name": "Mars",
+     "lord_sanskrit": "Mangala",
+     "abbreviation": "Ma",
+     "start_utc": "1959-03-15T00:29:09.597035Z",
+     "end_utc": "1960-04-22T20:08:09.597035Z",
+     "start_local": "1959-03-15T05:59:09.597035+05:30",
+     "end_local": "1960-04-23T01:38:09.597035+05:30",
+     "duration_years": 1.108333333,
+     "duration_days": 404.81875,
+     "traditional_duration": {
+      "years": 1,
+      "months": 1,
+      "days": 9
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 7,
+     "path": [
+      0,
+      7
+     ],
+     "lord": "rahu",
+     "lord_name": "Rahu",
+     "lord_sanskrit": "Rahu",
+     "abbreviation": "Ra",
+     "start_utc": "1960-04-22T20:08:09.597035Z",
+     "end_utc": "1963-02-27T19:14:09.597035Z",
+     "start_local": "1960-04-23T01:38:09.597035+05:30",
+     "end_local": "1963-02-28T00:44:09.597035+05:30",
+     "duration_years": 2.85,
+     "duration_days": 1040.9625,
+     "traditional_duration": {
+      "years": 2,
+      "months": 10,
+      "days": 6
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 8,
+     "path": [
+      0,
+      8
+     ],
+     "lord": "jupiter",
+     "lord_name": "Jupiter",
+     "lord_sanskrit": "Guru",
+     "abbreviation": "Ju",
+     "start_utc": "1963-02-27T19:14:09.597035Z",
+     "end_utc": "1965-09-10T02:26:09.597035Z",
+     "start_local": "1963-02-28T00:44:09.597035+05:30",
+     "end_local": "1965-09-10T07:56:09.597035+05:30",
+     "duration_years": 2.533333333,
+     "duration_days": 925.3,
+     "traditional_duration": {
+      "years": 2,
+      "months": 6,
+      "days": 12
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    }
+   ]
+  },
+  {
+   "level": "mahadasha",
+   "index": 1,
+   "path": [
+    1
+   ],
+   "lord": "mercury",
+   "lord_name": "Mercury",
+   "lord_sanskrit": "Budha",
+   "abbreviation": "Me",
+   "start_utc": "1965-09-10T02:26:09.597035Z",
+   "end_utc": "1982-09-10T08:26:09.597035Z",
+   "start_local": "1965-09-10T07:56:09.597035+05:30",
+   "end_local": "1982-09-10T13:56:09.597035+05:30",
+   "duration_years": 17.0,
+   "duration_days": 6209.25,
+   "traditional_duration": {
+    "years": 17,
+    "months": 0,
+    "days": 0
+   },
+   "starts_before_birth": false,
+   "ends_before_birth": false,
+   "is_birth_mahadasha": false,
+   "antardashas": [
+    {
+     "level": "antardasha",
+     "index": 0,
+     "path": [
+      1,
+      0
+     ],
+     "lord": "mercury",
+     "lord_name": "Mercury",
+     "lord_sanskrit": "Budha",
+     "abbreviation": "Me",
+     "start_utc": "1965-09-10T02:26:09.597035Z",
+     "end_utc": "1968-02-06T17:53:09.597035Z",
+     "start_local": "1965-09-10T07:56:09.597035+05:30",
+     "end_local": "1968-02-06T23:23:09.597035+05:30",
+     "duration_years": 2.408333333,
+     "duration_days": 879.64375,
+     "traditional_duration": {
+      "years": 2,
+      "months": 4,
+      "days": 27
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 1,
+     "path": [
+      1,
+      1
+     ],
+     "lord": "ketu",
+     "lord_name": "Ketu",
+     "lord_sanskrit": "Ketu",
+     "abbreviation": "Ke",
+     "start_utc": "1968-02-06T17:53:09.597035Z",
+     "end_utc": "1969-02-02T22:50:09.597035Z",
+     "start_local": "1968-02-06T23:23:09.597035+05:30",
+     "end_local": "1969-02-03T04:20:09.597035+05:30",
+     "duration_years": 0.991666667,
+     "duration_days": 362.20625,
+     "traditional_duration": {
+      "years": 0,
+      "months": 11,
+      "days": 27
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 2,
+     "path": [
+      1,
+      2
+     ],
+     "lord": "venus",
+     "lord_name": "Venus",
+     "lord_sanskrit": "Shukra",
+     "abbreviation": "Ve",
+     "start_utc": "1969-02-02T22:50:09.597035Z",
+     "end_utc": "1971-12-04T19:50:09.597035Z",
+     "start_local": "1969-02-03T04:20:09.597035+05:30",
+     "end_local": "1971-12-05T01:20:09.597035+05:30",
+     "duration_years": 2.833333333,
+     "duration_days": 1034.875,
+     "traditional_duration": {
+      "years": 2,
+      "months": 10,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 3,
+     "path": [
+      1,
+      3
+     ],
+     "lord": "sun",
+     "lord_name": "Sun",
+     "lord_sanskrit": "Surya",
+     "abbreviation": "Su",
+     "start_utc": "1971-12-04T19:50:09.597035Z",
+     "end_utc": "1972-10-10T06:56:09.597035Z",
+     "start_local": "1971-12-05T01:20:09.597035+05:30",
+     "end_local": "1972-10-10T12:26:09.597035+05:30",
+     "duration_years": 0.85,
+     "duration_days": 310.4625,
+     "traditional_duration": {
+      "years": 0,
+      "months": 10,
+      "days": 6
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 4,
+     "path": [
+      1,
+      4
+     ],
+     "lord": "moon",
+     "lord_name": "Moon",
+     "lord_sanskrit": "Chandra",
+     "abbreviation": "Mo",
+     "start_utc": "1972-10-10T06:56:09.597035Z",
+     "end_utc": "1974-03-11T17:26:09.597035Z",
+     "start_local": "1972-10-10T12:26:09.597035+05:30",
+     "end_local": "1974-03-11T22:56:09.597035+05:30",
+     "duration_years": 1.416666667,
+     "duration_days": 517.4375,
+     "traditional_duration": {
+      "years": 1,
+      "months": 5,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 5,
+     "path": [
+      1,
+      5
+     ],
+     "lord": "mars",
+     "lord_name": "Mars",
+     "lord_sanskrit": "Mangala",
+     "abbreviation": "Ma",
+     "start_utc": "1974-03-11T17:26:09.597035Z",
+     "end_utc": "1975-03-08T22:23:09.597035Z",
+     "start_local": "1974-03-11T22:56:09.597035+05:30",
+     "end_local": "1975-03-09T03:53:09.597035+05:30",
+     "duration_years": 0.991666667,
+     "duration_days": 362.20625,
+     "traditional_duration": {
+      "years": 0,
+      "months": 11,
+      "days": 27
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 6,
+     "path": [
+      1,
+      6
+     ],
+     "lord": "rahu",
+     "lord_name": "Rahu",
+     "lord_sanskrit": "Rahu",
+     "abbreviation": "Ra",
+     "start_utc": "1975-03-08T22:23:09.597035Z",
+     "end_utc": "1977-09-25T07:41:09.597035Z",
+     "start_local": "1975-03-09T03:53:09.597035+05:30",
+     "end_local": "1977-09-25T13:11:09.597035+05:30",
+     "duration_years": 2.55,
+     "duration_days": 931.3875,
+     "traditional_duration": {
+      "years": 2,
+      "months": 6,
+      "days": 18
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 7,
+     "path": [
+      1,
+      7
+     ],
+     "lord": "jupiter",
+     "lord_name": "Jupiter",
+     "lord_sanskrit": "Guru",
+     "abbreviation": "Ju",
+     "start_utc": "1977-09-25T07:41:09.597035Z",
+     "end_utc": "1980-01-01T05:17:09.597035Z",
+     "start_local": "1977-09-25T13:11:09.597035+05:30",
+     "end_local": "1980-01-01T10:47:09.597035+05:30",
+     "duration_years": 2.266666667,
+     "duration_days": 827.9,
+     "traditional_duration": {
+      "years": 2,
+      "months": 3,
+      "days": 6
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 8,
+     "path": [
+      1,
+      8
+     ],
+     "lord": "saturn",
+     "lord_name": "Saturn",
+     "lord_sanskrit": "Shani",
+     "abbreviation": "Sa",
+     "start_utc": "1980-01-01T05:17:09.597035Z",
+     "end_utc": "1982-09-10T08:26:09.597035Z",
+     "start_local": "1980-01-01T10:47:09.597035+05:30",
+     "end_local": "1982-09-10T13:56:09.597035+05:30",
+     "duration_years": 2.691666667,
+     "duration_days": 983.13125,
+     "traditional_duration": {
+      "years": 2,
+      "months": 8,
+      "days": 9
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    }
+   ]
+  },
+  {
+   "level": "mahadasha",
+   "index": 2,
+   "path": [
+    2
+   ],
+   "lord": "ketu",
+   "lord_name": "Ketu",
+   "lord_sanskrit": "Ketu",
+   "abbreviation": "Ke",
+   "start_utc": "1982-09-10T08:26:09.597035Z",
+   "end_utc": "1989-09-10T02:26:09.597035Z",
+   "start_local": "1982-09-10T13:56:09.597035+05:30",
+   "end_local": "1989-09-10T07:56:09.597035+05:30",
+   "duration_years": 7.0,
+   "duration_days": 2556.75,
+   "traditional_duration": {
+    "years": 7,
+    "months": 0,
+    "days": 0
+   },
+   "starts_before_birth": false,
+   "ends_before_birth": false,
+   "is_birth_mahadasha": false,
+   "antardashas": [
+    {
+     "level": "antardasha",
+     "index": 0,
+     "path": [
+      2,
+      0
+     ],
+     "lord": "ketu",
+     "lord_name": "Ketu",
+     "lord_sanskrit": "Ketu",
+     "abbreviation": "Ke",
+     "start_utc": "1982-09-10T08:26:09.597035Z",
+     "end_utc": "1983-02-06T11:53:09.597035Z",
+     "start_local": "1982-09-10T13:56:09.597035+05:30",
+     "end_local": "1983-02-06T17:23:09.597035+05:30",
+     "duration_years": 0.408333333,
+     "duration_days": 149.14375,
+     "traditional_duration": {
+      "years": 0,
+      "months": 4,
+      "days": 27
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 1,
+     "path": [
+      2,
+      1
+     ],
+     "lord": "venus",
+     "lord_name": "Venus",
+     "lord_sanskrit": "Shukra",
+     "abbreviation": "Ve",
+     "start_utc": "1983-02-06T11:53:09.597035Z",
+     "end_utc": "1984-04-07T14:53:09.597035Z",
+     "start_local": "1983-02-06T17:23:09.597035+05:30",
+     "end_local": "1984-04-07T20:23:09.597035+05:30",
+     "duration_years": 1.166666667,
+     "duration_days": 426.125,
+     "traditional_duration": {
+      "years": 1,
+      "months": 2,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 2,
+     "path": [
+      2,
+      2
+     ],
+     "lord": "sun",
+     "lord_name": "Sun",
+     "lord_sanskrit": "Surya",
+     "abbreviation": "Su",
+     "start_utc": "1984-04-07T14:53:09.597035Z",
+     "end_utc": "1984-08-13T10:59:09.597035Z",
+     "start_local": "1984-04-07T20:23:09.597035+05:30",
+     "end_local": "1984-08-13T16:29:09.597035+05:30",
+     "duration_years": 0.35,
+     "duration_days": 127.8375,
+     "traditional_duration": {
+      "years": 0,
+      "months": 4,
+      "days": 6
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 3,
+     "path": [
+      2,
+      3
+     ],
+     "lord": "moon",
+     "lord_name": "Moon",
+     "lord_sanskrit": "Chandra",
+     "abbreviation": "Mo",
+     "start_utc": "1984-08-13T10:59:09.597035Z",
+     "end_utc": "1985-03-14T12:29:09.597035Z",
+     "start_local": "1984-08-13T16:29:09.597035+05:30",
+     "end_local": "1985-03-14T17:59:09.597035+05:30",
+     "duration_years": 0.583333333,
+     "duration_days": 213.0625,
+     "traditional_duration": {
+      "years": 0,
+      "months": 7,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 4,
+     "path": [
+      2,
+      4
+     ],
+     "lord": "mars",
+     "lord_name": "Mars",
+     "lord_sanskrit": "Mangala",
+     "abbreviation": "Ma",
+     "start_utc": "1985-03-14T12:29:09.597035Z",
+     "end_utc": "1985-08-10T15:56:09.597035Z",
+     "start_local": "1985-03-14T17:59:09.597035+05:30",
+     "end_local": "1985-08-10T21:26:09.597035+05:30",
+     "duration_years": 0.408333333,
+     "duration_days": 149.14375,
+     "traditional_duration": {
+      "years": 0,
+      "months": 4,
+      "days": 27
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 5,
+     "path": [
+      2,
+      5
+     ],
+     "lord": "rahu",
+     "lord_name": "Rahu",
+     "lord_sanskrit": "Rahu",
+     "abbreviation": "Ra",
+     "start_utc": "1985-08-10T15:56:09.597035Z",
+     "end_utc": "1986-08-29T04:14:09.597035Z",
+     "start_local": "1985-08-10T21:26:09.597035+05:30",
+     "end_local": "1986-08-29T09:44:09.597035+05:30",
+     "duration_years": 1.05,
+     "duration_days": 383.5125,
+     "traditional_duration": {
+      "years": 1,
+      "months": 0,
+      "days": 18
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 6,
+     "path": [
+      2,
+      6
+     ],
+     "lord": "jupiter",
+     "lord_name": "Jupiter",
+     "lord_sanskrit": "Guru",
+     "abbreviation": "Ju",
+     "start_utc": "1986-08-29T04:14:09.597035Z",
+     "end_utc": "1987-08-05T01:50:09.597035Z",
+     "start_local": "1986-08-29T09:44:09.597035+05:30",
+     "end_local": "1987-08-05T07:20:09.597035+05:30",
+     "duration_years": 0.933333333,
+     "duration_days": 340.9,
+     "traditional_duration": {
+      "years": 0,
+      "months": 11,
+      "days": 6
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 7,
+     "path": [
+      2,
+      7
+     ],
+     "lord": "saturn",
+     "lord_name": "Saturn",
+     "lord_sanskrit": "Shani",
+     "abbreviation": "Sa",
+     "start_utc": "1987-08-05T01:50:09.597035Z",
+     "end_utc": "1988-09-12T21:29:09.597035Z",
+     "start_local": "1987-08-05T07:20:09.597035+05:30",
+     "end_local": "1988-09-13T02:59:09.597035+05:30",
+     "duration_years": 1.108333333,
+     "duration_days": 404.81875,
+     "traditional_duration": {
+      "years": 1,
+      "months": 1,
+      "days": 9
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 8,
+     "path": [
+      2,
+      8
+     ],
+     "lord": "mercury",
+     "lord_name": "Mercury",
+     "lord_sanskrit": "Budha",
+     "abbreviation": "Me",
+     "start_utc": "1988-09-12T21:29:09.597035Z",
+     "end_utc": "1989-09-10T02:26:09.597035Z",
+     "start_local": "1988-09-13T02:59:09.597035+05:30",
+     "end_local": "1989-09-10T07:56:09.597035+05:30",
+     "duration_years": 0.991666667,
+     "duration_days": 362.20625,
+     "traditional_duration": {
+      "years": 0,
+      "months": 11,
+      "days": 27
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    }
+   ]
+  },
+  {
+   "level": "mahadasha",
+   "index": 3,
+   "path": [
+    3
+   ],
+   "lord": "venus",
+   "lord_name": "Venus",
+   "lord_sanskrit": "Shukra",
+   "abbreviation": "Ve",
+   "start_utc": "1989-09-10T02:26:09.597035Z",
+   "end_utc": "2009-09-10T02:26:09.597035Z",
+   "start_local": "1989-09-10T07:56:09.597035+05:30",
+   "end_local": "2009-09-10T07:56:09.597035+05:30",
+   "duration_years": 20.0,
+   "duration_days": 7305.0,
+   "traditional_duration": {
+    "years": 20,
+    "months": 0,
+    "days": 0
+   },
+   "starts_before_birth": false,
+   "ends_before_birth": false,
+   "is_birth_mahadasha": false,
+   "antardashas": [
+    {
+     "level": "antardasha",
+     "index": 0,
+     "path": [
+      3,
+      0
+     ],
+     "lord": "venus",
+     "lord_name": "Venus",
+     "lord_sanskrit": "Shukra",
+     "abbreviation": "Ve",
+     "start_utc": "1989-09-10T02:26:09.597035Z",
+     "end_utc": "1993-01-09T14:26:09.597035Z",
+     "start_local": "1989-09-10T07:56:09.597035+05:30",
+     "end_local": "1993-01-09T19:56:09.597035+05:30",
+     "duration_years": 3.333333333,
+     "duration_days": 1217.5,
+     "traditional_duration": {
+      "years": 3,
+      "months": 4,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 1,
+     "path": [
+      3,
+      1
+     ],
+     "lord": "sun",
+     "lord_name": "Sun",
+     "lord_sanskrit": "Surya",
+     "abbreviation": "Su",
+     "start_utc": "1993-01-09T14:26:09.597035Z",
+     "end_utc": "1994-01-09T20:26:09.597035Z",
+     "start_local": "1993-01-09T19:56:09.597035+05:30",
+     "end_local": "1994-01-10T01:56:09.597035+05:30",
+     "duration_years": 1.0,
+     "duration_days": 365.25,
+     "traditional_duration": {
+      "years": 1,
+      "months": 0,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 2,
+     "path": [
+      3,
+      2
+     ],
+     "lord": "moon",
+     "lord_name": "Moon",
+     "lord_sanskrit": "Chandra",
+     "abbreviation": "Mo",
+     "start_utc": "1994-01-09T20:26:09.597035Z",
+     "end_utc": "1995-09-10T14:26:09.597035Z",
+     "start_local": "1994-01-10T01:56:09.597035+05:30",
+     "end_local": "1995-09-10T19:56:09.597035+05:30",
+     "duration_years": 1.666666667,
+     "duration_days": 608.75,
+     "traditional_duration": {
+      "years": 1,
+      "months": 8,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 3,
+     "path": [
+      3,
+      3
+     ],
+     "lord": "mars",
+     "lord_name": "Mars",
+     "lord_sanskrit": "Mangala",
+     "abbreviation": "Ma",
+     "start_utc": "1995-09-10T14:26:09.597035Z",
+     "end_utc": "1996-11-09T17:26:09.597035Z",
+     "start_local": "1995-09-10T19:56:09.597035+05:30",
+     "end_local": "1996-11-09T22:56:09.597035+05:30",
+     "duration_years": 1.166666667,
+     "duration_days": 426.125,
+     "traditional_duration": {
+      "years": 1,
+      "months": 2,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 4,
+     "path": [
+      3,
+      4
+     ],
+     "lord": "rahu",
+     "lord_name": "Rahu",
+     "lord_sanskrit": "Rahu",
+     "abbreviation": "Ra",
+     "start_utc": "1996-11-09T17:26:09.597035Z",
+     "end_utc": "1999-11-10T11:26:09.597035Z",
+     "start_local": "1996-11-09T22:56:09.597035+05:30",
+     "end_local": "1999-11-10T16:56:09.597035+05:30",
+     "duration_years": 3.0,
+     "duration_days": 1095.75,
+     "traditional_duration": {
+      "years": 3,
+      "months": 0,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 5,
+     "path": [
+      3,
+      5
+     ],
+     "lord": "jupiter",
+     "lord_name": "Jupiter",
+     "lord_sanskrit": "Guru",
+     "abbreviation": "Ju",
+     "start_utc": "1999-11-10T11:26:09.597035Z",
+     "end_utc": "2002-07-11T11:26:09.597035Z",
+     "start_local": "1999-11-10T16:56:09.597035+05:30",
+     "end_local": "2002-07-11T16:56:09.597035+05:30",
+     "duration_years": 2.666666667,
+     "duration_days": 974.0,
+     "traditional_duration": {
+      "years": 2,
+      "months": 8,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 6,
+     "path": [
+      3,
+      6
+     ],
+     "lord": "saturn",
+     "lord_name": "Saturn",
+     "lord_sanskrit": "Shani",
+     "abbreviation": "Sa",
+     "start_utc": "2002-07-11T11:26:09.597035Z",
+     "end_utc": "2005-09-10T02:26:09.597035Z",
+     "start_local": "2002-07-11T16:56:09.597035+05:30",
+     "end_local": "2005-09-10T07:56:09.597035+05:30",
+     "duration_years": 3.166666667,
+     "duration_days": 1156.625,
+     "traditional_duration": {
+      "years": 3,
+      "months": 2,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 7,
+     "path": [
+      3,
+      7
+     ],
+     "lord": "mercury",
+     "lord_name": "Mercury",
+     "lord_sanskrit": "Budha",
+     "abbreviation": "Me",
+     "start_utc": "2005-09-10T02:26:09.597035Z",
+     "end_utc": "2008-07-10T23:26:09.597035Z",
+     "start_local": "2005-09-10T07:56:09.597035+05:30",
+     "end_local": "2008-07-11T04:56:09.597035+05:30",
+     "duration_years": 2.833333333,
+     "duration_days": 1034.875,
+     "traditional_duration": {
+      "years": 2,
+      "months": 10,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 8,
+     "path": [
+      3,
+      8
+     ],
+     "lord": "ketu",
+     "lord_name": "Ketu",
+     "lord_sanskrit": "Ketu",
+     "abbreviation": "Ke",
+     "start_utc": "2008-07-10T23:26:09.597035Z",
+     "end_utc": "2009-09-10T02:26:09.597035Z",
+     "start_local": "2008-07-11T04:56:09.597035+05:30",
+     "end_local": "2009-09-10T07:56:09.597035+05:30",
+     "duration_years": 1.166666667,
+     "duration_days": 426.125,
+     "traditional_duration": {
+      "years": 1,
+      "months": 2,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    }
+   ]
+  },
+  {
+   "level": "mahadasha",
+   "index": 4,
+   "path": [
+    4
+   ],
+   "lord": "sun",
+   "lord_name": "Sun",
+   "lord_sanskrit": "Surya",
+   "abbreviation": "Su",
+   "start_utc": "2009-09-10T02:26:09.597035Z",
+   "end_utc": "2015-09-10T14:26:09.597035Z",
+   "start_local": "2009-09-10T07:56:09.597035+05:30",
+   "end_local": "2015-09-10T19:56:09.597035+05:30",
+   "duration_years": 6.0,
+   "duration_days": 2191.5,
+   "traditional_duration": {
+    "years": 6,
+    "months": 0,
+    "days": 0
+   },
+   "starts_before_birth": false,
+   "ends_before_birth": false,
+   "is_birth_mahadasha": false,
+   "antardashas": [
+    {
+     "level": "antardasha",
+     "index": 0,
+     "path": [
+      4,
+      0
+     ],
+     "lord": "sun",
+     "lord_name": "Sun",
+     "lord_sanskrit": "Surya",
+     "abbreviation": "Su",
+     "start_utc": "2009-09-10T02:26:09.597035Z",
+     "end_utc": "2009-12-28T16:14:09.597035Z",
+     "start_local": "2009-09-10T07:56:09.597035+05:30",
+     "end_local": "2009-12-28T21:44:09.597035+05:30",
+     "duration_years": 0.3,
+     "duration_days": 109.575,
+     "traditional_duration": {
+      "years": 0,
+      "months": 3,
+      "days": 18
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 1,
+     "path": [
+      4,
+      1
+     ],
+     "lord": "moon",
+     "lord_name": "Moon",
+     "lord_sanskrit": "Chandra",
+     "abbreviation": "Mo",
+     "start_utc": "2009-12-28T16:14:09.597035Z",
+     "end_utc": "2010-06-29T07:14:09.597035Z",
+     "start_local": "2009-12-28T21:44:09.597035+05:30",
+     "end_local": "2010-06-29T12:44:09.597035+05:30",
+     "duration_years": 0.5,
+     "duration_days": 182.625,
+     "traditional_duration": {
+      "years": 0,
+      "months": 6,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 2,
+     "path": [
+      4,
+      2
+     ],
+     "lord": "mars",
+     "lord_name": "Mars",
+     "lord_sanskrit": "Mangala",
+     "abbreviation": "Ma",
+     "start_utc": "2010-06-29T07:14:09.597035Z",
+     "end_utc": "2010-11-04T03:20:09.597035Z",
+     "start_local": "2010-06-29T12:44:09.597035+05:30",
+     "end_local": "2010-11-04T08:50:09.597035+05:30",
+     "duration_years": 0.35,
+     "duration_days": 127.8375,
+     "traditional_duration": {
+      "years": 0,
+      "months": 4,
+      "days": 6
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 3,
+     "path": [
+      4,
+      3
+     ],
+     "lord": "rahu",
+     "lord_name": "Rahu",
+     "lord_sanskrit": "Rahu",
+     "abbreviation": "Ra",
+     "start_utc": "2010-11-04T03:20:09.597035Z",
+     "end_utc": "2011-09-28T20:44:09.597035Z",
+     "start_local": "2010-11-04T08:50:09.597035+05:30",
+     "end_local": "2011-09-29T02:14:09.597035+05:30",
+     "duration_years": 0.9,
+     "duration_days": 328.725,
+     "traditional_duration": {
+      "years": 0,
+      "months": 10,
+      "days": 24
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 4,
+     "path": [
+      4,
+      4
+     ],
+     "lord": "jupiter",
+     "lord_name": "Jupiter",
+     "lord_sanskrit": "Guru",
+     "abbreviation": "Ju",
+     "start_utc": "2011-09-28T20:44:09.597035Z",
+     "end_utc": "2012-07-17T01:32:09.597035Z",
+     "start_local": "2011-09-29T02:14:09.597035+05:30",
+     "end_local": "2012-07-17T07:02:09.597035+05:30",
+     "duration_years": 0.8,
+     "duration_days": 292.2,
+     "traditional_duration": {
+      "years": 0,
+      "months": 9,
+      "days": 18
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 5,
+     "path": [
+      4,
+      5
+     ],
+     "lord": "saturn",
+     "lord_name": "Saturn",
+     "lord_sanskrit": "Shani",
+     "abbreviation": "Sa",
+     "start_utc": "2012-07-17T01:32:09.597035Z",
+     "end_utc": "2013-06-29T01:14:09.597035Z",
+     "start_local": "2012-07-17T07:02:09.597035+05:30",
+     "end_local": "2013-06-29T06:44:09.597035+05:30",
+     "duration_years": 0.95,
+     "duration_days": 346.9875,
+     "traditional_duration": {
+      "years": 0,
+      "months": 11,
+      "days": 12
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 6,
+     "path": [
+      4,
+      6
+     ],
+     "lord": "mercury",
+     "lord_name": "Mercury",
+     "lord_sanskrit": "Budha",
+     "abbreviation": "Me",
+     "start_utc": "2013-06-29T01:14:09.597035Z",
+     "end_utc": "2014-05-05T12:20:09.597035Z",
+     "start_local": "2013-06-29T06:44:09.597035+05:30",
+     "end_local": "2014-05-05T17:50:09.597035+05:30",
+     "duration_years": 0.85,
+     "duration_days": 310.4625,
+     "traditional_duration": {
+      "years": 0,
+      "months": 10,
+      "days": 6
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 7,
+     "path": [
+      4,
+      7
+     ],
+     "lord": "ketu",
+     "lord_name": "Ketu",
+     "lord_sanskrit": "Ketu",
+     "abbreviation": "Ke",
+     "start_utc": "2014-05-05T12:20:09.597035Z",
+     "end_utc": "2014-09-10T08:26:09.597035Z",
+     "start_local": "2014-05-05T17:50:09.597035+05:30",
+     "end_local": "2014-09-10T13:56:09.597035+05:30",
+     "duration_years": 0.35,
+     "duration_days": 127.8375,
+     "traditional_duration": {
+      "years": 0,
+      "months": 4,
+      "days": 6
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 8,
+     "path": [
+      4,
+      8
+     ],
+     "lord": "venus",
+     "lord_name": "Venus",
+     "lord_sanskrit": "Shukra",
+     "abbreviation": "Ve",
+     "start_utc": "2014-09-10T08:26:09.597035Z",
+     "end_utc": "2015-09-10T14:26:09.597035Z",
+     "start_local": "2014-09-10T13:56:09.597035+05:30",
+     "end_local": "2015-09-10T19:56:09.597035+05:30",
+     "duration_years": 1.0,
+     "duration_days": 365.25,
+     "traditional_duration": {
+      "years": 1,
+      "months": 0,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    }
+   ]
+  },
+  {
+   "level": "mahadasha",
+   "index": 5,
+   "path": [
+    5
+   ],
+   "lord": "moon",
+   "lord_name": "Moon",
+   "lord_sanskrit": "Chandra",
+   "abbreviation": "Mo",
+   "start_utc": "2015-09-10T14:26:09.597035Z",
+   "end_utc": "2025-09-10T02:26:09.597035Z",
+   "start_local": "2015-09-10T19:56:09.597035+05:30",
+   "end_local": "2025-09-10T07:56:09.597035+05:30",
+   "duration_years": 10.0,
+   "duration_days": 3652.5,
+   "traditional_duration": {
+    "years": 10,
+    "months": 0,
+    "days": 0
+   },
+   "starts_before_birth": false,
+   "ends_before_birth": false,
+   "is_birth_mahadasha": false,
+   "antardashas": [
+    {
+     "level": "antardasha",
+     "index": 0,
+     "path": [
+      5,
+      0
+     ],
+     "lord": "moon",
+     "lord_name": "Moon",
+     "lord_sanskrit": "Chandra",
+     "abbreviation": "Mo",
+     "start_utc": "2015-09-10T14:26:09.597035Z",
+     "end_utc": "2016-07-10T23:26:09.597035Z",
+     "start_local": "2015-09-10T19:56:09.597035+05:30",
+     "end_local": "2016-07-11T04:56:09.597035+05:30",
+     "duration_years": 0.833333333,
+     "duration_days": 304.375,
+     "traditional_duration": {
+      "years": 0,
+      "months": 10,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 1,
+     "path": [
+      5,
+      1
+     ],
+     "lord": "mars",
+     "lord_name": "Mars",
+     "lord_sanskrit": "Mangala",
+     "abbreviation": "Ma",
+     "start_utc": "2016-07-10T23:26:09.597035Z",
+     "end_utc": "2017-02-09T00:56:09.597035Z",
+     "start_local": "2016-07-11T04:56:09.597035+05:30",
+     "end_local": "2017-02-09T06:26:09.597035+05:30",
+     "duration_years": 0.583333333,
+     "duration_days": 213.0625,
+     "traditional_duration": {
+      "years": 0,
+      "months": 7,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 2,
+     "path": [
+      5,
+      2
+     ],
+     "lord": "rahu",
+     "lord_name": "Rahu",
+     "lord_sanskrit": "Rahu",
+     "abbreviation": "Ra",
+     "start_utc": "2017-02-09T00:56:09.597035Z",
+     "end_utc": "2018-08-10T21:56:09.597035Z",
+     "start_local": "2017-02-09T06:26:09.597035+05:30",
+     "end_local": "2018-08-11T03:26:09.597035+05:30",
+     "duration_years": 1.5,
+     "duration_days": 547.875,
+     "traditional_duration": {
+      "years": 1,
+      "months": 6,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 3,
+     "path": [
+      5,
+      3
+     ],
+     "lord": "jupiter",
+     "lord_name": "Jupiter",
+     "lord_sanskrit": "Guru",
+     "abbreviation": "Ju",
+     "start_utc": "2018-08-10T21:56:09.597035Z",
+     "end_utc": "2019-12-10T21:56:09.597035Z",
+     "start_local": "2018-08-11T03:26:09.597035+05:30",
+     "end_local": "2019-12-11T03:26:09.597035+05:30",
+     "duration_years": 1.333333333,
+     "duration_days": 487.0,
+     "traditional_duration": {
+      "years": 1,
+      "months": 4,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 4,
+     "path": [
+      5,
+      4
+     ],
+     "lord": "saturn",
+     "lord_name": "Saturn",
+     "lord_sanskrit": "Shani",
+     "abbreviation": "Sa",
+     "start_utc": "2019-12-10T21:56:09.597035Z",
+     "end_utc": "2021-07-11T05:26:09.597035Z",
+     "start_local": "2019-12-11T03:26:09.597035+05:30",
+     "end_local": "2021-07-11T10:56:09.597035+05:30",
+     "duration_years": 1.583333333,
+     "duration_days": 578.3125,
+     "traditional_duration": {
+      "years": 1,
+      "months": 7,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 5,
+     "path": [
+      5,
+      5
+     ],
+     "lord": "mercury",
+     "lord_name": "Mercury",
+     "lord_sanskrit": "Budha",
+     "abbreviation": "Me",
+     "start_utc": "2021-07-11T05:26:09.597035Z",
+     "end_utc": "2022-12-10T15:56:09.597035Z",
+     "start_local": "2021-07-11T10:56:09.597035+05:30",
+     "end_local": "2022-12-10T21:26:09.597035+05:30",
+     "duration_years": 1.416666667,
+     "duration_days": 517.4375,
+     "traditional_duration": {
+      "years": 1,
+      "months": 5,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 6,
+     "path": [
+      5,
+      6
+     ],
+     "lord": "ketu",
+     "lord_name": "Ketu",
+     "lord_sanskrit": "Ketu",
+     "abbreviation": "Ke",
+     "start_utc": "2022-12-10T15:56:09.597035Z",
+     "end_utc": "2023-07-11T17:26:09.597035Z",
+     "start_local": "2022-12-10T21:26:09.597035+05:30",
+     "end_local": "2023-07-11T22:56:09.597035+05:30",
+     "duration_years": 0.583333333,
+     "duration_days": 213.0625,
+     "traditional_duration": {
+      "years": 0,
+      "months": 7,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 7,
+     "path": [
+      5,
+      7
+     ],
+     "lord": "venus",
+     "lord_name": "Venus",
+     "lord_sanskrit": "Shukra",
+     "abbreviation": "Ve",
+     "start_utc": "2023-07-11T17:26:09.597035Z",
+     "end_utc": "2025-03-11T11:26:09.597035Z",
+     "start_local": "2023-07-11T22:56:09.597035+05:30",
+     "end_local": "2025-03-11T16:56:09.597035+05:30",
+     "duration_years": 1.666666667,
+     "duration_days": 608.75,
+     "traditional_duration": {
+      "years": 1,
+      "months": 8,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 8,
+     "path": [
+      5,
+      8
+     ],
+     "lord": "sun",
+     "lord_name": "Sun",
+     "lord_sanskrit": "Surya",
+     "abbreviation": "Su",
+     "start_utc": "2025-03-11T11:26:09.597035Z",
+     "end_utc": "2025-09-10T02:26:09.597035Z",
+     "start_local": "2025-03-11T16:56:09.597035+05:30",
+     "end_local": "2025-09-10T07:56:09.597035+05:30",
+     "duration_years": 0.5,
+     "duration_days": 182.625,
+     "traditional_duration": {
+      "years": 0,
+      "months": 6,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    }
+   ]
+  },
+  {
+   "level": "mahadasha",
+   "index": 6,
+   "path": [
+    6
+   ],
+   "lord": "mars",
+   "lord_name": "Mars",
+   "lord_sanskrit": "Mangala",
+   "abbreviation": "Ma",
+   "start_utc": "2025-09-10T02:26:09.597035Z",
+   "end_utc": "2032-09-09T20:26:09.597035Z",
+   "start_local": "2025-09-10T07:56:09.597035+05:30",
+   "end_local": "2032-09-10T01:56:09.597035+05:30",
+   "duration_years": 7.0,
+   "duration_days": 2556.75,
+   "traditional_duration": {
+    "years": 7,
+    "months": 0,
+    "days": 0
+   },
+   "starts_before_birth": false,
+   "ends_before_birth": false,
+   "is_birth_mahadasha": false,
+   "antardashas": [
+    {
+     "level": "antardasha",
+     "index": 0,
+     "path": [
+      6,
+      0
+     ],
+     "lord": "mars",
+     "lord_name": "Mars",
+     "lord_sanskrit": "Mangala",
+     "abbreviation": "Ma",
+     "start_utc": "2025-09-10T02:26:09.597035Z",
+     "end_utc": "2026-02-06T05:53:09.597035Z",
+     "start_local": "2025-09-10T07:56:09.597035+05:30",
+     "end_local": "2026-02-06T11:23:09.597035+05:30",
+     "duration_years": 0.408333333,
+     "duration_days": 149.14375,
+     "traditional_duration": {
+      "years": 0,
+      "months": 4,
+      "days": 27
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 1,
+     "path": [
+      6,
+      1
+     ],
+     "lord": "rahu",
+     "lord_name": "Rahu",
+     "lord_sanskrit": "Rahu",
+     "abbreviation": "Ra",
+     "start_utc": "2026-02-06T05:53:09.597035Z",
+     "end_utc": "2027-02-24T18:11:09.597035Z",
+     "start_local": "2026-02-06T11:23:09.597035+05:30",
+     "end_local": "2027-02-24T23:41:09.597035+05:30",
+     "duration_years": 1.05,
+     "duration_days": 383.5125,
+     "traditional_duration": {
+      "years": 1,
+      "months": 0,
+      "days": 18
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 2,
+     "path": [
+      6,
+      2
+     ],
+     "lord": "jupiter",
+     "lord_name": "Jupiter",
+     "lord_sanskrit": "Guru",
+     "abbreviation": "Ju",
+     "start_utc": "2027-02-24T18:11:09.597035Z",
+     "end_utc": "2028-01-31T15:47:09.597035Z",
+     "start_local": "2027-02-24T23:41:09.597035+05:30",
+     "end_local": "2028-01-31T21:17:09.597035+05:30",
+     "duration_years": 0.933333333,
+     "duration_days": 340.9,
+     "traditional_duration": {
+      "years": 0,
+      "months": 11,
+      "days": 6
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 3,
+     "path": [
+      6,
+      3
+     ],
+     "lord": "saturn",
+     "lord_name": "Saturn",
+     "lord_sanskrit": "Shani",
+     "abbreviation": "Sa",
+     "start_utc": "2028-01-31T15:47:09.597035Z",
+     "end_utc": "2029-03-11T11:26:09.597035Z",
+     "start_local": "2028-01-31T21:17:09.597035+05:30",
+     "end_local": "2029-03-11T16:56:09.597035+05:30",
+     "duration_years": 1.108333333,
+     "duration_days": 404.81875,
+     "traditional_duration": {
+      "years": 1,
+      "months": 1,
+      "days": 9
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 4,
+     "path": [
+      6,
+      4
+     ],
+     "lord": "mercury",
+     "lord_name": "Mercury",
+     "lord_sanskrit": "Budha",
+     "abbreviation": "Me",
+     "start_utc": "2029-03-11T11:26:09.597035Z",
+     "end_utc": "2030-03-08T16:23:09.597035Z",
+     "start_local": "2029-03-11T16:56:09.597035+05:30",
+     "end_local": "2030-03-08T21:53:09.597035+05:30",
+     "duration_years": 0.991666667,
+     "duration_days": 362.20625,
+     "traditional_duration": {
+      "years": 0,
+      "months": 11,
+      "days": 27
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 5,
+     "path": [
+      6,
+      5
+     ],
+     "lord": "ketu",
+     "lord_name": "Ketu",
+     "lord_sanskrit": "Ketu",
+     "abbreviation": "Ke",
+     "start_utc": "2030-03-08T16:23:09.597035Z",
+     "end_utc": "2030-08-04T19:50:09.597035Z",
+     "start_local": "2030-03-08T21:53:09.597035+05:30",
+     "end_local": "2030-08-05T01:20:09.597035+05:30",
+     "duration_years": 0.408333333,
+     "duration_days": 149.14375,
+     "traditional_duration": {
+      "years": 0,
+      "months": 4,
+      "days": 27
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 6,
+     "path": [
+      6,
+      6
+     ],
+     "lord": "venus",
+     "lord_name": "Venus",
+     "lord_sanskrit": "Shukra",
+     "abbreviation": "Ve",
+     "start_utc": "2030-08-04T19:50:09.597035Z",
+     "end_utc": "2031-10-04T22:50:09.597035Z",
+     "start_local": "2030-08-05T01:20:09.597035+05:30",
+     "end_local": "2031-10-05T04:20:09.597035+05:30",
+     "duration_years": 1.166666667,
+     "duration_days": 426.125,
+     "traditional_duration": {
+      "years": 1,
+      "months": 2,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 7,
+     "path": [
+      6,
+      7
+     ],
+     "lord": "sun",
+     "lord_name": "Sun",
+     "lord_sanskrit": "Surya",
+     "abbreviation": "Su",
+     "start_utc": "2031-10-04T22:50:09.597035Z",
+     "end_utc": "2032-02-09T18:56:09.597035Z",
+     "start_local": "2031-10-05T04:20:09.597035+05:30",
+     "end_local": "2032-02-10T00:26:09.597035+05:30",
+     "duration_years": 0.35,
+     "duration_days": 127.8375,
+     "traditional_duration": {
+      "years": 0,
+      "months": 4,
+      "days": 6
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 8,
+     "path": [
+      6,
+      8
+     ],
+     "lord": "moon",
+     "lord_name": "Moon",
+     "lord_sanskrit": "Chandra",
+     "abbreviation": "Mo",
+     "start_utc": "2032-02-09T18:56:09.597035Z",
+     "end_utc": "2032-09-09T20:26:09.597035Z",
+     "start_local": "2032-02-10T00:26:09.597035+05:30",
+     "end_local": "2032-09-10T01:56:09.597035+05:30",
+     "duration_years": 0.583333333,
+     "duration_days": 213.0625,
+     "traditional_duration": {
+      "years": 0,
+      "months": 7,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    }
+   ]
+  },
+  {
+   "level": "mahadasha",
+   "index": 7,
+   "path": [
+    7
+   ],
+   "lord": "rahu",
+   "lord_name": "Rahu",
+   "lord_sanskrit": "Rahu",
+   "abbreviation": "Ra",
+   "start_utc": "2032-09-09T20:26:09.597035Z",
+   "end_utc": "2050-09-10T08:26:09.597035Z",
+   "start_local": "2032-09-10T01:56:09.597035+05:30",
+   "end_local": "2050-09-10T13:56:09.597035+05:30",
+   "duration_years": 18.0,
+   "duration_days": 6574.5,
+   "traditional_duration": {
+    "years": 18,
+    "months": 0,
+    "days": 0
+   },
+   "starts_before_birth": false,
+   "ends_before_birth": false,
+   "is_birth_mahadasha": false,
+   "antardashas": [
+    {
+     "level": "antardasha",
+     "index": 0,
+     "path": [
+      7,
+      0
+     ],
+     "lord": "rahu",
+     "lord_name": "Rahu",
+     "lord_sanskrit": "Rahu",
+     "abbreviation": "Ra",
+     "start_utc": "2032-09-09T20:26:09.597035Z",
+     "end_utc": "2035-05-24T00:38:09.597035Z",
+     "start_local": "2032-09-10T01:56:09.597035+05:30",
+     "end_local": "2035-05-24T06:08:09.597035+05:30",
+     "duration_years": 2.7,
+     "duration_days": 986.175,
+     "traditional_duration": {
+      "years": 2,
+      "months": 8,
+      "days": 12
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 1,
+     "path": [
+      7,
+      1
+     ],
+     "lord": "jupiter",
+     "lord_name": "Jupiter",
+     "lord_sanskrit": "Guru",
+     "abbreviation": "Ju",
+     "start_utc": "2035-05-24T00:38:09.597035Z",
+     "end_utc": "2037-10-16T15:02:09.597035Z",
+     "start_local": "2035-05-24T06:08:09.597035+05:30",
+     "end_local": "2037-10-16T20:32:09.597035+05:30",
+     "duration_years": 2.4,
+     "duration_days": 876.6,
+     "traditional_duration": {
+      "years": 2,
+      "months": 4,
+      "days": 24
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 2,
+     "path": [
+      7,
+      2
+     ],
+     "lord": "saturn",
+     "lord_name": "Saturn",
+     "lord_sanskrit": "Shani",
+     "abbreviation": "Sa",
+     "start_utc": "2037-10-16T15:02:09.597035Z",
+     "end_utc": "2040-08-22T14:08:09.597035Z",
+     "start_local": "2037-10-16T20:32:09.597035+05:30",
+     "end_local": "2040-08-22T19:38:09.597035+05:30",
+     "duration_years": 2.85,
+     "duration_days": 1040.9625,
+     "traditional_duration": {
+      "years": 2,
+      "months": 10,
+      "days": 6
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 3,
+     "path": [
+      7,
+      3
+     ],
+     "lord": "mercury",
+     "lord_name": "Mercury",
+     "lord_sanskrit": "Budha",
+     "abbreviation": "Me",
+     "start_utc": "2040-08-22T14:08:09.597035Z",
+     "end_utc": "2043-03-11T23:26:09.597035Z",
+     "start_local": "2040-08-22T19:38:09.597035+05:30",
+     "end_local": "2043-03-12T04:56:09.597035+05:30",
+     "duration_years": 2.55,
+     "duration_days": 931.3875,
+     "traditional_duration": {
+      "years": 2,
+      "months": 6,
+      "days": 18
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 4,
+     "path": [
+      7,
+      4
+     ],
+     "lord": "ketu",
+     "lord_name": "Ketu",
+     "lord_sanskrit": "Ketu",
+     "abbreviation": "Ke",
+     "start_utc": "2043-03-11T23:26:09.597035Z",
+     "end_utc": "2044-03-29T11:44:09.597035Z",
+     "start_local": "2043-03-12T04:56:09.597035+05:30",
+     "end_local": "2044-03-29T17:14:09.597035+05:30",
+     "duration_years": 1.05,
+     "duration_days": 383.5125,
+     "traditional_duration": {
+      "years": 1,
+      "months": 0,
+      "days": 18
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 5,
+     "path": [
+      7,
+      5
+     ],
+     "lord": "venus",
+     "lord_name": "Venus",
+     "lord_sanskrit": "Shukra",
+     "abbreviation": "Ve",
+     "start_utc": "2044-03-29T11:44:09.597035Z",
+     "end_utc": "2047-03-30T05:44:09.597035Z",
+     "start_local": "2044-03-29T17:14:09.597035+05:30",
+     "end_local": "2047-03-30T11:14:09.597035+05:30",
+     "duration_years": 3.0,
+     "duration_days": 1095.75,
+     "traditional_duration": {
+      "years": 3,
+      "months": 0,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 6,
+     "path": [
+      7,
+      6
+     ],
+     "lord": "sun",
+     "lord_name": "Sun",
+     "lord_sanskrit": "Surya",
+     "abbreviation": "Su",
+     "start_utc": "2047-03-30T05:44:09.597035Z",
+     "end_utc": "2048-02-21T23:08:09.597035Z",
+     "start_local": "2047-03-30T11:14:09.597035+05:30",
+     "end_local": "2048-02-22T04:38:09.597035+05:30",
+     "duration_years": 0.9,
+     "duration_days": 328.725,
+     "traditional_duration": {
+      "years": 0,
+      "months": 10,
+      "days": 24
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 7,
+     "path": [
+      7,
+      7
+     ],
+     "lord": "moon",
+     "lord_name": "Moon",
+     "lord_sanskrit": "Chandra",
+     "abbreviation": "Mo",
+     "start_utc": "2048-02-21T23:08:09.597035Z",
+     "end_utc": "2049-08-22T20:08:09.597035Z",
+     "start_local": "2048-02-22T04:38:09.597035+05:30",
+     "end_local": "2049-08-23T01:38:09.597035+05:30",
+     "duration_years": 1.5,
+     "duration_days": 547.875,
+     "traditional_duration": {
+      "years": 1,
+      "months": 6,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 8,
+     "path": [
+      7,
+      8
+     ],
+     "lord": "mars",
+     "lord_name": "Mars",
+     "lord_sanskrit": "Mangala",
+     "abbreviation": "Ma",
+     "start_utc": "2049-08-22T20:08:09.597035Z",
+     "end_utc": "2050-09-10T08:26:09.597035Z",
+     "start_local": "2049-08-23T01:38:09.597035+05:30",
+     "end_local": "2050-09-10T13:56:09.597035+05:30",
+     "duration_years": 1.05,
+     "duration_days": 383.5125,
+     "traditional_duration": {
+      "years": 1,
+      "months": 0,
+      "days": 18
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    }
+   ]
+  },
+  {
+   "level": "mahadasha",
+   "index": 8,
+   "path": [
+    8
+   ],
+   "lord": "jupiter",
+   "lord_name": "Jupiter",
+   "lord_sanskrit": "Guru",
+   "abbreviation": "Ju",
+   "start_utc": "2050-09-10T08:26:09.597035Z",
+   "end_utc": "2066-09-10T08:26:09.597035Z",
+   "start_local": "2050-09-10T13:56:09.597035+05:30",
+   "end_local": "2066-09-10T13:56:09.597035+05:30",
+   "duration_years": 16.0,
+   "duration_days": 5844.0,
+   "traditional_duration": {
+    "years": 16,
+    "months": 0,
+    "days": 0
+   },
+   "starts_before_birth": false,
+   "ends_before_birth": false,
+   "is_birth_mahadasha": false,
+   "antardashas": [
+    {
+     "level": "antardasha",
+     "index": 0,
+     "path": [
+      8,
+      0
+     ],
+     "lord": "jupiter",
+     "lord_name": "Jupiter",
+     "lord_sanskrit": "Guru",
+     "abbreviation": "Ju",
+     "start_utc": "2050-09-10T08:26:09.597035Z",
+     "end_utc": "2052-10-28T13:14:09.597035Z",
+     "start_local": "2050-09-10T13:56:09.597035+05:30",
+     "end_local": "2052-10-28T18:44:09.597035+05:30",
+     "duration_years": 2.133333333,
+     "duration_days": 779.2,
+     "traditional_duration": {
+      "years": 2,
+      "months": 1,
+      "days": 18
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 1,
+     "path": [
+      8,
+      1
+     ],
+     "lord": "saturn",
+     "lord_name": "Saturn",
+     "lord_sanskrit": "Shani",
+     "abbreviation": "Sa",
+     "start_utc": "2052-10-28T13:14:09.597035Z",
+     "end_utc": "2055-05-11T20:26:09.597035Z",
+     "start_local": "2052-10-28T18:44:09.597035+05:30",
+     "end_local": "2055-05-12T01:56:09.597035+05:30",
+     "duration_years": 2.533333333,
+     "duration_days": 925.3,
+     "traditional_duration": {
+      "years": 2,
+      "months": 6,
+      "days": 12
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 2,
+     "path": [
+      8,
+      2
+     ],
+     "lord": "mercury",
+     "lord_name": "Mercury",
+     "lord_sanskrit": "Budha",
+     "abbreviation": "Me",
+     "start_utc": "2055-05-11T20:26:09.597035Z",
+     "end_utc": "2057-08-16T18:02:09.597035Z",
+     "start_local": "2055-05-12T01:56:09.597035+05:30",
+     "end_local": "2057-08-16T23:32:09.597035+05:30",
+     "duration_years": 2.266666667,
+     "duration_days": 827.9,
+     "traditional_duration": {
+      "years": 2,
+      "months": 3,
+      "days": 6
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 3,
+     "path": [
+      8,
+      3
+     ],
+     "lord": "ketu",
+     "lord_name": "Ketu",
+     "lord_sanskrit": "Ketu",
+     "abbreviation": "Ke",
+     "start_utc": "2057-08-16T18:02:09.597035Z",
+     "end_utc": "2058-07-23T15:38:09.597035Z",
+     "start_local": "2057-08-16T23:32:09.597035+05:30",
+     "end_local": "2058-07-23T21:08:09.597035+05:30",
+     "duration_years": 0.933333333,
+     "duration_days": 340.9,
+     "traditional_duration": {
+      "years": 0,
+      "months": 11,
+      "days": 6
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 4,
+     "path": [
+      8,
+      4
+     ],
+     "lord": "venus",
+     "lord_name": "Venus",
+     "lord_sanskrit": "Shukra",
+     "abbreviation": "Ve",
+     "start_utc": "2058-07-23T15:38:09.597035Z",
+     "end_utc": "2061-03-23T15:38:09.597035Z",
+     "start_local": "2058-07-23T21:08:09.597035+05:30",
+     "end_local": "2061-03-23T21:08:09.597035+05:30",
+     "duration_years": 2.666666667,
+     "duration_days": 974.0,
+     "traditional_duration": {
+      "years": 2,
+      "months": 8,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 5,
+     "path": [
+      8,
+      5
+     ],
+     "lord": "sun",
+     "lord_name": "Sun",
+     "lord_sanskrit": "Surya",
+     "abbreviation": "Su",
+     "start_utc": "2061-03-23T15:38:09.597035Z",
+     "end_utc": "2062-01-09T20:26:09.597035Z",
+     "start_local": "2061-03-23T21:08:09.597035+05:30",
+     "end_local": "2062-01-10T01:56:09.597035+05:30",
+     "duration_years": 0.8,
+     "duration_days": 292.2,
+     "traditional_duration": {
+      "years": 0,
+      "months": 9,
+      "days": 18
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 6,
+     "path": [
+      8,
+      6
+     ],
+     "lord": "moon",
+     "lord_name": "Moon",
+     "lord_sanskrit": "Chandra",
+     "abbreviation": "Mo",
+     "start_utc": "2062-01-09T20:26:09.597035Z",
+     "end_utc": "2063-05-11T20:26:09.597035Z",
+     "start_local": "2062-01-10T01:56:09.597035+05:30",
+     "end_local": "2063-05-12T01:56:09.597035+05:30",
+     "duration_years": 1.333333333,
+     "duration_days": 487.0,
+     "traditional_duration": {
+      "years": 1,
+      "months": 4,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 7,
+     "path": [
+      8,
+      7
+     ],
+     "lord": "mars",
+     "lord_name": "Mars",
+     "lord_sanskrit": "Mangala",
+     "abbreviation": "Ma",
+     "start_utc": "2063-05-11T20:26:09.597035Z",
+     "end_utc": "2064-04-16T18:02:09.597035Z",
+     "start_local": "2063-05-12T01:56:09.597035+05:30",
+     "end_local": "2064-04-16T23:32:09.597035+05:30",
+     "duration_years": 0.933333333,
+     "duration_days": 340.9,
+     "traditional_duration": {
+      "years": 0,
+      "months": 11,
+      "days": 6
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 8,
+     "path": [
+      8,
+      8
+     ],
+     "lord": "rahu",
+     "lord_name": "Rahu",
+     "lord_sanskrit": "Rahu",
+     "abbreviation": "Ra",
+     "start_utc": "2064-04-16T18:02:09.597035Z",
+     "end_utc": "2066-09-10T08:26:09.597035Z",
+     "start_local": "2064-04-16T23:32:09.597035+05:30",
+     "end_local": "2066-09-10T13:56:09.597035+05:30",
+     "duration_years": 2.4,
+     "duration_days": 876.6,
+     "traditional_duration": {
+      "years": 2,
+      "months": 4,
+      "days": 24
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    }
+   ]
+  },
+  {
+   "level": "mahadasha",
+   "index": 9,
+   "path": [
+    9
+   ],
+   "lord": "saturn",
+   "lord_name": "Saturn",
+   "lord_sanskrit": "Shani",
+   "abbreviation": "Sa",
+   "start_utc": "2066-09-10T08:26:09.597035Z",
+   "end_utc": "2085-09-10T02:26:09.597035Z",
+   "start_local": "2066-09-10T13:56:09.597035+05:30",
+   "end_local": "2085-09-10T07:56:09.597035+05:30",
+   "duration_years": 19.0,
+   "duration_days": 6939.75,
+   "traditional_duration": {
+    "years": 19,
+    "months": 0,
+    "days": 0
+   },
+   "starts_before_birth": false,
+   "ends_before_birth": false,
+   "is_birth_mahadasha": false,
+   "antardashas": [
+    {
+     "level": "antardasha",
+     "index": 0,
+     "path": [
+      9,
+      0
+     ],
+     "lord": "saturn",
+     "lord_name": "Saturn",
+     "lord_sanskrit": "Shani",
+     "abbreviation": "Sa",
+     "start_utc": "2066-09-10T08:26:09.597035Z",
+     "end_utc": "2069-09-13T03:29:09.597035Z",
+     "start_local": "2066-09-10T13:56:09.597035+05:30",
+     "end_local": "2069-09-13T08:59:09.597035+05:30",
+     "duration_years": 3.008333333,
+     "duration_days": 1098.79375,
+     "traditional_duration": {
+      "years": 3,
+      "months": 0,
+      "days": 3
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 1,
+     "path": [
+      9,
+      1
+     ],
+     "lord": "mercury",
+     "lord_name": "Mercury",
+     "lord_sanskrit": "Budha",
+     "abbreviation": "Me",
+     "start_utc": "2069-09-13T03:29:09.597035Z",
+     "end_utc": "2072-05-23T06:38:09.597035Z",
+     "start_local": "2069-09-13T08:59:09.597035+05:30",
+     "end_local": "2072-05-23T12:08:09.597035+05:30",
+     "duration_years": 2.691666667,
+     "duration_days": 983.13125,
+     "traditional_duration": {
+      "years": 2,
+      "months": 8,
+      "days": 9
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 2,
+     "path": [
+      9,
+      2
+     ],
+     "lord": "ketu",
+     "lord_name": "Ketu",
+     "lord_sanskrit": "Ketu",
+     "abbreviation": "Ke",
+     "start_utc": "2072-05-23T06:38:09.597035Z",
+     "end_utc": "2073-07-02T02:17:09.597035Z",
+     "start_local": "2072-05-23T12:08:09.597035+05:30",
+     "end_local": "2073-07-02T07:47:09.597035+05:30",
+     "duration_years": 1.108333333,
+     "duration_days": 404.81875,
+     "traditional_duration": {
+      "years": 1,
+      "months": 1,
+      "days": 9
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 3,
+     "path": [
+      9,
+      3
+     ],
+     "lord": "venus",
+     "lord_name": "Venus",
+     "lord_sanskrit": "Shukra",
+     "abbreviation": "Ve",
+     "start_utc": "2073-07-02T02:17:09.597035Z",
+     "end_utc": "2076-08-31T17:17:09.597035Z",
+     "start_local": "2073-07-02T07:47:09.597035+05:30",
+     "end_local": "2076-08-31T22:47:09.597035+05:30",
+     "duration_years": 3.166666667,
+     "duration_days": 1156.625,
+     "traditional_duration": {
+      "years": 3,
+      "months": 2,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 4,
+     "path": [
+      9,
+      4
+     ],
+     "lord": "sun",
+     "lord_name": "Sun",
+     "lord_sanskrit": "Surya",
+     "abbreviation": "Su",
+     "start_utc": "2076-08-31T17:17:09.597035Z",
+     "end_utc": "2077-08-13T16:59:09.597035Z",
+     "start_local": "2076-08-31T22:47:09.597035+05:30",
+     "end_local": "2077-08-13T22:29:09.597035+05:30",
+     "duration_years": 0.95,
+     "duration_days": 346.9875,
+     "traditional_duration": {
+      "years": 0,
+      "months": 11,
+      "days": 12
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 5,
+     "path": [
+      9,
+      5
+     ],
+     "lord": "moon",
+     "lord_name": "Moon",
+     "lord_sanskrit": "Chandra",
+     "abbreviation": "Mo",
+     "start_utc": "2077-08-13T16:59:09.597035Z",
+     "end_utc": "2079-03-15T00:29:09.597035Z",
+     "start_local": "2077-08-13T22:29:09.597035+05:30",
+     "end_local": "2079-03-15T05:59:09.597035+05:30",
+     "duration_years": 1.583333333,
+     "duration_days": 578.3125,
+     "traditional_duration": {
+      "years": 1,
+      "months": 7,
+      "days": 0
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 6,
+     "path": [
+      9,
+      6
+     ],
+     "lord": "mars",
+     "lord_name": "Mars",
+     "lord_sanskrit": "Mangala",
+     "abbreviation": "Ma",
+     "start_utc": "2079-03-15T00:29:09.597035Z",
+     "end_utc": "2080-04-22T20:08:09.597035Z",
+     "start_local": "2079-03-15T05:59:09.597035+05:30",
+     "end_local": "2080-04-23T01:38:09.597035+05:30",
+     "duration_years": 1.108333333,
+     "duration_days": 404.81875,
+     "traditional_duration": {
+      "years": 1,
+      "months": 1,
+      "days": 9
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 7,
+     "path": [
+      9,
+      7
+     ],
+     "lord": "rahu",
+     "lord_name": "Rahu",
+     "lord_sanskrit": "Rahu",
+     "abbreviation": "Ra",
+     "start_utc": "2080-04-22T20:08:09.597035Z",
+     "end_utc": "2083-02-27T19:14:09.597035Z",
+     "start_local": "2080-04-23T01:38:09.597035+05:30",
+     "end_local": "2083-02-28T00:44:09.597035+05:30",
+     "duration_years": 2.85,
+     "duration_days": 1040.9625,
+     "traditional_duration": {
+      "years": 2,
+      "months": 10,
+      "days": 6
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    },
+    {
+     "level": "antardasha",
+     "index": 8,
+     "path": [
+      9,
+      8
+     ],
+     "lord": "jupiter",
+     "lord_name": "Jupiter",
+     "lord_sanskrit": "Guru",
+     "abbreviation": "Ju",
+     "start_utc": "2083-02-27T19:14:09.597035Z",
+     "end_utc": "2085-09-10T02:26:09.597035Z",
+     "start_local": "2083-02-28T00:44:09.597035+05:30",
+     "end_local": "2085-09-10T07:56:09.597035+05:30",
+     "duration_years": 2.533333333,
+     "duration_days": 925.3,
+     "traditional_duration": {
+      "years": 2,
+      "months": 6,
+      "days": 12
+     },
+     "starts_before_birth": false,
+     "ends_before_birth": false,
+     "pratyantardashas": null
+    }
+   ]
+  }
+ ],
+ "disclaimer": "Vimshottari Dasha periods are a traditional Jyotish timing framework derived from the Moon's position at birth. They are not scientifically established predictions. Calendar dates depend on the Dasha-year convention selected."
+}

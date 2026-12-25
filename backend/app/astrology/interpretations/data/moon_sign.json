@@ -1,0 +1,763 @@
+[
+  {
+    "id": "MOON_SIGN.ARIES",
+    "version": 1,
+    "category": "moon_sign",
+    "conditions": {
+      "sign": 1
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Moon in Aries (Mesha)",
+        "text": "In classical Jyotish, a Moon in Aries (Mesha) is traditionally associated with a quick temper that cools down just as quickly, a love of travel, physical resilience (especially in the legs and knees), and a sociable, persuasive manner that wins people over as friends. The verse also describes a changeable relationship with wealth, a tendency toward restlessness, and some caution around water.",
+        "themes": [
+          "resilience",
+          "travel",
+          "sociability",
+          "changeability"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 1",
+        "chapter": "XVII",
+        "stanza": "1",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation (printed page 161); no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 13",
+        "chapter": "XVII",
+        "stanza": "13",
+        "page": "164",
+        "scan_url": "https://archive.org/details/b2488442x/page/n205/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twelve Moon-sign readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "Chapter XVII, stanza 13 says these Moon-in-sign effects come to pass fully only when the Moon, its sign and that sign's lord are all strong; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Omitted the verse's statements about fondness for sexual union, for 'fight and ... women', and its references to a wounded head and disfigured nails, as not suitable for a general-audience public summary.",
+      "The verse also describes palm lines in the shape of a weapon ('Sakti'); OCR originally misread this word and a human reviewer has not yet confirmed the reading against the print, so it is omitted from the public summary pending review."
+    ]
+  },
+  {
+    "id": "MOON_SIGN.TAURUS",
+    "version": 1,
+    "category": "moon_sign",
+    "conditions": {
+      "sign": 2
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Moon in Taurus (Vrishabha)",
+        "text": "In classical Jyotish, a Moon in Taurus (Vrishabha) is traditionally associated with a graceful appearance and gait, generosity, resilience in the face of misfortune, influence and authority, patient and agreeable manners, a hearty appetite, loyalty to friends, and general happiness in both youth and old age.",
+        "themes": [
+          "resilience",
+          "generosity",
+          "authority",
+          "loyalty"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 2",
+        "chapter": "XVII",
+        "stanza": "2",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation (printed page 161); no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 13",
+        "chapter": "XVII",
+        "stanza": "13",
+        "page": "164",
+        "scan_url": "https://archive.org/details/b2488442x/page/n205/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twelve Moon-sign readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "Chapter XVII, stanza 13 says these Moon-in-sign effects come to pass fully only when the Moon, its sign and that sign's lord are all strong; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Omitted the verse's statements about ailments ('phlegmatic affections'), being 'separated from his kinsmen, wealth and sons', and being 'fond of women', as predictive of loss, illness or children, or otherwise not suitable for a general-audience summary."
+    ]
+  },
+  {
+    "id": "MOON_SIGN.GEMINI",
+    "version": 1,
+    "category": "moon_sign",
+    "conditions": {
+      "sign": 3
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Moon in Gemini (Mithuna)",
+        "text": "In classical Jyotish, a Moon in Gemini (Mithuna) is traditionally associated with sharp intelligence and wit, a talent for reading other people's thoughts and for games, a gift for communication and carrying messages, learning in the sacred texts, a love of music and skill in dance, and a generally attractive, sweet-spoken presence.",
+        "themes": [
+          "intellect",
+          "communication",
+          "wit",
+          "artistry"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 3",
+        "chapter": "XVII",
+        "stanza": "3",
+        "page": "161-162",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation (printed page 161-162); no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 3, continuation on scan leaf n203",
+        "chapter": "XVII",
+        "stanza": "3",
+        "page": "161-162",
+        "scan_url": "https://archive.org/details/b2488442x/page/n203/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Continuation of the same Chapter XVII stanza 3 onto scan leaf n203, in addition to scan leaf n202. Printed pages remain 161-162. AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 13",
+        "chapter": "XVII",
+        "stanza": "13",
+        "page": "164",
+        "scan_url": "https://archive.org/details/b2488442x/page/n205/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twelve Moon-sign readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "Chapter XVII, stanza 13 says these Moon-in-sign effects come to pass fully only when the Moon, its sign and that sign's lord are all strong; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Omitted the verse's sexual-conduct statements ('skilled in sexual union', 'will join in sexual union with hermaphrodites') and its description of being 'fond of women', as not suitable for a general-audience summary."
+    ]
+  },
+  {
+    "id": "MOON_SIGN.CANCER",
+    "version": 1,
+    "category": "moon_sign",
+    "conditions": {
+      "sign": 4
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Moon in Cancer (Karka)",
+        "text": "In classical Jyotish, a Moon in Cancer (Karka) is traditionally associated with a distinctive physical build, a fast and purposeful gait, deep knowledge of astrology, strong and devoted friendships, property interests, and wealth said to wax and wane like the Moon itself. This placement is also linked to being easily moved by kind words from those close to them, a fondness for water and forests, and a gentle, agreeable temperament.",
+        "themes": [
+          "devotion",
+          "adaptability",
+          "nature-affinity",
+          "learning"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 4",
+        "chapter": "XVII",
+        "stanza": "4",
+        "page": "162",
+        "scan_url": "https://archive.org/details/b2488442x/page/n203/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation (printed page 162); no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 13",
+        "chapter": "XVII",
+        "stanza": "13",
+        "page": "164",
+        "scan_url": "https://archive.org/details/b2488442x/page/n205/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twelve Moon-sign readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "Chapter XVII, stanza 13 says these Moon-in-sign effects come to pass fully only when the Moon, its sign and that sign's lord are all strong; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Reworded the verse's phrase 'subject to the influence of women' as a gender-neutral description of being easily moved by those close to them, since the 1885 translation assumes a male native throughout."
+    ]
+  },
+  {
+    "id": "MOON_SIGN.LEO",
+    "version": 1,
+    "category": "moon_sign",
+    "conditions": {
+      "sign": 5
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Moon in Leo (Simha)",
+        "text": "In classical Jyotish, a Moon in Leo (Simha) is traditionally associated with a strong, quick temper that can simmer over small matters, a bold and courageous nature, generosity, firm principles, and a close attachment to one's mother. This placement also favors plain, hearty food and an affinity for forests and hills.",
+        "themes": [
+          "courage",
+          "generosity",
+          "firmness",
+          "temper"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 5",
+        "chapter": "XVII",
+        "stanza": "5",
+        "page": "162",
+        "scan_url": "https://archive.org/details/b2488442x/page/n203/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation (printed page 162); no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 13",
+        "chapter": "XVII",
+        "stanza": "13",
+        "page": "164",
+        "scan_url": "https://archive.org/details/b2488442x/page/n205/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twelve Moon-sign readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "Chapter XVII, stanza 13 says these Moon-in-sign effects come to pass fully only when the Moon, its sign and that sign's lord are all strong; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Omitted the verse's discriminatory statement about hating women, its statement about having very few sons, and its description of susceptibility to physical pain and mental anxiety, as unsuitable for a general-audience summary and as specific claims about children or health that this project avoids presenting."
+    ]
+  },
+  {
+    "id": "MOON_SIGN.VIRGO",
+    "version": 1,
+    "category": "moon_sign",
+    "conditions": {
+      "sign": 6
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Moon in Virgo (Kanya)",
+        "text": "In classical Jyotish, a Moon in Virgo (Kanya) is traditionally associated with a gentle, modest bearing, comfort-loving habits, truthfulness, intelligence and learning, artistic skill in dance, music and painting, sweet speech, and a tendency to live or travel in foreign lands.",
+        "themes": [
+          "modesty",
+          "artistry",
+          "intellect",
+          "gentleness"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 6",
+        "chapter": "XVII",
+        "stanza": "6",
+        "page": "162",
+        "scan_url": "https://archive.org/details/b2488442x/page/n203/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation (printed page 162); no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 13",
+        "chapter": "XVII",
+        "stanza": "13",
+        "page": "164",
+        "scan_url": "https://archive.org/details/b2488442x/page/n205/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twelve Moon-sign readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "Chapter XVII, stanza 13 says these Moon-in-sign effects come to pass fully only when the Moon, its sign and that sign's lord are all strong; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Omitted the verse's sexual-conduct statement, its description of enjoying 'the house and property of other men', and its statement about having daughters and very few sons, as unsuitable for a general-audience summary or as a claim about children that this project avoids presenting."
+    ]
+  },
+  {
+    "id": "MOON_SIGN.LIBRA",
+    "version": 1,
+    "category": "moon_sign",
+    "conditions": {
+      "sign": 7
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Moon in Libra (Tula)",
+        "text": "In classical Jyotish, a Moon in Libra (Tula) is traditionally associated with reverence for sacred teachers and holy traditions, intelligence, scrupulous honesty about others' property, a religious or principled outlook, a tall and slender build, a love of travel, prosperity, and an aptitude for trade. This placement is also linked to receiving an honorific name or title from learned people, and to being protective of one's family.",
+        "themes": [
+          "integrity",
+          "intellect",
+          "prosperity",
+          "devotion"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 7",
+        "chapter": "XVII",
+        "stanza": "7",
+        "page": "163",
+        "scan_url": "https://archive.org/details/b2488442x/page/n204/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation (printed page 163); no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 13",
+        "chapter": "XVII",
+        "stanza": "13",
+        "page": "164",
+        "scan_url": "https://archive.org/details/b2488442x/page/n205/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twelve Moon-sign readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "Chapter XVII, stanza 13 says these Moon-in-sign effects come to pass fully only when the Moon, its sign and that sign's lord are all strong; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Omitted the verse's prediction of poor health ('sickly') and its statement about being 'disgraced and rejected' by kinsmen, as frightening or negative predictions this project avoids presenting as a public interpretation; softened 'thin and defective limbs' to a neutral physical description."
+    ]
+  },
+  {
+    "id": "MOON_SIGN.SCORPIO",
+    "version": 1,
+    "category": "moon_sign",
+    "conditions": {
+      "sign": 8
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Moon in Scorpio (Vrishchika)",
+        "text": "In classical Jyotish, a Moon in Scorpio (Vrishchika) is traditionally associated with a strong, solidly built physique, respect from people in authority, and a somewhat private or guarded nature when it comes to personal matters. The verse also describes distinctive palm and foot markings.",
+        "themes": [
+          "strength",
+          "privacy",
+          "authority",
+          "resilience"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 8",
+        "chapter": "XVII",
+        "stanza": "8",
+        "page": "163",
+        "scan_url": "https://archive.org/details/b2488442x/page/n204/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation (printed page 163); no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 13",
+        "chapter": "XVII",
+        "stanza": "13",
+        "page": "164",
+        "scan_url": "https://archive.org/details/b2488442x/page/n205/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twelve Moon-sign readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "Chapter XVII, stanza 13 says these Moon-in-sign effects come to pass fully only when the Moon, its sign and that sign's lord are all strong; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Omitted the verse's prediction of childhood illness and separation from parents and teachers, and softened its statement about concealing one's faults ('endeavor to conceal his sins') to a neutral description of privacy, since specific disease/misfortune predictions and moral condemnation are unsuitable for a general-audience summary."
+    ]
+  },
+  {
+    "id": "MOON_SIGN.SAGITTARIUS",
+    "version": 1,
+    "category": "moon_sign",
+    "conditions": {
+      "sign": 9
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Moon in Sagittarius (Dhanu) (printed 'Sagittari' in 1885)",
+        "text": "In classical Jyotish, a Moon in Sagittarius (Dhanu) is traditionally associated with a gift for literature and eloquent speech, a deep and inventive intellect combined with sound judgement, skill in sculpture and craftsmanship, generosity, and inheriting family property. This placement is also linked to responding better to kindness than to pressure or compulsion.",
+        "themes": [
+          "eloquence",
+          "intellect",
+          "craftsmanship",
+          "generosity"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 9",
+        "chapter": "XVII",
+        "stanza": "9",
+        "page": "163",
+        "scan_url": "https://archive.org/details/b2488442x/page/n204/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation (printed page 163); no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 13",
+        "chapter": "XVII",
+        "stanza": "13",
+        "page": "164",
+        "scan_url": "https://archive.org/details/b2488442x/page/n205/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twelve Moon-sign readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "Chapter XVII, stanza 13 says these Moon-in-sign effects come to pass fully only when the Moon, its sign and that sign's lord are all strong; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Omitted the verse's negative statement about 'hating his kinsmen' and its description of disfigured nails, as unsuitable for a general-audience summary."
+    ]
+  },
+  {
+    "id": "MOON_SIGN.CAPRICORN",
+    "version": 1,
+    "category": "moon_sign",
+    "conditions": {
+      "sign": 10
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Moon in Capricorn (Makara)",
+        "text": "In classical Jyotish, a Moon in Capricorn (Makara) is traditionally associated with devotion to one's spouse and children, virtuous conduct, a slender build, openness to advice, easygoing and patient habits, sensitivity to cold, a wandering or restless nature, and a talent for literary work and other demanding undertakings.",
+        "themes": [
+          "devotion",
+          "patience",
+          "restlessness",
+          "talent"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 10",
+        "chapter": "XVII",
+        "stanza": "10",
+        "page": "163-164",
+        "scan_url": "https://archive.org/details/b2488442x/page/n204/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation (printed page 163-164); no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 13",
+        "chapter": "XVII",
+        "stanza": "13",
+        "page": "164",
+        "scan_url": "https://archive.org/details/b2488442x/page/n205/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twelve Moon-sign readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "Chapter XVII, stanza 13 says these Moon-in-sign effects come to pass fully only when the Moon, its sign and that sign's lord are all strong; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Omitted the verse's caste-based statement about attachment to 'old women of low caste' and its description of being 'shameless and merciless', as discriminatory and unsuitable for a general-audience summary; also omitted its contrasting claim of being 'a niggard', which sits oddly alongside the verse's praise of virtue and generosity."
+    ]
+  },
+  {
+    "id": "MOON_SIGN.AQUARIUS",
+    "version": 1,
+    "category": "moon_sign",
+    "conditions": {
+      "sign": 11
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Moon in Aquarius (Kumbha)",
+        "text": "In classical Jyotish, a Moon in Aquarius (Kumbha) is traditionally associated with a tall, robust and muscular build, great stamina (said to be able to walk long distances without tiring), a fondness for flowers and perfumes, loyalty to friends, and a life with notable ups and downs ('rising and falling by turns').",
+        "themes": [
+          "stamina",
+          "resilience",
+          "sensory-pleasure",
+          "loyalty"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 11",
+        "chapter": "XVII",
+        "stanza": "11",
+        "page": "164",
+        "scan_url": "https://archive.org/details/b2488442x/page/n205/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation (printed page 164); no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 13",
+        "chapter": "XVII",
+        "stanza": "13",
+        "page": "164",
+        "scan_url": "https://archive.org/details/b2488442x/page/n205/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twelve Moon-sign readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "Chapter XVII, stanza 13 says these Moon-in-sign effects come to pass fully only when the Moon, its sign and that sign's lord are all strong; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Omitted the verse's statement about deafness, and its statement about 'attachment to the wives of other men' and interest in others' wrongdoing, as a health claim and a discriminatory/sensitive statement unsuitable for a general-audience summary."
+    ]
+  },
+  {
+    "id": "MOON_SIGN.PISCES",
+    "version": 1,
+    "category": "moon_sign",
+    "conditions": {
+      "sign": 12
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Moon in Pisces (Meena)",
+        "text": "In classical Jyotish, a Moon in Pisces (Meena) is traditionally associated with success in trade (particularly goods from the sea), devotion to one's spouse, an attractive and well-proportioned appearance, the ability to overcome rivals and opponents, prosperity, happiness, and learning.",
+        "themes": [
+          "prosperity",
+          "devotion",
+          "success",
+          "learning"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 12",
+        "chapter": "XVII",
+        "stanza": "12",
+        "page": "164",
+        "scan_url": "https://archive.org/details/b2488442x/page/n205/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "AI-assisted transcription from the page image of the 1885 Iyer translation (printed page 164); no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 13",
+        "chapter": "XVII",
+        "stanza": "13",
+        "page": "164",
+        "scan_url": "https://archive.org/details/b2488442x/page/n205/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Chapter-wide strength qualifier for all twelve Moon-sign readings; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "Chapter XVII, stanza 13 says these Moon-in-sign effects come to pass fully only when the Moon, its sign and that sign's lord are all strong; this engine does not evaluate planetary strength.",
+      "This summary omits some of the underlying verse's statements that are not suitable for a general-audience interpretation; see the rule's editorial notes for what was left out and why."
+    ],
+    "editorial_notes": [
+      "Softened the verse's phrase 'subject to the influence of women' to a gender-neutral description of devotion to one's spouse, consistent with applying this placement regardless of the native's gender."
+    ]
+  }
+]

@@ -1,0 +1,475 @@
+{
+  "birth_details": {
+    "name": "Independence of India (test fixture)",
+    "place_name": "New Delhi",
+    "birth_date": "1947-08-15",
+    "birth_time": "00:00:00",
+    "latitude": 28.6139,
+    "longitude": 77.209,
+    "timezone": "Asia/Kolkata",
+    "local_datetime": "1947-08-15T00:00:00+05:30",
+    "utc_offset": "+05:30",
+    "timezone_abbreviation": "IST",
+    "is_dst": false,
+    "was_ambiguous": false
+  },
+  "utc_datetime": "1947-08-14T18:30:00Z",
+  "julian_day_ut": 2432412.27083333,
+  "calculation": {
+    "zodiac": "sidereal",
+    "ayanamsa": "lahiri",
+    "ayanamsa_value": 23.121821,
+    "ayanamsa_dms": "23°07′19″",
+    "node_type": "mean",
+    "house_system": "whole_sign",
+    "positions": "geocentric_apparent",
+    "ephemeris": "moshier",
+    "library": "Swiss Ephemeris 2.10.03",
+    "engine_version": "2.0.0"
+  },
+  "lagna": {
+    "longitude": 37.73227,
+    "longitude_dms": "37°43′56″",
+    "sign": {
+      "number": 2,
+      "name": "Taurus",
+      "sanskrit": "Vrishabha",
+      "hindi": "वृषभ"
+    },
+    "degree_in_sign": 7.73227,
+    "degree_in_sign_dms": "7°43′56″",
+    "nakshatra": {
+      "number": 3,
+      "name": "Krittika",
+      "hindi": "कृत्तिका",
+      "lord": "Sun",
+      "pada": 4,
+      "degrees_into": 11.065603,
+      "fraction_elapsed": 0.82992
+    }
+  },
+  "moon_sign": {
+    "number": 4,
+    "name": "Cancer",
+    "sanskrit": "Karka",
+    "hindi": "कर्क"
+  },
+  "birth_nakshatra": {
+    "number": 8,
+    "name": "Pushya",
+    "hindi": "पुष्य",
+    "lord": "Saturn",
+    "pada": 1,
+    "degrees_into": 0.650205,
+    "fraction_elapsed": 0.048765
+  },
+  "planets": [
+    {
+      "id": "sun",
+      "name": "Sun",
+      "sanskrit": "Surya",
+      "hindi": "सूर्य",
+      "abbreviation": "Su",
+      "longitude": 117.989021,
+      "longitude_dms": "117°59′20″",
+      "sign": {
+        "number": 4,
+        "name": "Cancer",
+        "sanskrit": "Karka",
+        "hindi": "कर्क"
+      },
+      "degree_in_sign": 27.989021,
+      "degree_in_sign_dms": "27°59′20″",
+      "nakshatra": {
+        "number": 9,
+        "name": "Ashlesha",
+        "hindi": "आश्लेषा",
+        "lord": "Mercury",
+        "pada": 4,
+        "degrees_into": 11.322354,
+        "fraction_elapsed": 0.849177
+      },
+      "latitude": 2.9e-05,
+      "speed": 0.960896,
+      "is_retrograde": null,
+      "house": 3
+    },
+    {
+      "id": "moon",
+      "name": "Moon",
+      "sanskrit": "Chandra",
+      "hindi": "चन्द्र",
+      "abbreviation": "Mo",
+      "longitude": 93.983538,
+      "longitude_dms": "93°59′01″",
+      "sign": {
+        "number": 4,
+        "name": "Cancer",
+        "sanskrit": "Karka",
+        "hindi": "कर्क"
+      },
+      "degree_in_sign": 3.983538,
+      "degree_in_sign_dms": "3°59′01″",
+      "nakshatra": {
+        "number": 8,
+        "name": "Pushya",
+        "hindi": "पुष्य",
+        "lord": "Saturn",
+        "pada": 1,
+        "degrees_into": 0.650205,
+        "fraction_elapsed": 0.048765
+      },
+      "latitude": 4.267389,
+      "speed": 15.086582,
+      "is_retrograde": null,
+      "house": 3
+    },
+    {
+      "id": "mars",
+      "name": "Mars",
+      "sanskrit": "Mangala",
+      "hindi": "मंगल",
+      "abbreviation": "Ma",
+      "longitude": 67.456229,
+      "longitude_dms": "67°27′22″",
+      "sign": {
+        "number": 3,
+        "name": "Gemini",
+        "sanskrit": "Mithuna",
+        "hindi": "मिथुन"
+      },
+      "degree_in_sign": 7.456229,
+      "degree_in_sign_dms": "7°27′22″",
+      "nakshatra": {
+        "number": 6,
+        "name": "Ardra",
+        "hindi": "आर्द्रा",
+        "lord": "Rahu",
+        "pada": 1,
+        "degrees_into": 0.789562,
+        "fraction_elapsed": 0.059217
+      },
+      "latitude": 0.248158,
+      "speed": 0.657731,
+      "is_retrograde": false,
+      "house": 2
+    },
+    {
+      "id": "mercury",
+      "name": "Mercury",
+      "sanskrit": "Budha",
+      "hindi": "बुध",
+      "abbreviation": "Me",
+      "longitude": 103.674277,
+      "longitude_dms": "103°40′27″",
+      "sign": {
+        "number": 4,
+        "name": "Cancer",
+        "sanskrit": "Karka",
+        "hindi": "कर्क"
+      },
+      "degree_in_sign": 13.674277,
+      "degree_in_sign_dms": "13°40′27″",
+      "nakshatra": {
+        "number": 8,
+        "name": "Pushya",
+        "hindi": "पुष्य",
+        "lord": "Saturn",
+        "pada": 4,
+        "degrees_into": 10.340944,
+        "fraction_elapsed": 0.775571
+      },
+      "latitude": 0.773371,
+      "speed": 1.804763,
+      "is_retrograde": false,
+      "house": 3
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "sanskrit": "Guru",
+      "hindi": "गुरु",
+      "abbreviation": "Ju",
+      "longitude": 205.877703,
+      "longitude_dms": "205°52′40″",
+      "sign": {
+        "number": 7,
+        "name": "Libra",
+        "sanskrit": "Tula",
+        "hindi": "तुला"
+      },
+      "degree_in_sign": 25.877703,
+      "degree_in_sign_dms": "25°52′40″",
+      "nakshatra": {
+        "number": 16,
+        "name": "Vishakha",
+        "hindi": "विशाखा",
+        "lord": "Jupiter",
+        "pada": 2,
+        "degrees_into": 5.877703,
+        "fraction_elapsed": 0.440828
+      },
+      "latitude": 0.850935,
+      "speed": 0.08535,
+      "is_retrograde": false,
+      "house": 6
+    },
+    {
+      "id": "venus",
+      "name": "Venus",
+      "sanskrit": "Shukra",
+      "hindi": "शुक्र",
+      "abbreviation": "Ve",
+      "longitude": 112.561206,
+      "longitude_dms": "112°33′40″",
+      "sign": {
+        "number": 4,
+        "name": "Cancer",
+        "sanskrit": "Karka",
+        "hindi": "कर्क"
+      },
+      "degree_in_sign": 22.561206,
+      "degree_in_sign_dms": "22°33′40″",
+      "nakshatra": {
+        "number": 9,
+        "name": "Ashlesha",
+        "hindi": "आश्लेषा",
+        "lord": "Mercury",
+        "pada": 2,
+        "degrees_into": 5.894539,
+        "fraction_elapsed": 0.44209
+      },
+      "latitude": 1.114563,
+      "speed": 1.235037,
+      "is_retrograde": false,
+      "house": 3
+    },
+    {
+      "id": "saturn",
+      "name": "Saturn",
+      "sanskrit": "Shani",
+      "hindi": "शनि",
+      "abbreviation": "Sa",
+      "longitude": 110.473015,
+      "longitude_dms": "110°28′23″",
+      "sign": {
+        "number": 4,
+        "name": "Cancer",
+        "sanskrit": "Karka",
+        "hindi": "कर्क"
+      },
+      "degree_in_sign": 20.473015,
+      "degree_in_sign_dms": "20°28′23″",
+      "nakshatra": {
+        "number": 9,
+        "name": "Ashlesha",
+        "hindi": "आश्लेषा",
+        "lord": "Mercury",
+        "pada": 2,
+        "degrees_into": 3.806348,
+        "fraction_elapsed": 0.285476
+      },
+      "latitude": 0.751371,
+      "speed": 0.127808,
+      "is_retrograde": false,
+      "house": 3
+    },
+    {
+      "id": "rahu",
+      "name": "Rahu",
+      "sanskrit": "Rahu",
+      "hindi": "राहु",
+      "abbreviation": "Ra",
+      "longitude": 35.069725,
+      "longitude_dms": "35°04′11″",
+      "sign": {
+        "number": 2,
+        "name": "Taurus",
+        "sanskrit": "Vrishabha",
+        "hindi": "वृषभ"
+      },
+      "degree_in_sign": 5.069725,
+      "degree_in_sign_dms": "5°04′11″",
+      "nakshatra": {
+        "number": 3,
+        "name": "Krittika",
+        "hindi": "कृत्तिका",
+        "lord": "Sun",
+        "pada": 3,
+        "degrees_into": 8.403058,
+        "fraction_elapsed": 0.630229
+      },
+      "latitude": 0.0,
+      "speed": -0.052992,
+      "is_retrograde": true,
+      "house": 1
+    },
+    {
+      "id": "ketu",
+      "name": "Ketu",
+      "sanskrit": "Ketu",
+      "hindi": "केतु",
+      "abbreviation": "Ke",
+      "longitude": 215.069725,
+      "longitude_dms": "215°04′11″",
+      "sign": {
+        "number": 8,
+        "name": "Scorpio",
+        "sanskrit": "Vrishchika",
+        "hindi": "वृश्चिक"
+      },
+      "degree_in_sign": 5.069725,
+      "degree_in_sign_dms": "5°04′11″",
+      "nakshatra": {
+        "number": 17,
+        "name": "Anuradha",
+        "hindi": "अनुराधा",
+        "lord": "Saturn",
+        "pada": 1,
+        "degrees_into": 1.736391,
+        "fraction_elapsed": 0.130229
+      },
+      "latitude": -0.0,
+      "speed": -0.052992,
+      "is_retrograde": true,
+      "house": 7
+    }
+  ],
+  "houses": [
+    {
+      "number": 1,
+      "sign": {
+        "number": 2,
+        "name": "Taurus",
+        "sanskrit": "Vrishabha",
+        "hindi": "वृषभ"
+      },
+      "planets": [
+        "rahu"
+      ]
+    },
+    {
+      "number": 2,
+      "sign": {
+        "number": 3,
+        "name": "Gemini",
+        "sanskrit": "Mithuna",
+        "hindi": "मिथुन"
+      },
+      "planets": [
+        "mars"
+      ]
+    },
+    {
+      "number": 3,
+      "sign": {
+        "number": 4,
+        "name": "Cancer",
+        "sanskrit": "Karka",
+        "hindi": "कर्क"
+      },
+      "planets": [
+        "sun",
+        "moon",
+        "mercury",
+        "venus",
+        "saturn"
+      ]
+    },
+    {
+      "number": 4,
+      "sign": {
+        "number": 5,
+        "name": "Leo",
+        "sanskrit": "Simha",
+        "hindi": "सिंह"
+      },
+      "planets": []
+    },
+    {
+      "number": 5,
+      "sign": {
+        "number": 6,
+        "name": "Virgo",
+        "sanskrit": "Kanya",
+        "hindi": "कन्या"
+      },
+      "planets": []
+    },
+    {
+      "number": 6,
+      "sign": {
+        "number": 7,
+        "name": "Libra",
+        "sanskrit": "Tula",
+        "hindi": "तुला"
+      },
+      "planets": [
+        "jupiter"
+      ]
+    },
+    {
+      "number": 7,
+      "sign": {
+        "number": 8,
+        "name": "Scorpio",
+        "sanskrit": "Vrishchika",
+        "hindi": "वृश्चिक"
+      },
+      "planets": [
+        "ketu"
+      ]
+    },
+    {
+      "number": 8,
+      "sign": {
+        "number": 9,
+        "name": "Sagittarius",
+        "sanskrit": "Dhanu",
+        "hindi": "धनु"
+      },
+      "planets": []
+    },
+    {
+      "number": 9,
+      "sign": {
+        "number": 10,
+        "name": "Capricorn",
+        "sanskrit": "Makara",
+        "hindi": "मकर"
+      },
+      "planets": []
+    },
+    {
+      "number": 10,
+      "sign": {
+        "number": 11,
+        "name": "Aquarius",
+        "sanskrit": "Kumbha",
+        "hindi": "कुम्भ"
+      },
+      "planets": []
+    },
+    {
+      "number": 11,
+      "sign": {
+        "number": 12,
+        "name": "Pisces",
+        "sanskrit": "Meena",
+        "hindi": "मीन"
+      },
+      "planets": []
+    },
+    {
+      "number": 12,
+      "sign": {
+        "number": 1,
+        "name": "Aries",
+        "sanskrit": "Mesha",
+        "hindi": "मेष"
+      },
+      "planets": []
+    }
+  ],
+  "disclaimer": "Planetary positions are astronomical calculations. Astrological meanings attached to them are traditional beliefs, not scientifically validated predictions."
+}

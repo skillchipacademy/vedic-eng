@@ -1,0 +1,26 @@
+[
+  {
+    "id": "BRIHAT_JATAKA_IYER_1885",
+    "kind": "classical_text",
+    "title": "The Brihat Jataka of Varaha Mihira",
+    "author": "Varahamihira",
+    "translator": "N. Chidambaram Iyer",
+    "publisher": "Foster Press, Madras",
+    "year": 1885,
+    "url": "https://archive.org/details/brihatjatakavar00iyergoog",
+    "licence": "Public domain (published 1885, before 1931; Google Books scan of a Harvard University Library copy, Internet Archive collection 'americana'). A clearer page-image PDF with an explicit Public Domain Mark is at https://archive.org/details/b2488442x (Wellcome Library / UK Medical Heritage Library, 292 pages). Use that scan, not OCR text, to confirm exact stanza numbers before marking any citation 'verified'.",
+    "note": "Stage 0 (Phase 4A) review of the OCR full text (https://archive.org/stream/brihatjatakavar00iyergoog/brihatjatakavar00iyergoog_djvu.txt) located topically relevant chapters: XVI 'On The Nakshatras' (Moon in each asterism), XVII 'On The Moon In The Several Signs of The Zodiac' (12 stanzas, one per sign), XVIII 'On The Sun, Mars And Other Planets In the Several Signs of Zodiac' (covers Sun, Mars, Mercury, Jupiter, Venus, Saturn; not Rahu/Ketu), and XX 'On the Planets in the Bhavas'. The OCR is unreliable for exact stanza numbers (e.g. headers read 'CHAl^TBR', 'Bhatas' for 'Bhavas'), so no rule below is marked 'verified' from OCR alone; a human reviewer must confirm locators against the page-image scan. No chapter giving per-sign Lagna (ascendant) character descriptions, nor a general life-domain house-signification list (wealth/marriage/career etc.), was found in this edition; the closest passage is a commentator's note to Chapter V stanza 23 mapping the 12 houses from the Lagna to body parts (head, face, breast, ... feet), which is anatomical, not a life-domain list, and is not cited by the rules below. Phase 2B (source capture) retrieved and transcribed the actual page images -- not OCR -- for Chapter I stanza 15 (house significations), Chapter XVI stanzas 1-14 (27 Nakshatras), Chapter XVII stanzas 1-13 (12 Moon signs plus the strength qualifier) and Chapter XVIII stanza 20 plus its translator's note (the rule applying the Moon-sign effects to the rising sign); see data/source_capture_iyer_1885.json. Phase 2C (content development) used those transcriptions to write the moon_sign, nakshatra, house and lagna rules below, all still 'unverified'. Those passages are an AI-assisted transcription from the page images, and no independent human review has yet occurred."
+  },
+  {
+    "id": "GENERAL_TRADITION",
+    "kind": "meta_unsourced",
+    "title": "Commonly taught contemporary Jyotish pedagogy",
+    "author": null,
+    "translator": null,
+    "publisher": null,
+    "year": null,
+    "url": null,
+    "licence": "Not applicable: this entry does not reproduce or cite any specific text. It records that, as of the Stage 0 review, no classical-text locator has been identified for the rules that cite it.",
+    "note": "Historically used only while a rule's verification.status is 'unverified' and no classical-text locator had yet been identified for it. As of Phase 2C, every lagna/house/moon_sign/nakshatra rule cites BRIHAT_JATAKA_IYER_1885 directly instead, so no rule in this ruleset currently cites this entry; it is retained for any future category that still lacks a located classical-text passage."
+  }
+]

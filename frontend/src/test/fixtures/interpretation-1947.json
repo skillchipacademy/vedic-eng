@@ -1,0 +1,317 @@
+{
+  "engine_version": "1.1.0",
+  "ruleset_version": "4a.3",
+  "notice": "Traditional Jyotish interpretation. These readings describe traditional Jyotish beliefs associated with the chart positions below; they are not scientifically established and are not predictions of specific life events.",
+  "sections": [
+    {
+      "id": "lagna",
+      "title": "Lagna (Ascendant)",
+      "items": [
+        {
+          "rule_id": "LAGNA.TAURUS",
+          "rule_version": 3,
+          "status": "unverified",
+          "fact": { "kind": "calculated", "text": "Lagna (ascendant) is Taurus (Vrishabha)." },
+          "interpretation": {
+            "kind": "traditional_jyotish",
+            "title": "Lagna in Taurus (Vrishabha)",
+            "text": "In classical Jyotish, the effects described for the Moon in Taurus (Vrishabha) are also applied, via Chapter XVIII stanza 20's application rule, to a chart with Taurus rising. Traditionally, this is associated with a graceful appearance, generosity, bearing misfortune, influence and authority, patience, a hearty appetite, and loyalty to friends.",
+            "themes": ["resilience", "generosity", "authority", "loyalty", "contentment"]
+          },
+          "caveats": [
+            "This reading is not an independent Lagna verse: Chapter XVIII, stanza 20 of the Brihat Jataka explicitly applies the Chapter XVII Moon-in-sign effects to the rising sign.",
+            "Stanza 20 and its translator's note both say these effects come to pass fully only if the houses and their lords are powerful; this engine does not evaluate planetary strength."
+          ],
+          "sources": [
+            {
+              "citation": "The Brihat Jataka of Varaha Mihira, tr. N. Chidambaram Iyer, 1885",
+              "locator": "Ch. XVIII, stanza 20",
+              "chapter": "XVIII",
+              "stanza": "20",
+              "page": "171",
+              "scan_url": "https://archive.org/details/b2488442x/page/n212/mode/1up",
+              "passage_type": "verse",
+              "relation": "direct_verse",
+              "verification_status": "unverified",
+              "note": "AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+            },
+            {
+              "citation": "The Brihat Jataka of Varaha Mihira, tr. N. Chidambaram Iyer, 1885",
+              "locator": "Ch. XVII, stanza 2 (applied to the Lagna via Ch. XVIII, stanza 20)",
+              "chapter": "XVII",
+              "stanza": "2",
+              "page": "161",
+              "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+              "passage_type": "verse",
+              "relation": "cross_reference",
+              "verification_status": "unverified",
+              "note": "AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "houses",
+      "title": "The 12 Houses",
+      "items": [
+        {
+          "rule_id": "HOUSE.H01",
+          "rule_version": 1,
+          "status": "unverified",
+          "fact": { "kind": "calculated", "text": "House 1 falls in Taurus, occupied by Rahu." },
+          "interpretation": {
+            "kind": "traditional_jyotish",
+            "title": "House 1: Self and body",
+            "text": "Traditional significations of the 1st house, including the native's body and general nature.",
+            "themes": ["self", "body"]
+          },
+          "caveats": [],
+          "sources": [
+            {
+              "citation": "The Brihat Jataka of Varaha Mihira, tr. N. Chidambaram Iyer, 1885",
+              "locator": "Ch. I, stanza 15",
+              "chapter": "I",
+              "stanza": "15",
+              "page": "11",
+              "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+              "passage_type": "verse",
+              "relation": "direct_verse",
+              "verification_status": "unverified",
+              "note": "AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+            }
+          ]
+        },
+        {
+          "rule_id": "HOUSE.H02",
+          "rule_version": 1,
+          "status": "unverified",
+          "fact": { "kind": "calculated", "text": "House 2 falls in Gemini, occupied by Mars (Mangala)." },
+          "interpretation": {
+            "kind": "traditional_jyotish",
+            "title": "House 2: Family and wealth",
+            "text": "Traditional significations of the 2nd house, including family and accumulated wealth.",
+            "themes": ["family", "wealth"]
+          },
+          "caveats": [],
+          "sources": []
+        },
+        {
+          "rule_id": "HOUSE.H03",
+          "rule_version": 1,
+          "status": "unverified",
+          "fact": {
+            "kind": "calculated",
+            "text": "House 3 falls in Cancer, occupied by Sun (Surya), Moon (Chandra), Mercury (Budha), Venus (Shukra), Saturn (Shani)."
+          },
+          "interpretation": {
+            "kind": "traditional_jyotish",
+            "title": "House 3: Siblings and courage",
+            "text": "Traditional significations of the 3rd house, including siblings and courage.",
+            "themes": ["siblings", "courage"]
+          },
+          "caveats": [],
+          "sources": []
+        },
+        {
+          "rule_id": "HOUSE.H04",
+          "rule_version": 1,
+          "status": "unverified",
+          "fact": { "kind": "calculated", "text": "House 4 falls in Leo, with no graha placed there." },
+          "interpretation": {
+            "kind": "traditional_jyotish",
+            "title": "House 4: Home and mother",
+            "text": "Traditional significations of the 4th house, including home and mother.",
+            "themes": ["home", "mother"]
+          },
+          "caveats": [],
+          "sources": []
+        },
+        {
+          "rule_id": "HOUSE.H05",
+          "rule_version": 1,
+          "status": "unverified",
+          "fact": { "kind": "calculated", "text": "House 5 falls in Virgo, with no graha placed there." },
+          "interpretation": {
+            "kind": "traditional_jyotish",
+            "title": "House 5: Children and intellect",
+            "text": "Traditional significations of the 5th house, including children and intellect.",
+            "themes": ["children", "intellect"]
+          },
+          "caveats": [],
+          "sources": []
+        },
+        {
+          "rule_id": "HOUSE.H06",
+          "rule_version": 1,
+          "status": "unverified",
+          "fact": { "kind": "calculated", "text": "House 6 falls in Libra, occupied by Jupiter (Guru)." },
+          "interpretation": {
+            "kind": "traditional_jyotish",
+            "title": "House 6: Health and adversaries",
+            "text": "Traditional significations of the 6th house, including health and adversaries.",
+            "themes": ["health", "adversaries"]
+          },
+          "caveats": [],
+          "sources": []
+        },
+        {
+          "rule_id": "HOUSE.H07",
+          "rule_version": 1,
+          "status": "unverified",
+          "fact": { "kind": "calculated", "text": "House 7 falls in Scorpio, occupied by Ketu." },
+          "interpretation": {
+            "kind": "traditional_jyotish",
+            "title": "House 7: Partnership and marriage",
+            "text": "Traditional significations of the 7th house, including partnership and marriage.",
+            "themes": ["partnership", "marriage"]
+          },
+          "caveats": [],
+          "sources": []
+        },
+        {
+          "rule_id": "HOUSE.H08",
+          "rule_version": 1,
+          "status": "unverified",
+          "fact": { "kind": "calculated", "text": "House 8 falls in Sagittarius, with no graha placed there." },
+          "interpretation": {
+            "kind": "traditional_jyotish",
+            "title": "House 8: Transformation and longevity",
+            "text": "Traditional significations of the 8th house, including transformation and longevity.",
+            "themes": ["transformation", "longevity"]
+          },
+          "caveats": [],
+          "sources": []
+        },
+        {
+          "rule_id": "HOUSE.H09",
+          "rule_version": 1,
+          "status": "unverified",
+          "fact": { "kind": "calculated", "text": "House 9 falls in Capricorn, with no graha placed there." },
+          "interpretation": {
+            "kind": "traditional_jyotish",
+            "title": "House 9: Fortune and higher learning",
+            "text": "Traditional significations of the 9th house, including fortune and higher learning.",
+            "themes": ["fortune", "learning"]
+          },
+          "caveats": [],
+          "sources": []
+        },
+        {
+          "rule_id": "HOUSE.H10",
+          "rule_version": 1,
+          "status": "unverified",
+          "fact": { "kind": "calculated", "text": "House 10 falls in Aquarius, with no graha placed there." },
+          "interpretation": {
+            "kind": "traditional_jyotish",
+            "title": "House 10: Career and status",
+            "text": "Traditional significations of the 10th house, including career and public standing.",
+            "themes": ["career", "status"]
+          },
+          "caveats": [],
+          "sources": []
+        },
+        {
+          "rule_id": "HOUSE.H11",
+          "rule_version": 1,
+          "status": "unverified",
+          "fact": { "kind": "calculated", "text": "House 11 falls in Pisces, with no graha placed there." },
+          "interpretation": {
+            "kind": "traditional_jyotish",
+            "title": "House 11: Gains and aspirations",
+            "text": "Traditional significations of the 11th house, including gains and aspirations.",
+            "themes": ["gains", "aspirations"]
+          },
+          "caveats": [],
+          "sources": []
+        },
+        {
+          "rule_id": "HOUSE.H12",
+          "rule_version": 1,
+          "status": "unverified",
+          "fact": { "kind": "calculated", "text": "House 12 falls in Aries, with no graha placed there." },
+          "interpretation": {
+            "kind": "traditional_jyotish",
+            "title": "House 12: Loss and liberation",
+            "text": "Traditional significations of the 12th house, including loss and spiritual liberation.",
+            "themes": ["loss", "liberation"]
+          },
+          "caveats": [],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "moon_sign",
+      "title": "Moon Sign (Rashi)",
+      "items": [
+        {
+          "rule_id": "MOON_SIGN.CANCER",
+          "rule_version": 1,
+          "status": "unverified",
+          "fact": { "kind": "calculated", "text": "Moon (Chandra) is in Cancer (Karka)." },
+          "interpretation": {
+            "kind": "traditional_jyotish",
+            "title": "Moon in Cancer (Karka)",
+            "text": "In classical Jyotish, a Moon in Cancer is traditionally associated with a fast gait, learning in astrology, attachment to friends, and a fondness for water.",
+            "themes": ["emotion", "home", "intuition"]
+          },
+          "caveats": [
+            "Chapter XVII, stanza 13 says these Moon-in-sign effects come to pass fully only when the Moon, its sign and that sign's lord are all strong; this engine does not evaluate planetary strength."
+          ],
+          "sources": [
+            {
+              "citation": "The Brihat Jataka of Varaha Mihira, tr. N. Chidambaram Iyer, 1885",
+              "locator": "Ch. XVII, stanza 4",
+              "chapter": "XVII",
+              "stanza": "4",
+              "page": "162",
+              "scan_url": "https://archive.org/details/b2488442x/page/n203/mode/1up",
+              "passage_type": "verse",
+              "relation": "direct_verse",
+              "verification_status": "unverified",
+              "note": "AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nakshatra",
+      "title": "Birth Nakshatra",
+      "items": [
+        {
+          "rule_id": "NAKSHATRA.N08",
+          "rule_version": 1,
+          "status": "unverified",
+          "fact": { "kind": "calculated", "text": "Birth Nakshatra is Pushya (#8)." },
+          "interpretation": {
+            "kind": "traditional_jyotish",
+            "title": "Nakshatra: Pushya",
+            "text": "Traditionally, Pushya is associated with nourishment, a caring nature, and steady prosperity.",
+            "themes": ["nourishment", "stability"]
+          },
+          "caveats": [
+            "The Chapter XVI note says the Nakshatra effects come to pass fully only if the Moon is powerful; this engine does not evaluate planetary strength."
+          ],
+          "sources": [
+            {
+              "citation": "The Brihat Jataka of Varaha Mihira, tr. N. Chidambaram Iyer, 1885",
+              "locator": "Ch. XVI, stanza 4",
+              "chapter": "XVI",
+              "stanza": "4",
+              "page": "154",
+              "scan_url": "https://archive.org/details/b2488442x/page/n199/mode/1up",
+              "passage_type": "verse",
+              "relation": "direct_verse",
+              "verification_status": "unverified",
+              "note": "AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "omitted": { "unverified_rules": 0 },
+  "disclaimer": "Each item separates a calculated fact (the chart position itself) from a traditional Jyotish interpretation of that position. This development view also includes rules marked 'unverified', 'in_review', 'disputed' or 'rejected' so they can be reviewed before release; none of these statuses are a scientific claim, and only fully verified rules in a complete category are ever shown outside development or testing."
+}

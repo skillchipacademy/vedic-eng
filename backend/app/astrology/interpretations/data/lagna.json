@@ -1,0 +1,833 @@
+[
+  {
+    "id": "LAGNA.ARIES",
+    "version": 3,
+    "category": "lagna",
+    "conditions": {
+      "sign": 1
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Lagna in Aries (Mesha)",
+        "text": "In classical Jyotish, the effects described for the Moon in Aries (Mesha) are also applied, via Chapter XVIII stanza 20's application rule, to a chart with Aries rising. Traditionally, this is associated with a quickly relenting nature, a love of travel, strong knees, and skill in making friends, alongside a fickle mind and a fear of water.",
+        "themes": [
+          "temperament",
+          "travel",
+          "friendship",
+          "changeability"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVIII, stanza 20",
+        "chapter": "XVIII",
+        "stanza": "20",
+        "page": "171",
+        "scan_url": "https://archive.org/details/b2488442x/page/n212/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the application-rule verse itself, which extends the Chapter XVII Moon-sign effects to the rising sign; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 1 (applied to the Lagna via Ch. XVIII, stanza 20)",
+        "chapter": "XVII",
+        "stanza": "1",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "The underlying Moon-in-sign verse reused for this Lagna sign by the application rule; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "This reading is not an independent Lagna verse: Chapter XVIII, stanza 20 of the Brihat Jataka explicitly applies the Chapter XVII Moon-in-sign effects to the rising sign, and says the same sign effects also apply when the sign is aspected by planets (aspect is not computed by this engine).",
+      "Stanza 20 and its translator's note both say these effects come to pass fully only if the houses and their lords are powerful; this engine does not evaluate planetary strength.",
+      "The 1885 edition also contains a separate, later extract attributed to Satyacharya giving a different rising-sign description for each sign, focused mainly on manner of death; it was located and reviewed during source capture but was not adopted as the source for this rule (see source_capture_iyer_1885.json, BJ1885.CH18.SATYACHARYA_EXTRACT).",
+      "This summary condenses the verse. Some clauses are omitted because they are unsuitable for a general audience or state a specific wealth, illness or children outcome; other clauses are omitted only for length. Editorial notes record which is which."
+    ],
+    "editorial_notes": [
+      "Sensitivity-based omissions from Chapter XVII stanza 1: fondness for sexual union; 'fond of fight and of women'; disfigured nails and a wounded head. Left out because they are not suitable for a general-audience summary.",
+      "Unresolved reading, omitted until a reviewer confirms the print: palm lines 'of the shape of the weapon known as Sakti'. An earlier OCR pass read this word as 'Saldi'. It was not confirmed from the Rao scan.",
+      "Ordinary editorial condensation, not omitted for sensitivity: round red eyes; fondness for vegetable food and moderately hot meals; haughtiness; being the eldest of the brothers. The verse does say these things.",
+      "Outcome claim omitted rather than condensed: 'will possess no permanent wealth'. The public summary does not present that wealth outcome as a fact.",
+      "Wording correction in version 3: 'quickly relenting nature' replaces the version 2 phrase 'a quick temper that cools down just as quickly', which added a temper the verse does not state. 'Strong knees' replaces the generalized 'physical resilience'. 'Skill in making friends' replaces 'a sociable, persuasive manner'. 'A fickle mind' and 'a fear of water' replace 'restlessness' and 'caution around water'.",
+      "A qualified reviewer must determine whether Chapter XVII, stanza 13's conditions also apply to Lagna interpretations through Chapter XVIII, stanza 20. This question is unresolved and is not decided here."
+    ]
+  },
+  {
+    "id": "LAGNA.TAURUS",
+    "version": 3,
+    "category": "lagna",
+    "conditions": {
+      "sign": 2
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Lagna in Taurus (Vrishabha)",
+        "text": "In classical Jyotish, the effects described for the Moon in Taurus (Vrishabha) are also applied, via Chapter XVIII stanza 20's application rule, to a chart with Taurus rising. Traditionally, this is associated with a graceful appearance, generosity, bearing misfortune, influence and authority, patience, a hearty appetite, and loyalty to friends. The same classical verse also associates this placement with happiness in both youth and old age; that is a traditional association, not a prediction that any particular person will be happy at those ages.",
+        "themes": [
+          "resilience",
+          "generosity",
+          "authority",
+          "loyalty",
+          "contentment"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVIII, stanza 20",
+        "chapter": "XVIII",
+        "stanza": "20",
+        "page": "171",
+        "scan_url": "https://archive.org/details/b2488442x/page/n212/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the application-rule verse itself, which extends the Chapter XVII Moon-sign effects to the rising sign; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 2 (applied to the Lagna via Ch. XVIII, stanza 20)",
+        "chapter": "XVII",
+        "stanza": "2",
+        "page": "161",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "The underlying Moon-in-sign verse reused for this Lagna sign by the application rule; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "This reading is not an independent Lagna verse: Chapter XVIII, stanza 20 of the Brihat Jataka explicitly applies the Chapter XVII Moon-in-sign effects to the rising sign, and says the same sign effects also apply when the sign is aspected by planets (aspect is not computed by this engine).",
+      "Stanza 20 and its translator's note both say these effects come to pass fully only if the houses and their lords are powerful; this engine does not evaluate planetary strength.",
+      "The 1885 edition also contains a separate, later extract attributed to Satyacharya giving a different rising-sign description for each sign, focused mainly on manner of death; it was located and reviewed during source capture but was not adopted as the source for this rule (see source_capture_iyer_1885.json, BJ1885.CH18.SATYACHARYA_EXTRACT).",
+      "This summary condenses the verse. Some clauses are omitted because they are unsuitable for a general audience or state a specific wealth, illness or children outcome; other clauses are omitted only for length. Editorial notes record which is which."
+    ],
+    "editorial_notes": [
+      "Sensitivity-based omission from Chapter XVII stanza 2: 'fond of women'. Left out because it is not suitable for a general-audience summary.",
+      "Outcome claims omitted rather than condensed: 'phlegmatic affections' (an illness claim); separation from kinsmen, wealth and sons; 'will have daughters' (a children claim). The public summary does not present illness, loss, wealth or children as facts.",
+      "Ordinary editorial condensation, not omitted for sensitivity: large thighs and face; marks on the back, face and sides; a large hump on the neck. 'Fine appearance and beautiful gait' is kept only as 'a graceful appearance'. 'Liberal in his gifts' is kept as generosity, and 'a great eater' as a hearty appetite.",
+      "Restored in version 3: 'happy both when young and old'. Version 2 had dropped it without a sensitivity reason. The public text attributes it as a traditional association, not a prediction about a particular person.",
+      "A qualified reviewer must determine whether Chapter XVII, stanza 13's conditions also apply to Lagna interpretations through Chapter XVIII, stanza 20. This question is unresolved and is not decided here."
+    ]
+  },
+  {
+    "id": "LAGNA.GEMINI",
+    "version": 3,
+    "category": "lagna",
+    "conditions": {
+      "sign": 3
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Lagna in Gemini (Mithuna)",
+        "text": "In classical Jyotish, the effects described for the Moon in Gemini (Mithuna) are also applied, via Chapter XVIII stanza 20's application rule, to a chart with Gemini rising. Traditionally, this is associated with a sharp intellect and skill in wit, carrying messages, learning in the sacred texts, perceptiveness about other people's thoughts, a love of music and skill in the rules of dance, and an attractive appearance with sweet speech.",
+        "themes": [
+          "intellect",
+          "communication",
+          "wit",
+          "artistry",
+          "perceptiveness"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVIII, stanza 20",
+        "chapter": "XVIII",
+        "stanza": "20",
+        "page": "171",
+        "scan_url": "https://archive.org/details/b2488442x/page/n212/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the application-rule verse itself, which extends the Chapter XVII Moon-sign effects to the rising sign; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 3 (applied to the Lagna via Ch. XVIII, stanza 20)",
+        "chapter": "XVII",
+        "stanza": "3",
+        "page": "161-162",
+        "scan_url": "https://archive.org/details/b2488442x/page/n202/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "The underlying Moon-in-sign verse reused for this Lagna sign by the application rule. The stanza begins on scan leaf n202 and continues on scan leaf n203 (printed page 162); the continuation leaf is the next citation. AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 3, continuation on scan leaf n203 (applied to the Lagna via Ch. XVIII, stanza 20)",
+        "chapter": "XVII",
+        "stanza": "3",
+        "page": "161-162",
+        "scan_url": "https://archive.org/details/b2488442x/page/n203/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "Continuation of the same Chapter XVII stanza 3 onto scan leaf n203, in addition to scan leaf n202. Printed pages remain 161-162. AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "This reading is not an independent Lagna verse: Chapter XVIII, stanza 20 of the Brihat Jataka explicitly applies the Chapter XVII Moon-in-sign effects to the rising sign, and says the same sign effects also apply when the sign is aspected by planets (aspect is not computed by this engine).",
+      "Stanza 20 and its translator's note both say these effects come to pass fully only if the houses and their lords are powerful; this engine does not evaluate planetary strength.",
+      "The 1885 edition also contains a separate, later extract attributed to Satyacharya giving a different rising-sign description for each sign, focused mainly on manner of death; it was located and reviewed during source capture but was not adopted as the source for this rule (see source_capture_iyer_1885.json, BJ1885.CH18.SATYACHARYA_EXTRACT).",
+      "This summary condenses the verse. Some clauses are omitted because they are unsuitable for a general audience or state a specific wealth, illness or children outcome; other clauses are omitted only for length. Editorial notes record which is which."
+    ],
+    "editorial_notes": [
+      "Sensitivity-based omissions from Chapter XVII stanza 3: 'fond of women'; 'skilled in sexual union'; 'will join in sexual union with hermaphrodites'. Left out because they are not suitable for a general-audience summary.",
+      "Ordinary editorial condensation, not omitted for sensitivity: red eyes; curling hairs; an elevated nose; being a great eater; skill in game. 'Beautiful features' and 'sweet speech' are kept as an attractive appearance and sweet speech.",
+      "Fidelity correction in version 3: 'carrying messages' replaces the version 2 generalization 'a gift for communication'. 'Perceptiveness about other people's thoughts' restores 'discovering the thoughts of other men', which version 2 had dropped without a sensitivity reason. 'Skill in the rules of dance' follows the verse more closely than 'skill in dance'.",
+      "The printed stanza begins '3. person born', without the word 'A'. That missing word is recorded here and is not corrected in the public summary.",
+      "A qualified reviewer must determine whether Chapter XVII, stanza 13's conditions also apply to Lagna interpretations through Chapter XVIII, stanza 20. This question is unresolved and is not decided here."
+    ]
+  },
+  {
+    "id": "LAGNA.CANCER",
+    "version": 3,
+    "category": "lagna",
+    "conditions": {
+      "sign": 4
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Lagna in Cancer (Karka)",
+        "text": "In classical Jyotish, the effects described for the Moon in Cancer (Karka) are also applied, via Chapter XVIII stanza 20's application rule, to a chart with Cancer rising. Traditionally, this is associated with a fast gait, learning in astrology, attachment to friends, a readiness to be won over by kind words, and a fondness for water and forests. The same classical verse also associates this placement with numerous houses and with wealth that increases and decreases like the Moon; those are traditional associations, not predictions about any particular person's property or wealth.",
+        "themes": [
+          "learning",
+          "friendship",
+          "receptiveness",
+          "nature-affinity"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVIII, stanza 20",
+        "chapter": "XVIII",
+        "stanza": "20",
+        "page": "171",
+        "scan_url": "https://archive.org/details/b2488442x/page/n212/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the application-rule verse itself, which extends the Chapter XVII Moon-sign effects to the rising sign; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 4 (applied to the Lagna via Ch. XVIII, stanza 20)",
+        "chapter": "XVII",
+        "stanza": "4",
+        "page": "162",
+        "scan_url": "https://archive.org/details/b2488442x/page/n203/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "The underlying Moon-in-sign verse reused for this Lagna sign by the application rule; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "This reading is not an independent Lagna verse: Chapter XVIII, stanza 20 of the Brihat Jataka explicitly applies the Chapter XVII Moon-in-sign effects to the rising sign, and says the same sign effects also apply when the sign is aspected by planets (aspect is not computed by this engine).",
+      "Stanza 20 and its translator's note both say these effects come to pass fully only if the houses and their lords are powerful; this engine does not evaluate planetary strength.",
+      "The 1885 edition also contains a separate, later extract attributed to Satyacharya giving a different rising-sign description for each sign, focused mainly on manner of death; it was located and reviewed during source capture but was not adopted as the source for this rule (see source_capture_iyer_1885.json, BJ1885.CH18.SATYACHARYA_EXTRACT).",
+      "This summary condenses the verse. Some clauses are omitted because they are unsuitable for a general audience, state a specific outcome, or have an unresolved reading; other clauses are omitted only for length. Editorial notes record which is which."
+    ],
+    "editorial_notes": [
+      "Unresolved source wording, omitted without guessing its meaning: the 1885 page image prints 'will be subject to the influence if women', not 'of women'. OCR agrees with 'if'. A reviewer still needs to confirm the letters. Version 2 had paraphrased this as a gender-neutral tendency to be easily moved by those close to them; that paraphrase is withdrawn in version 3.",
+      "Ordinary editorial condensation, not omitted for sensitivity: a bent body; a high hip; being short; a thick neck. 'Will walk fast' is kept as a fast gait. 'An excellent friend' and 'attached to his friends' are kept as attachment to friends. 'Learned in Astrology' is kept as learning in astrology. 'Capable of being won over by kind words' and 'fond of water and forests' are kept.",
+      "Outcome clauses kept only as traditional associations, not personal predictions: 'numerous houses' and 'a wealth which will increase and decrease as the Moon'.",
+      "A qualified reviewer must determine whether Chapter XVII, stanza 13's conditions also apply to Lagna interpretations through Chapter XVIII, stanza 20. This question is unresolved and is not decided here."
+    ]
+  },
+  {
+    "id": "LAGNA.LEO",
+    "version": 3,
+    "category": "lagna",
+    "conditions": {
+      "sign": 5
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Lagna in Leo (Simha)",
+        "text": "In classical Jyotish, the effects described for the Moon in Leo (Simha) are also applied, via Chapter XVIII stanza 20's application rule, to a chart with Leo rising. Traditionally, this is associated with an irascible temper and with anger that the verse says may continue over small matters, boldness in conflict, generosity, fixed principles, and attachment to one's mother.",
+        "themes": [
+          "temper",
+          "boldness",
+          "generosity",
+          "firmness"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVIII, stanza 20",
+        "chapter": "XVIII",
+        "stanza": "20",
+        "page": "171",
+        "scan_url": "https://archive.org/details/b2488442x/page/n212/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the application-rule verse itself, which extends the Chapter XVII Moon-sign effects to the rising sign; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 5 (applied to the Lagna via Ch. XVIII, stanza 20)",
+        "chapter": "XVII",
+        "stanza": "5",
+        "page": "162",
+        "scan_url": "https://archive.org/details/b2488442x/page/n203/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "The underlying Moon-in-sign verse reused for this Lagna sign by the application rule; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "This reading is not an independent Lagna verse: Chapter XVIII, stanza 20 of the Brihat Jataka explicitly applies the Chapter XVII Moon-in-sign effects to the rising sign, and says the same sign effects also apply when the sign is aspected by planets (aspect is not computed by this engine).",
+      "Stanza 20 and its translator's note both say these effects come to pass fully only if the houses and their lords are powerful; this engine does not evaluate planetary strength.",
+      "The 1885 edition also contains a separate, later extract attributed to Satyacharya giving a different rising-sign description for each sign, focused mainly on manner of death; it was located and reviewed during source capture but was not adopted as the source for this rule (see source_capture_iyer_1885.json, BJ1885.CH18.SATYACHARYA_EXTRACT).",
+      "This summary condenses the verse. Some clauses are omitted because they are unsuitable for a general audience or state a specific children or health outcome; other clauses are omitted only for length. Editorial notes record which is which."
+    ],
+    "editorial_notes": [
+      "Sensitivity-based omission from Chapter XVII stanza 5: 'will hate women'. Left out because it is not suitable for a general-audience summary.",
+      "Specific-outcome omissions: 'will have very few sons' (a children claim); affliction with pains caused by hunger, thirst, belly-ache and tooth-ache, and with purely mental anxieties (health claims). The public summary does not present children or health outcomes as facts.",
+      "Ordinary editorial condensation, not omitted for sensitivity: large cheeks, a broad face and brown eyes; fondness for animal food, forests and hills; haughtiness. 'Liberal in his gifts' is kept as generosity, 'bold in fight' as boldness in conflict, 'fixed principles' as fixed principles, and 'attached to his mother' as attachment to one's mother.",
+      "Wording correction in version 3: 'an irascible temper' and 'anger that the verse says may continue over small matters' replace version 2's 'strong, quick temper'. The verse says the anger continues for a long time, so 'quick' was not source-faithful.",
+      "A qualified reviewer must determine whether Chapter XVII, stanza 13's conditions also apply to Lagna interpretations through Chapter XVIII, stanza 20. This question is unresolved and is not decided here."
+    ]
+  },
+  {
+    "id": "LAGNA.VIRGO",
+    "version": 2,
+    "category": "lagna",
+    "conditions": {
+      "sign": 6
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Lagna in Virgo (Kanya)",
+        "text": "In classical Jyotish, the effects described for the Moon in Virgo (Kanya) are also applied, via Chapter XVIII stanza 20's application rule, to a chart with Virgo rising. Traditionally, this suggests a gentle, modest bearing, comfort-loving habits, truthfulness, intelligence, artistic skill, and sweet speech.",
+        "themes": [
+          "modesty",
+          "artistry",
+          "intellect",
+          "gentleness"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVIII, stanza 20",
+        "chapter": "XVIII",
+        "stanza": "20",
+        "page": "171",
+        "scan_url": "https://archive.org/details/b2488442x/page/n212/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the application-rule verse itself, which extends the Chapter XVII Moon-sign effects to the rising sign; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 6 (applied to the Lagna via Ch. XVIII, stanza 20)",
+        "chapter": "XVII",
+        "stanza": "6",
+        "page": "162",
+        "scan_url": "https://archive.org/details/b2488442x/page/n203/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "The underlying Moon-in-sign verse reused for this Lagna sign by the application rule; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "This reading is not an independent Lagna verse: Chapter XVIII, stanza 20 of the Brihat Jataka explicitly applies the Chapter XVII Moon-in-sign effects to the rising sign, and says the same sign effects also apply when the sign is aspected by planets (aspect is not computed by this engine).",
+      "Stanza 20 and its translator's note both say these effects come to pass fully only if the houses and their lords are powerful; this engine does not evaluate planetary strength.",
+      "The 1885 edition also contains a separate, later extract attributed to Satyacharya giving a different rising-sign description for each sign, focused mainly on manner of death; it was located and reviewed during source capture but was not adopted as the source for this rule (see source_capture_iyer_1885.json, BJ1885.CH18.SATYACHARYA_EXTRACT).",
+      "This summary condenses the verse. Some clauses are omitted because they are unsuitable for a general audience or state a specific property or children outcome; other clauses are omitted only for length. Editorial notes record which is which."
+    ],
+    "editorial_notes": [
+      "Sensitivity-based omission from Chapter XVII stanza 6: 'fond of sexual union'. Left out because it is not suitable for a general-audience summary.",
+      "Specific-outcome omissions: enjoying 'the house and property of other men' (a property claim); 'will have daughters and very few sons' (a children claim). The public summary does not present property or children outcomes as facts.",
+      "Ordinary editorial condensation, not omitted for sensitivity: mild and beautiful eyes; shoulders and arms sunk or depressed; a soft body; learning in the Sastras; being virtuous; living in foreign lands. 'Out of modesty' and a mild gait are kept as a gentle, modest bearing. Living in comfort is kept as comfort-loving habits. Truthfulness, intelligence, skill in dance, music and painting, and sweet speech are kept. The public wording was left unchanged in this revision because those retained clauses already follow the verse.",
+      "A qualified reviewer must determine whether Chapter XVII, stanza 13's conditions also apply to Lagna interpretations through Chapter XVIII, stanza 20. This question is unresolved and is not decided here."
+    ]
+  },
+  {
+    "id": "LAGNA.LIBRA",
+    "version": 2,
+    "category": "lagna",
+    "conditions": {
+      "sign": 7
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Lagna in Libra (Tula)",
+        "text": "In classical Jyotish, the effects described for the Moon in Libra (Tula) are also applied, via Chapter XVIII stanza 20's application rule, to a chart with Libra rising. Traditionally, this suggests reverence for sacred teachers, intelligence, scrupulous honesty, a principled outlook, a tall build, a love of travel, prosperity and skill in trade.",
+        "themes": [
+          "integrity",
+          "intellect",
+          "prosperity",
+          "devotion"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVIII, stanza 20",
+        "chapter": "XVIII",
+        "stanza": "20",
+        "page": "171",
+        "scan_url": "https://archive.org/details/b2488442x/page/n212/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the application-rule verse itself, which extends the Chapter XVII Moon-sign effects to the rising sign; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 7 (applied to the Lagna via Ch. XVIII, stanza 20)",
+        "chapter": "XVII",
+        "stanza": "7",
+        "page": "163",
+        "scan_url": "https://archive.org/details/b2488442x/page/n204/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "The underlying Moon-in-sign verse reused for this Lagna sign by the application rule; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "This reading is not an independent Lagna verse: Chapter XVIII, stanza 20 of the Brihat Jataka explicitly applies the Chapter XVII Moon-in-sign effects to the rising sign, and says the same sign effects also apply when the sign is aspected by planets (aspect is not computed by this engine).",
+      "Stanza 20 and its translator's note both say these effects come to pass fully only if the houses and their lords are powerful; this engine does not evaluate planetary strength.",
+      "The 1885 edition also contains a separate, later extract attributed to Satyacharya giving a different rising-sign description for each sign, focused mainly on manner of death; it was located and reviewed during source capture but was not adopted as the source for this rule (see source_capture_iyer_1885.json, BJ1885.CH18.SATYACHARYA_EXTRACT).",
+      "This summary condenses the verse. Some clauses are omitted because they are gender-related or state a specific health or social outcome; other clauses are omitted only for length. Editorial notes record which is which. The public interpretation itself is unchanged in this revision."
+    ],
+    "editorial_notes": [
+      "Gender-related omission from Chapter XVII stanza 7: 'will be subject to the influence of women'. Left out of the public summary. Unlike the Cancer verse, this Libra phrase is printed 'of women', not 'if women'.",
+      "Specific-outcome omissions: 'will be sickly' (a health claim); 'will be disgraced and rejected by his kinsmen' (a social-outcome claim). The public summary does not present those as facts. 'Will be rich' and 'will be a trader' remain in the public text as prosperity and skill in trade, framed as a traditional association.",
+      "Ordinary editorial condensation, not omitted for sensitivity: a raised nose; thin and defective limbs (version 2's note said these were softened into a neutral physical description; they are not in the public text, which keeps only 'tall' as a tall build); 'will bear the name of a Deva coupled with an excellent surname granted by a body of learned men'; 'will protect his family'. Respect for Devas, Brahmins and holy men is kept as reverence for sacred teachers. Intelligence, not coveting others' property, a religious life, travel, and trade are kept.",
+      "A qualified reviewer must determine whether Chapter XVII, stanza 13's conditions also apply to Lagna interpretations through Chapter XVIII, stanza 20. This question is unresolved and is not decided here."
+    ]
+  },
+  {
+    "id": "LAGNA.SCORPIO",
+    "version": 2,
+    "category": "lagna",
+    "conditions": {
+      "sign": 8
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Lagna in Scorpio (Vrishchika)",
+        "text": "In classical Jyotish, the effects described for the Moon in Scorpio (Vrishchika) are also applied, via Chapter XVIII stanza 20's application rule, to a chart with Scorpio rising. Traditionally, this suggests a strong, solidly built physique, respect from people in authority, and a somewhat private, guarded nature.",
+        "themes": [
+          "strength",
+          "privacy",
+          "authority",
+          "resilience"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVIII, stanza 20",
+        "chapter": "XVIII",
+        "stanza": "20",
+        "page": "171",
+        "scan_url": "https://archive.org/details/b2488442x/page/n212/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the application-rule verse itself, which extends the Chapter XVII Moon-sign effects to the rising sign; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 8 (applied to the Lagna via Ch. XVIII, stanza 20)",
+        "chapter": "XVII",
+        "stanza": "8",
+        "page": "163",
+        "scan_url": "https://archive.org/details/b2488442x/page/n204/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "The underlying Moon-in-sign verse reused for this Lagna sign by the application rule; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "This reading is not an independent Lagna verse: Chapter XVIII, stanza 20 of the Brihat Jataka explicitly applies the Chapter XVII Moon-in-sign effects to the rising sign, and says the same sign effects also apply when the sign is aspected by planets (aspect is not computed by this engine).",
+      "Stanza 20 and its translator's note both say these effects come to pass fully only if the houses and their lords are powerful; this engine does not evaluate planetary strength.",
+      "The 1885 edition also contains a separate, later extract attributed to Satyacharya giving a different rising-sign description for each sign, focused mainly on manner of death; it was located and reviewed during source capture but was not adopted as the source for this rule (see source_capture_iyer_1885.json, BJ1885.CH18.SATYACHARYA_EXTRACT).",
+      "This summary condenses the verse. Some clauses are omitted because they are morally judgmental or state a specific health or separation outcome; other clauses are omitted only for length. Editorial notes record which is which. The public interpretation itself is unchanged in this revision."
+    ],
+    "editorial_notes": [
+      "Morally judgmental wording, softened rather than quoted: 'will endeavor to conceal his sins' is kept only as 'a somewhat private, guarded nature'. The public text does not repeat the source's condemnation.",
+      "Specific-outcome omissions: separation from parents and preceptors; affliction with diseases when young. The public summary does not present family separation or childhood illness as facts.",
+      "Ordinary editorial condensation, not omitted for sensitivity: broad eyes, a broad breast, and round shanks, thighs and knees, kept only as a strong, solidly built physique; the printed phrase 'will of brown color' (the page image lacks 'be'); lines in the hand and feet in the shape of a fish, the Vajrayudha, or a bird. 'Respected by kings' is kept as respect from people in authority. That wording is broader than 'kings' but was retained because it is not a clear fidelity error.",
+      "A qualified reviewer must determine whether Chapter XVII, stanza 13's conditions also apply to Lagna interpretations through Chapter XVIII, stanza 20. This question is unresolved and is not decided here."
+    ]
+  },
+  {
+    "id": "LAGNA.SAGITTARIUS",
+    "version": 3,
+    "category": "lagna",
+    "conditions": {
+      "sign": 9
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Lagna in Sagittarius (Dhanu)",
+        "text": "In classical Jyotish, the effects described for the Moon in Sagittarius (Dhanu) are also applied, via Chapter XVIII stanza 20's application rule, to a chart with Sagittarius rising. Traditionally, this is associated with literary authorship and skill in speech, a deep and inventive intellect, skill in sculpture, and generosity. The same classical verse also associates this placement with not yielding to compulsion and responding instead to kind treatment; that is a traditional association, not a prediction about any particular person's conduct.",
+        "themes": [
+          "eloquence",
+          "intellect",
+          "sculpture",
+          "generosity"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVIII, stanza 20",
+        "chapter": "XVIII",
+        "stanza": "20",
+        "page": "171",
+        "scan_url": "https://archive.org/details/b2488442x/page/n212/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the application-rule verse itself, which extends the Chapter XVII Moon-sign effects to the rising sign; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 9 (applied to the Lagna via Ch. XVIII, stanza 20)",
+        "chapter": "XVII",
+        "stanza": "9",
+        "page": "163",
+        "scan_url": "https://archive.org/details/b2488442x/page/n204/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "The underlying Moon-in-sign verse reused for this Lagna sign by the application rule; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "This reading is not an independent Lagna verse: Chapter XVIII, stanza 20 of the Brihat Jataka explicitly applies the Chapter XVII Moon-in-sign effects to the rising sign, and says the same sign effects also apply when the sign is aspected by planets (aspect is not computed by this engine).",
+      "Stanza 20 and its translator's note both say these effects come to pass fully only if the houses and their lords are powerful; this engine does not evaluate planetary strength.",
+      "The 1885 edition also contains a separate, later extract attributed to Satyacharya giving a different rising-sign description for each sign, focused mainly on manner of death; it was located and reviewed during source capture but was not adopted as the source for this rule (see source_capture_iyer_1885.json, BJ1885.CH18.SATYACHARYA_EXTRACT).",
+      "This summary condenses the verse. Some clauses are omitted because they are unsuitable for a general audience or state a specific inheritance outcome; other clauses are omitted only for length. Editorial notes record which is which."
+    ],
+    "editorial_notes": [
+      "Sensitivity-based omissions from Chapter XVII stanza 9: 'will hate his kinsmen'; disfigured nails. Left out because they are not suitable for a general-audience summary.",
+      "Specific-outcome omission: 'will inherit his father's property'. The public summary does not present that inheritance claim as a fact or as a guaranteed personal outcome.",
+      "Ordinary editorial condensation, not omitted for sensitivity: a long face and neck; large teeth, ears, lips and nose; engaging in numerous works; indistinct shoulders and large hands; 'a man of right understanding'. 'Liberal in his gift' is kept as generosity. 'A literary author' and 'powerful and skilled in speech' are kept as literary authorship and skill in speech. 'Skilled in sculpture' is kept as skill in sculpture, replacing version 2's broader 'craftsmanship'. 'Will never yield to compulsion but only to kind treatment' is restored in version 3 as a traditional association, not a prediction about a particular person.",
+      "The 1885 page image prints the sign name as 'Sagittari', not 'Sagittarius'. The public title uses the familiar English name Sagittarius.",
+      "A qualified reviewer must determine whether Chapter XVII, stanza 13's conditions also apply to Lagna interpretations through Chapter XVIII, stanza 20. This question is unresolved and is not decided here."
+    ]
+  },
+  {
+    "id": "LAGNA.CAPRICORN",
+    "version": 3,
+    "category": "lagna",
+    "conditions": {
+      "sign": 10
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Lagna in Capricorn (Makara)",
+        "text": "In classical Jyotish, the effects described for the Moon in Capricorn (Makara) are also applied, via Chapter XVIII stanza 20's application rule, to a chart with Capricorn rising. Traditionally, this is associated with attachment to one's spouse and children, deeds of virtue, openness to advice, amiable manners, a slow pace at work, a wandering nature, and literary authorship.",
+        "themes": [
+          "devotion",
+          "virtue",
+          "wandering",
+          "authorship"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVIII, stanza 20",
+        "chapter": "XVIII",
+        "stanza": "20",
+        "page": "171",
+        "scan_url": "https://archive.org/details/b2488442x/page/n212/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the application-rule verse itself, which extends the Chapter XVII Moon-sign effects to the rising sign; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 10 (applied to the Lagna via Ch. XVIII, stanza 20)",
+        "chapter": "XVII",
+        "stanza": "10",
+        "page": "163-164",
+        "scan_url": "https://archive.org/details/b2488442x/page/n204/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "The underlying Moon-in-sign verse reused for this Lagna sign by the application rule; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "This reading is not an independent Lagna verse: Chapter XVIII, stanza 20 of the Brihat Jataka explicitly applies the Chapter XVII Moon-in-sign effects to the rising sign, and says the same sign effects also apply when the sign is aspected by planets (aspect is not computed by this engine).",
+      "Stanza 20 and its translator's note both say these effects come to pass fully only if the houses and their lords are powerful; this engine does not evaluate planetary strength.",
+      "The 1885 edition also contains a separate, later extract attributed to Satyacharya giving a different rising-sign description for each sign, focused mainly on manner of death; it was located and reviewed during source capture but was not adopted as the source for this rule (see source_capture_iyer_1885.json, BJ1885.CH18.SATYACHARYA_EXTRACT).",
+      "This summary condenses the verse. Some clauses are omitted because they are caste-related, morally judgmental, or a character judgment; other clauses are omitted only for length. Editorial notes record which is which."
+    ],
+    "editorial_notes": [
+      "Caste-related omission from Chapter XVII stanza 10: 'attached to old women of low caste'. Left out because it is discriminatory and not suitable for a general-audience summary.",
+      "Morally judgmental omission: 'shameless and merciless'. Left out because it is not suitable for a general-audience summary.",
+      "Character judgment omitted rather than softened: 'will be a niggard'. The verse does not praise generosity, so version 2's note that this claim sat oddly beside praise of generosity was incorrect and is withdrawn.",
+      "Ordinary editorial condensation, not omitted for sensitivity: thin lower limbs, good eyes, a thin waist, and an inability to bear cold. 'Powerful' is also omitted as an unspecified claim. Attachment to wife and children, deeds of virtue, openness to advice, amiable manners, being slow at work, a wandering nature, and being a literary author are kept.",
+      "A qualified reviewer must determine whether Chapter XVII, stanza 13's conditions also apply to Lagna interpretations through Chapter XVIII, stanza 20. This question is unresolved and is not decided here."
+    ]
+  },
+  {
+    "id": "LAGNA.AQUARIUS",
+    "version": 3,
+    "category": "lagna",
+    "conditions": {
+      "sign": 11
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Lagna in Aquarius (Kumbha)",
+        "text": "In classical Jyotish, the effects described for the Moon in Aquarius (Kumbha) are also applied, via Chapter XVIII stanza 20's application rule, to a chart with Aquarius rising. Traditionally, this is associated with a tall, muscular build, a fondness for flowers and perfumes, attachment to friends, and the ability to walk without feeling tired. The same classical verse also associates this placement with rising and falling by turns; that is a traditional association, not a prediction about any particular person's life.",
+        "themes": [
+          "stature",
+          "friendship",
+          "stamina",
+          "changeability"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVIII, stanza 20",
+        "chapter": "XVIII",
+        "stanza": "20",
+        "page": "171",
+        "scan_url": "https://archive.org/details/b2488442x/page/n212/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the application-rule verse itself, which extends the Chapter XVII Moon-sign effects to the rising sign; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 11 (applied to the Lagna via Ch. XVIII, stanza 20)",
+        "chapter": "XVII",
+        "stanza": "11",
+        "page": "164",
+        "scan_url": "https://archive.org/details/b2488442x/page/n205/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "The underlying Moon-in-sign verse reused for this Lagna sign by the application rule; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "This reading is not an independent Lagna verse: Chapter XVIII, stanza 20 of the Brihat Jataka explicitly applies the Chapter XVII Moon-in-sign effects to the rising sign, and says the same sign effects also apply when the sign is aspected by planets (aspect is not computed by this engine).",
+      "Stanza 20 and its translator's note both say these effects come to pass fully only if the houses and their lords are powerful; this engine does not evaluate planetary strength.",
+      "The 1885 edition also contains a separate, later extract attributed to Satyacharya giving a different rising-sign description for each sign, focused mainly on manner of death; it was located and reviewed during source capture but was not adopted as the source for this rule (see source_capture_iyer_1885.json, BJ1885.CH18.SATYACHARYA_EXTRACT).",
+      "This summary condenses the verse. Some clauses are omitted because they are health-related or sensitive; other clauses are omitted only for length. Editorial notes record which is which."
+    ],
+    "editorial_notes": [
+      "Health-related omission from Chapter XVII stanza 11: 'will be deaf'. The public summary does not present that as a fact about any person.",
+      "Sensitive or morally judgmental omissions: 'attached to the wives of other men'; 'interested in the wicked deeds of other people'. Left out because they are not suitable for a general-audience summary.",
+      "Ordinary editorial condensation of physical descriptions: a neck like that of a camel; a body covered with muscles, rough and covered with hair, kept only as a tall, muscular build; large legs, thighs, back, buttocks, face, and lower belly. Fondness for flowers and perfumes, attachment to friends, and walking without feeling tired are kept. 'Rise and fall by turns' is kept as a traditional association, not a prediction about a particular person's life.",
+      "A qualified reviewer must determine whether Chapter XVII, stanza 13's conditions also apply to Lagna interpretations through Chapter XVIII, stanza 20. This question is unresolved and is not decided here."
+    ]
+  },
+  {
+    "id": "LAGNA.PISCES",
+    "version": 3,
+    "category": "lagna",
+    "conditions": {
+      "sign": 12
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "Lagna in Pisces (Meena)",
+        "text": "In classical Jyotish, the effects described for the Moon in Pisces (Meena) are also applied, via Chapter XVIII stanza 20's application rule, to a chart with Pisces rising. Traditionally, this is associated with dealing in produce from the sea and trade, fondness for one's spouse and clothes, an attractive appearance, putting rivals into disgrace, and learning. The same classical verse also associates this placement with wealth and happiness; those are traditional associations, not predictions about any particular person.",
+        "themes": [
+          "trade",
+          "devotion",
+          "learning",
+          "prosperity"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVIII, stanza 20",
+        "chapter": "XVIII",
+        "stanza": "20",
+        "page": "171",
+        "scan_url": "https://archive.org/details/b2488442x/page/n212/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the application-rule verse itself, which extends the Chapter XVII Moon-sign effects to the rising sign; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. XVII, stanza 12 (applied to the Lagna via Ch. XVIII, stanza 20)",
+        "chapter": "XVII",
+        "stanza": "12",
+        "page": "164",
+        "scan_url": "https://archive.org/details/b2488442x/page/n205/mode/1up",
+        "passage_type": "verse",
+        "relation": "cross_reference",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "The underlying Moon-in-sign verse reused for this Lagna sign by the application rule; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "This reading is not an independent Lagna verse: Chapter XVIII, stanza 20 of the Brihat Jataka explicitly applies the Chapter XVII Moon-in-sign effects to the rising sign, and says the same sign effects also apply when the sign is aspected by planets (aspect is not computed by this engine).",
+      "Stanza 20 and its translator's note both say these effects come to pass fully only if the houses and their lords are powerful; this engine does not evaluate planetary strength.",
+      "The 1885 edition also contains a separate, later extract attributed to Satyacharya giving a different rising-sign description for each sign, focused mainly on manner of death; it was located and reviewed during source capture but was not adopted as the source for this rule (see source_capture_iyer_1885.json, BJ1885.CH18.SATYACHARYA_EXTRACT).",
+      "This summary condenses the verse. Some clauses are omitted because they are gender-related or concern complexion; wealth and happiness are kept only as traditional associations. Other clauses are omitted only for length. Editorial notes record which is which."
+    ],
+    "editorial_notes": [
+      "Spouse affection in the public text comes from 'fond of his wife', together with fondness for clothes. It does not come from 'subject to the influence of women'. Version 2's note that treated the influence clause as the source of spouse devotion was incorrect and is withdrawn.",
+      "Gender-related omission from Chapter XVII stanza 12: 'will be subject to the influence of women'. Left out of the public summary.",
+      "Complexion description omitted, and not presented as a desirable personal characteristic: 'will be fair'.",
+      "Specific-outcome clauses kept only as traditional associations, not personal predictions: 'rich' and 'happy', stated in the public text as wealth and happiness.",
+      "Ordinary editorial condensation, not omitted for sensitivity: perfect limbs, a bright body, a long nose, a large head, and beautiful eyes, kept only as an attractive appearance. Dealing in the produce of the sea and trade in general, fondness for one's wife and clothes, putting enemies into disgrace, and being learned are kept. Version 3 removes the unsupported phrase 'success in trade'.",
+      "A qualified reviewer must determine whether Chapter XVII, stanza 13's conditions also apply to Lagna interpretations through Chapter XVIII, stanza 20. This question is unresolved and is not decided here."
+    ]
+  }
+]

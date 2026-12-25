@@ -1,0 +1,11 @@
+include CMakeLists.txt
+include LICENSE
+include Makefile
+include README.md
+include pyproject.toml
+graft docs
+graft tests
+
+recursive-include libswe *.c *.h
+include libswe/Makefile
+prune libswe/.git

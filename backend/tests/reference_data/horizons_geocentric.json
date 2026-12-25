@@ -1,0 +1,314 @@
+{
+  "source": "NASA/JPL Horizons System (https://ssd.jpl.nasa.gov/horizons/)",
+  "retrieved_utc": "2026-10-20T12:57:07+00:00",
+  "observer": "Geocentric (500@399)",
+  "quantity": "31: apparent ecliptic-of-date longitude/latitude (degrees)",
+  "time_scale": "UT",
+  "epochs_jd_ut": [
+    2432412.2708333335,
+    2437299.5,
+    2447892.5,
+    2451545.0,
+    2455197.75,
+    2460389.625
+  ],
+  "bodies": {
+    "sun": [
+      {
+        "utc": "1947-Aug-14 18:30:00.000",
+        "ecliptic_longitude": 141.1108147,
+        "ecliptic_latitude": 1.46e-05,
+        "jd_ut": 2432412.2708333335
+      },
+      {
+        "utc": "1960-Dec-31 00:00:00.000",
+        "ecliptic_longitude": 279.3225417,
+        "ecliptic_latitude": -0.0002131,
+        "jd_ut": 2437299.5
+      },
+      {
+        "utc": "1990-Jan-01 00:00:00.000",
+        "ecliptic_longitude": 280.3045062,
+        "ecliptic_latitude": 4.1e-06,
+        "jd_ut": 2447892.5
+      },
+      {
+        "utc": "2000-Jan-01 12:00:00.000",
+        "ecliptic_longitude": 280.3689092,
+        "ecliptic_latitude": 0.0002381,
+        "jd_ut": 2451545.0
+      },
+      {
+        "utc": "2010-Jan-01 06:00:00.000",
+        "ecliptic_longitude": 280.7058604,
+        "ecliptic_latitude": 6.5e-06,
+        "jd_ut": 2455197.75
+      },
+      {
+        "utc": "2024-Mar-20 03:00:00.000",
+        "ecliptic_longitude": 359.9955697,
+        "ecliptic_latitude": 0.0001109,
+        "jd_ut": 2460389.625
+      }
+    ],
+    "moon": [
+      {
+        "utc": "1947-Aug-14 18:30:00.000",
+        "ecliptic_longitude": 117.1053658,
+        "ecliptic_latitude": 4.2672352,
+        "jd_ut": 2432412.2708333335
+      },
+      {
+        "utc": "1960-Dec-31 00:00:00.000",
+        "ecliptic_longitude": 77.7741491,
+        "ecliptic_latitude": -4.9933563,
+        "jd_ut": 2437299.5
+      },
+      {
+        "utc": "1990-Jan-01 00:00:00.000",
+        "ecliptic_longitude": 326.557372,
+        "ecliptic_latitude": 0.8769788,
+        "jd_ut": 2447892.5
+      },
+      {
+        "utc": "2000-Jan-01 12:00:00.000",
+        "ecliptic_longitude": 223.323786,
+        "ecliptic_latitude": 5.1707422,
+        "jd_ut": 2451545.0
+      },
+      {
+        "utc": "2010-Jan-01 06:00:00.000",
+        "ecliptic_longitude": 107.0064703,
+        "ecliptic_latitude": 0.3768288,
+        "jd_ut": 2455197.75
+      },
+      {
+        "utc": "2024-Mar-20 03:00:00.000",
+        "ecliptic_longitude": 123.7647932,
+        "ecliptic_latitude": 5.00781,
+        "jd_ut": 2460389.625
+      }
+    ],
+    "mercury": [
+      {
+        "utc": "1947-Aug-14 18:30:00.000",
+        "ecliptic_longitude": 126.7960746,
+        "ecliptic_latitude": 0.7733571,
+        "jd_ut": 2432412.2708333335
+      },
+      {
+        "utc": "1960-Dec-31 00:00:00.000",
+        "ecliptic_longitude": 275.8309503,
+        "ecliptic_latitude": -1.4695817,
+        "jd_ut": 2437299.5
+      },
+      {
+        "utc": "1990-Jan-01 00:00:00.000",
+        "ecliptic_longitude": 295.7954362,
+        "ecliptic_latitude": 0.4749599,
+        "jd_ut": 2447892.5
+      },
+      {
+        "utc": "2000-Jan-01 12:00:00.000",
+        "ecliptic_longitude": 271.8892699,
+        "ecliptic_latitude": -0.994819,
+        "jd_ut": 2451545.0
+      },
+      {
+        "utc": "2010-Jan-01 06:00:00.000",
+        "ecliptic_longitude": 288.7370795,
+        "ecliptic_latitude": 1.7147478,
+        "jd_ut": 2455197.75
+      },
+      {
+        "utc": "2024-Mar-20 03:00:00.000",
+        "ecliptic_longitude": 17.4348499,
+        "ecliptic_latitude": 1.4766075,
+        "jd_ut": 2460389.625
+      }
+    ],
+    "venus": [
+      {
+        "utc": "1947-Aug-14 18:30:00.000",
+        "ecliptic_longitude": 135.6829928,
+        "ecliptic_latitude": 1.114549,
+        "jd_ut": 2432412.2708333335
+      },
+      {
+        "utc": "1960-Dec-31 00:00:00.000",
+        "ecliptic_longitude": 324.1388655,
+        "ecliptic_latitude": -1.7022754,
+        "jd_ut": 2437299.5
+      },
+      {
+        "utc": "1990-Jan-01 00:00:00.000",
+        "ecliptic_longitude": 306.2818333,
+        "ecliptic_latitude": 1.7787298,
+        "jd_ut": 2447892.5
+      },
+      {
+        "utc": "2000-Jan-01 12:00:00.000",
+        "ecliptic_longitude": 241.5657794,
+        "ecliptic_latitude": 2.0663548,
+        "jd_ut": 2451545.0
+      },
+      {
+        "utc": "2010-Jan-01 06:00:00.000",
+        "ecliptic_longitude": 278.1645238,
+        "ecliptic_latitude": -0.4460734,
+        "jd_ut": 2455197.75
+      },
+      {
+        "utc": "2024-Mar-20 03:00:00.000",
+        "ecliptic_longitude": 340.1661293,
+        "ecliptic_latitude": -1.2898862,
+        "jd_ut": 2460389.625
+      }
+    ],
+    "mars": [
+      {
+        "utc": "1947-Aug-14 18:30:00.000",
+        "ecliptic_longitude": 90.578035,
+        "ecliptic_latitude": 0.2481407,
+        "jd_ut": 2432412.2708333335
+      },
+      {
+        "utc": "1960-Dec-31 00:00:00.000",
+        "ecliptic_longitude": 98.5176191,
+        "ecliptic_latitude": 3.6870213,
+        "jd_ut": 2437299.5
+      },
+      {
+        "utc": "1990-Jan-01 00:00:00.000",
+        "ecliptic_longitude": 249.6482639,
+        "ecliptic_latitude": -0.0274447,
+        "jd_ut": 2447892.5
+      },
+      {
+        "utc": "2000-Jan-01 12:00:00.000",
+        "ecliptic_longitude": 327.9632921,
+        "ecliptic_latitude": -1.0677752,
+        "jd_ut": 2451545.0
+      },
+      {
+        "utc": "2010-Jan-01 06:00:00.000",
+        "ecliptic_longitude": 138.7784717,
+        "ecliptic_latitude": 3.7676801,
+        "jd_ut": 2455197.75
+      },
+      {
+        "utc": "2024-Mar-20 03:00:00.000",
+        "ecliptic_longitude": 327.770156,
+        "ecliptic_latitude": -1.1734056,
+        "jd_ut": 2460389.625
+      }
+    ],
+    "jupiter": [
+      {
+        "utc": "1947-Aug-14 18:30:00.000",
+        "ecliptic_longitude": 228.9994832,
+        "ecliptic_latitude": 0.850963,
+        "jd_ut": 2432412.2708333335
+      },
+      {
+        "utc": "1960-Dec-31 00:00:00.000",
+        "ecliptic_longitude": 283.8581794,
+        "ecliptic_latitude": -0.089254,
+        "jd_ut": 2437299.5
+      },
+      {
+        "utc": "1990-Jan-01 00:00:00.000",
+        "ecliptic_longitude": 95.2160871,
+        "ecliptic_latitude": -0.1182131,
+        "jd_ut": 2447892.5
+      },
+      {
+        "utc": "2000-Jan-01 12:00:00.000",
+        "ecliptic_longitude": 25.2530685,
+        "ecliptic_latitude": -1.2621868,
+        "jd_ut": 2451545.0
+      },
+      {
+        "utc": "2010-Jan-01 06:00:00.000",
+        "ecliptic_longitude": 326.4094542,
+        "ecliptic_latitude": -0.9343947,
+        "jd_ut": 2455197.75
+      },
+      {
+        "utc": "2024-Mar-20 03:00:00.000",
+        "ecliptic_longitude": 44.8847872,
+        "ecliptic_latitude": -0.8526556,
+        "jd_ut": 2460389.625
+      }
+    ],
+    "saturn": [
+      {
+        "utc": "1947-Aug-14 18:30:00.000",
+        "ecliptic_longitude": 133.594841,
+        "ecliptic_latitude": 0.7513629,
+        "jd_ut": 2432412.2708333335
+      },
+      {
+        "utc": "1960-Dec-31 00:00:00.000",
+        "ecliptic_longitude": 289.4653065,
+        "ecliptic_latitude": 0.1135276,
+        "jd_ut": 2437299.5
+      },
+      {
+        "utc": "1990-Jan-01 00:00:00.000",
+        "ecliptic_longitude": 285.5983638,
+        "ecliptic_latitude": 0.2939341,
+        "jd_ut": 2447892.5
+      },
+      {
+        "utc": "2000-Jan-01 12:00:00.000",
+        "ecliptic_longitude": 40.3956366,
+        "ecliptic_latitude": -2.4448533,
+        "jd_ut": 2451545.0
+      },
+      {
+        "utc": "2010-Jan-01 06:00:00.000",
+        "ecliptic_longitude": 184.5122627,
+        "ecliptic_latitude": 2.289014,
+        "jd_ut": 2455197.75
+      },
+      {
+        "utc": "2024-Mar-20 03:00:00.000",
+        "ecliptic_longitude": 342.2249331,
+        "ecliptic_latitude": -1.6453436,
+        "jd_ut": 2460389.625
+      }
+    ]
+  },
+  "api_version": "1.2",
+  "header_notes": {
+    "sun": [
+      "Target body name: Sun (10) {source: DE441}",
+      "Center body name: Earth (399) {source: DE441}"
+    ],
+    "moon": [
+      "Target body name: Moon (301) {source: DE441}",
+      "Center body name: Earth (399) {source: DE441}"
+    ],
+    "mercury": [
+      "Target body name: Mercury (199) {source: DE441}",
+      "Center body name: Earth (399) {source: DE441}"
+    ],
+    "venus": [
+      "Target body name: Venus (299) {source: DE441}",
+      "Center body name: Earth (399) {source: DE441}"
+    ],
+    "mars": [
+      "Target body name: Mars (499) {source: mar099}",
+      "Center body name: Earth (399) {source: DE441}"
+    ],
+    "jupiter": [
+      "Target body name: Jupiter (599) {source: jup365_merged}",
+      "Center body name: Earth (399) {source: DE441}"
+    ],
+    "saturn": [
+      "Target body name: Saturn (699) {source: sat441l}",
+      "Center body name: Earth (399) {source: DE441}"
+    ]
+  }
+}

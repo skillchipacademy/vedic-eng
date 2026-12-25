@@ -1,0 +1,12 @@
+# Runtime dependencies. Later phases add SQLAlchemy, Alembic, psycopg,
+# openai.
+Flask>=3.1,<4
+python-dotenv>=1.1,<2
+pydantic>=2.12,<3
+# Swiss Ephemeris binding (AGPL-3.0 / Swiss Ephemeris Professional License).
+# Pinned exactly: reference tests depend on this calculation engine.
+pysweph==2.10.3.6
+# IANA tz database for zoneinfo; required on Windows, keeps data current elsewhere.
+tzdata>=2025.2
+# Production WSGI server (MIT). Linux/VPS only; local development uses wsgi.py.
+gunicorn==26.2.0; sys_platform != "win32"

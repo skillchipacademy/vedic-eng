@@ -1,0 +1,723 @@
+[
+  {
+    "id": "HOUSE.H01",
+    "version": 2,
+    "category": "house",
+    "conditions": {
+      "house": 1
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "House 1 — Body",
+        "text": "In classical Jyotish, Chapter I, stanza 15 of the Brihat Jataka names the 1st house from the ascendant as the house of body. The translator's accompanying note (a) expands this to body, fame and limbs: the physical self, general reputation, and physical constitution.",
+        "themes": [
+          "body",
+          "vitality",
+          "reputation"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15",
+        "chapter": "I",
+        "stanza": "15",
+        "page": "11",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the verse itself, giving one term per house in order; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15, note (a)",
+        "chapter": "I",
+        "stanza": "15, note (a)",
+        "page": "11-12",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "paraphrase",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the translator's expanded note, not Varahamihira's verse; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The expanded list (body, fame and limbs) is the translator's note (a), not Varahamihira's verse itself, which names only 'body' for this house.",
+      "Classical texts also weigh the house lord, aspects, planetary dignity and conjunctions, none of which are evaluated by this rule alone.",
+      "This description is independent of any planet or sign actually occupying the house at birth; that context, where available, is shown separately as a calculated fact."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "HOUSE.H02",
+    "version": 2,
+    "category": "house",
+    "conditions": {
+      "house": 2
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "House 2 — Family",
+        "text": "In classical Jyotish, Chapter I, stanza 15 of the Brihat Jataka names the 2nd house from the ascendant as the house of family. The translator's accompanying note (a) expands this to family, wealth, eyes, speech and truthfulness: one's immediate family, material resources, and the manner and honesty of one's speech.",
+        "themes": [
+          "family",
+          "resources",
+          "speech"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15",
+        "chapter": "I",
+        "stanza": "15",
+        "page": "11",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the verse itself, giving one term per house in order; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15, note (a)",
+        "chapter": "I",
+        "stanza": "15, note (a)",
+        "page": "11-12",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "paraphrase",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the translator's expanded note, not Varahamihira's verse; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The expanded list (family, wealth, eyes, speech and truthfulness) is the translator's note (a), not Varahamihira's verse itself, which names only 'family' for this house.",
+      "Classical texts also weigh the house lord, aspects, planetary dignity and conjunctions, none of which are evaluated by this rule alone.",
+      "This description is independent of any planet or sign actually occupying the house at birth; that context, where available, is shown separately as a calculated fact."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "HOUSE.H03",
+    "version": 2,
+    "category": "house",
+    "conditions": {
+      "house": 3
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "House 3 — Brothers",
+        "text": "In classical Jyotish, Chapter I, stanza 15 of the Brihat Jataka names the 3rd house from the ascendant as the house of brothers. The translator's accompanying note (a) expands this to brothers, bravery and meals: siblings, courage, and food or nourishment.",
+        "themes": [
+          "siblings",
+          "courage",
+          "sustenance"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15",
+        "chapter": "I",
+        "stanza": "15",
+        "page": "11",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the verse itself, giving one term per house in order; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15, note (a)",
+        "chapter": "I",
+        "stanza": "15, note (a)",
+        "page": "11-12",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "paraphrase",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the translator's expanded note, not Varahamihira's verse; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The expanded list (brothers, bravery and meals) is the translator's note (a), not Varahamihira's verse itself, which names only 'brothers' for this house.",
+      "Classical texts also weigh the house lord, aspects, planetary dignity and conjunctions, none of which are evaluated by this rule alone.",
+      "This description is independent of any planet or sign actually occupying the house at birth; that context, where available, is shown separately as a calculated fact."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "HOUSE.H04",
+    "version": 2,
+    "category": "house",
+    "conditions": {
+      "house": 4
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "House 4 — Relations",
+        "text": "In classical Jyotish, Chapter I, stanza 15 of the Brihat Jataka names the 4th house from the ascendant as the house of relations. The translator's accompanying note (a) expands this to relations, education, mother, cows, dwelling place, carriage and comfort: extended family and close relationships, learning, one's mother, livestock or property, home, means of travel, and general comfort.",
+        "themes": [
+          "relations",
+          "home",
+          "education",
+          "comfort"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15",
+        "chapter": "I",
+        "stanza": "15",
+        "page": "11",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the verse itself, giving one term per house in order; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15, note (a)",
+        "chapter": "I",
+        "stanza": "15, note (a)",
+        "page": "11-12",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "paraphrase",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the translator's expanded note, not Varahamihira's verse; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The expanded list (relations, education, mother, cows, dwelling place, carriage and comfort) is the translator's note (a), not Varahamihira's verse itself, which names only 'relations' for this house.",
+      "Classical texts also weigh the house lord, aspects, planetary dignity and conjunctions, none of which are evaluated by this rule alone.",
+      "This description is independent of any planet or sign actually occupying the house at birth; that context, where available, is shown separately as a calculated fact."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "HOUSE.H05",
+    "version": 2,
+    "category": "house",
+    "conditions": {
+      "house": 5
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "House 5 — Sons",
+        "text": "In classical Jyotish, Chapter I, stanza 15 of the Brihat Jataka names the 5th house from the ascendant as the house of sons. The translator's accompanying note (a) expands this to sons, intelligence and previous karma: children, intellectual capacity, and the influence of past actions.",
+        "themes": [
+          "children",
+          "intellect",
+          "karma"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15",
+        "chapter": "I",
+        "stanza": "15",
+        "page": "11",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the verse itself, giving one term per house in order; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15, note (a)",
+        "chapter": "I",
+        "stanza": "15, note (a)",
+        "page": "11-12",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "paraphrase",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the translator's expanded note, not Varahamihira's verse; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The expanded list (sons, intelligence and previous karma) is the translator's note (a), not Varahamihira's verse itself, which names only 'sons' for this house.",
+      "Classical texts also weigh the house lord, aspects, planetary dignity and conjunctions, none of which are evaluated by this rule alone.",
+      "This description is independent of any planet or sign actually occupying the house at birth; that context, where available, is shown separately as a calculated fact."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "HOUSE.H06",
+    "version": 2,
+    "category": "house",
+    "conditions": {
+      "house": 6
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "House 6 — Enemies",
+        "text": "In classical Jyotish, Chapter I, stanza 15 of the Brihat Jataka names the 6th house from the ascendant as the house of enemies. The translator's accompanying note (a) expands this to enemies, kinsmen and diseases: rivals and opponents, extended kin, and health challenges in general terms.",
+        "themes": [
+          "challenges",
+          "health",
+          "rivalry"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15",
+        "chapter": "I",
+        "stanza": "15",
+        "page": "11",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the verse itself, giving one term per house in order; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15, note (a)",
+        "chapter": "I",
+        "stanza": "15, note (a)",
+        "page": "11-12",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "paraphrase",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the translator's expanded note, not Varahamihira's verse; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The expanded list (enemies, kinsmen and diseases) is the translator's note (a), not Varahamihira's verse itself, which names only 'enemies' for this house.",
+      "Classical texts also weigh the house lord, aspects, planetary dignity and conjunctions, none of which are evaluated by this rule alone.",
+      "This description is independent of any planet or sign actually occupying the house at birth; that context, where available, is shown separately as a calculated fact."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "HOUSE.H07",
+    "version": 2,
+    "category": "house",
+    "conditions": {
+      "house": 7
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "House 7 — Wife",
+        "text": "In classical Jyotish, Chapter I, stanza 15 of the Brihat Jataka names the 7th house from the ascendant as the house of wife. The translator's accompanying note (a) expands this to wife, generosity and respect: partnership, open-handedness, and the regard one receives from others.",
+        "themes": [
+          "partnership",
+          "generosity",
+          "respect"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15",
+        "chapter": "I",
+        "stanza": "15",
+        "page": "11",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the verse itself, giving one term per house in order; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15, note (a)",
+        "chapter": "I",
+        "stanza": "15, note (a)",
+        "page": "11-12",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "paraphrase",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the translator's expanded note, not Varahamihira's verse; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The expanded list (wife, generosity and respect) is the translator's note (a), not Varahamihira's verse itself, which names only 'wife' for this house.",
+      "Classical texts also weigh the house lord, aspects, planetary dignity and conjunctions, none of which are evaluated by this rule alone.",
+      "This description is independent of any planet or sign actually occupying the house at birth; that context, where available, is shown separately as a calculated fact."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "HOUSE.H08",
+    "version": 2,
+    "category": "house",
+    "conditions": {
+      "house": 8
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "House 8 — Death",
+        "text": "In classical Jyotish, Chapter I, stanza 15 of the Brihat Jataka names the 8th house from the ascendant as the house of death. The translator's accompanying note (a) expands this to death and duration of life: transformation and lifespan in general, traditional terms — not a specific prediction about any individual's health or longevity.",
+        "themes": [
+          "transformation",
+          "longevity",
+          "mystery"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15",
+        "chapter": "I",
+        "stanza": "15",
+        "page": "11",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the verse itself, giving one term per house in order; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15, note (a)",
+        "chapter": "I",
+        "stanza": "15, note (a)",
+        "page": "11-12",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "paraphrase",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the translator's expanded note, not Varahamihira's verse; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The expanded list (death and duration of life) is the translator's note (a), not Varahamihira's verse itself, which names only 'death' for this house.",
+      "Classical texts also weigh the house lord, aspects, planetary dignity and conjunctions, none of which are evaluated by this rule alone.",
+      "This description is independent of any planet or sign actually occupying the house at birth; that context, where available, is shown separately as a calculated fact.",
+      "This rule intentionally avoids stating a specific prediction about any individual's lifespan or health; it records only the traditional domain signification."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "HOUSE.H09",
+    "version": 2,
+    "category": "house",
+    "conditions": {
+      "house": 9
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "House 9 — Deed of virtue",
+        "text": "In classical Jyotish, Chapter I, stanza 15 of the Brihat Jataka names the 9th house from the ascendant as the house of deed of virtue. The translator's accompanying note (a) expands this to deeds of virtue, father and medicine: righteous or meritorious action, one's father, and healing.",
+        "themes": [
+          "virtue",
+          "father",
+          "healing"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15",
+        "chapter": "I",
+        "stanza": "15",
+        "page": "11",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the verse itself, giving one term per house in order; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15, note (a)",
+        "chapter": "I",
+        "stanza": "15, note (a)",
+        "page": "11-12",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "paraphrase",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the translator's expanded note, not Varahamihira's verse; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The expanded list (deeds of virtue, father and medicine) is the translator's note (a), not Varahamihira's verse itself, which names only 'deed of virtue' for this house.",
+      "Classical texts also weigh the house lord, aspects, planetary dignity and conjunctions, none of which are evaluated by this rule alone.",
+      "This description is independent of any planet or sign actually occupying the house at birth; that context, where available, is shown separately as a calculated fact."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "HOUSE.H10",
+    "version": 2,
+    "category": "house",
+    "conditions": {
+      "house": 10
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "House 10 — Avocation",
+        "text": "In classical Jyotish, Chapter I, stanza 15 of the Brihat Jataka names the 10th house from the ascendant as the house of avocation. The translator's accompanying note (a) expands this to avocation, knowledge and clothes: one's vocation or career, learning, and outward presentation.",
+        "themes": [
+          "career",
+          "knowledge",
+          "presentation"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15",
+        "chapter": "I",
+        "stanza": "15",
+        "page": "11",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the verse itself, giving one term per house in order; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15, note (a)",
+        "chapter": "I",
+        "stanza": "15, note (a)",
+        "page": "11-12",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "paraphrase",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the translator's expanded note, not Varahamihira's verse; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The expanded list (avocation, knowledge and clothes) is the translator's note (a), not Varahamihira's verse itself, which names only 'avocation' for this house.",
+      "Classical texts also weigh the house lord, aspects, planetary dignity and conjunctions, none of which are evaluated by this rule alone.",
+      "This description is independent of any planet or sign actually occupying the house at birth; that context, where available, is shown separately as a calculated fact."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "HOUSE.H11",
+    "version": 2,
+    "category": "house",
+    "conditions": {
+      "house": 11
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "House 11 — Gain",
+        "text": "In classical Jyotish, Chapter I, stanza 15 of the Brihat Jataka names the 11th house from the ascendant as the house of gain. The translator's accompanying note (a) expands this to gain and earning: material and other gains, and income.",
+        "themes": [
+          "gain",
+          "income"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15",
+        "chapter": "I",
+        "stanza": "15",
+        "page": "11",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the verse itself, giving one term per house in order; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15, note (a)",
+        "chapter": "I",
+        "stanza": "15, note (a)",
+        "page": "11-12",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "paraphrase",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the translator's expanded note, not Varahamihira's verse; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The expanded list (gain and earning) is the translator's note (a), not Varahamihira's verse itself, which names only 'gain' for this house.",
+      "Classical texts also weigh the house lord, aspects, planetary dignity and conjunctions, none of which are evaluated by this rule alone.",
+      "This description is independent of any planet or sign actually occupying the house at birth; that context, where available, is shown separately as a calculated fact."
+    ],
+    "editorial_notes": []
+  },
+  {
+    "id": "HOUSE.H12",
+    "version": 2,
+    "category": "house",
+    "conditions": {
+      "house": 12
+    },
+    "classification": "traditional_jyotish",
+    "content": {
+      "en": {
+        "title": "House 12 — Loss",
+        "text": "In classical Jyotish, Chapter I, stanza 15 of the Brihat Jataka names the 12th house from the ascendant as the house of loss. The translator's accompanying note (a) expands this to loss, bad deeds and travels: expenditure or loss, unwholesome actions, and travel.",
+        "themes": [
+          "loss",
+          "travel",
+          "release"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15",
+        "chapter": "I",
+        "stanza": "15",
+        "page": "11",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "verse",
+        "relation": "direct_verse",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the verse itself, giving one term per house in order; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      },
+      {
+        "source_id": "BRIHAT_JATAKA_IYER_1885",
+        "locator": "Ch. I, stanza 15, note (a)",
+        "chapter": "I",
+        "stanza": "15, note (a)",
+        "page": "11-12",
+        "scan_url": "https://archive.org/details/b2488442x/page/n50/mode/1up",
+        "passage_type": "translators_note",
+        "relation": "paraphrase",
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "reviewed_on": null,
+          "note": "This is the translator's expanded note, not Varahamihira's verse; AI-assisted transcription from the page image only, and no independent human review has yet occurred."
+        }
+      }
+    ],
+    "caveats": [
+      "The expanded list (loss, bad deeds and travels) is the translator's note (a), not Varahamihira's verse itself, which names only 'loss' for this house.",
+      "Classical texts also weigh the house lord, aspects, planetary dignity and conjunctions, none of which are evaluated by this rule alone.",
+      "This description is independent of any planet or sign actually occupying the house at birth; that context, where available, is shown separately as a calculated fact."
+    ],
+    "editorial_notes": []
+  }
+]
